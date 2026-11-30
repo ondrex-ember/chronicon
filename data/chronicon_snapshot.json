@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-11-29T22:35:43.901Z",
-  "valid_until": "2026-12-06T22:35:43.901Z",
+  "generated": "2026-11-30T15:04:58.917Z",
+  "valid_until": "2026-12-07T15:04:58.917Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -63,22 +63,25 @@
     "active": false
   },
   "weather": {
-    "key": "autumn_storm",
-    "name": "Bouřka",
-    "icon": "⛈",
-    "desc": "Podzimní bouřka. Dřevo i obilí trpí.",
+    "key": "autumn_early_frost",
+    "name": "Ranní mráz",
+    "icon": "🌨",
+    "desc": "První mráz. Část sklizně je ohrožena.",
+    "tempC": 1,
+    "windKmH": 3,
+    "rainMm": 0,
     "season": 2,
     "modifier_grain": 0.85,
-    "modifier_wood": 0.8
+    "modifier_wood": 1
   },
   "time": {
     "year": 1465,
     "season": 2,
     "season_name": "Podzim",
     "season_icon": "🍂",
-    "day": 90,
-    "total_tick": 445,
-    "date_string": "🍂 Podzim, Léta Páně 1465, den 90"
+    "day": 91,
+    "total_tick": 446,
+    "date_string": "🍂 Podzim, Léta Páně 1465, den 91"
   },
   "actors": [
     {
@@ -87,8 +90,8 @@
       "label_en": "The Lordship",
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
-      "wealth": 68,
-      "mood": 70,
+      "wealth": 69,
+      "mood": 71,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -111,7 +114,7 @@
       "label_en": "The Miller",
       "profession": "Mlynář",
       "profession_en": "Miller",
-      "wealth": 97,
+      "wealth": 96,
       "mood": 75,
       "stores": 5,
       "status": "prosperujici",
@@ -135,8 +138,8 @@
       "label_en": "The Blacksmith",
       "profession": "Kovář",
       "profession_en": "Blacksmith",
-      "wealth": 97,
-      "mood": 80,
+      "wealth": 98,
+      "mood": 81,
       "stores": 3,
       "status": "prosperujici",
       "relations": {
@@ -160,7 +163,7 @@
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
       "wealth": 100,
-      "mood": 73,
+      "mood": 72,
       "stores": 2,
       "status": "stable",
       "relations": {
@@ -183,7 +186,7 @@
       "label_en": "The Raftsman",
       "profession": "Vorař",
       "profession_en": "Raftsman",
-      "wealth": 100,
+      "wealth": 99,
       "mood": 77,
       "stores": 2,
       "status": "stable",
@@ -207,7 +210,7 @@
       "label_en": "The Pondkeeper",
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
-      "wealth": 100,
+      "wealth": 99,
       "mood": 75,
       "stores": 5,
       "status": "prosperujici",
@@ -232,7 +235,7 @@
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
       "wealth": 98,
-      "mood": 81,
+      "mood": 82,
       "stores": 5,
       "status": "prosperujici",
       "relations": {
@@ -256,7 +259,7 @@
       "profession": "Valach",
       "profession_en": "Shepherd",
       "wealth": 99,
-      "mood": 77,
+      "mood": 76,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -280,7 +283,7 @@
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
       "wealth": 99,
-      "mood": 82,
+      "mood": 81,
       "stores": 2,
       "status": "prosperujici",
       "relations": {
@@ -304,7 +307,7 @@
       "profession": "Včelař",
       "profession_en": "Beekeeper",
       "wealth": 97,
-      "mood": 81,
+      "mood": 82,
       "stores": 3,
       "status": "prosperujici",
       "relations": {
@@ -328,7 +331,7 @@
       "profession": "Sklář",
       "profession_en": "Glassmaker",
       "wealth": 95,
-      "mood": 76,
+      "mood": 75,
       "stores": 1,
       "status": "stable",
       "itemStock": {
@@ -359,7 +362,7 @@
       "label_en": "The Bellfounder",
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
-      "wealth": 95,
+      "wealth": 94,
       "mood": 81,
       "stores": 2,
       "status": "stable",
@@ -1877,6 +1880,42 @@
   ],
   "chronicle": [
     {
+      "text": "Zpráva z Prahy: Někteří páni z rodu Šternberků list sepsali, v němž se proti králi staví, řkouce, že víru pravou v zemi opouštěti nedají. List koloval mezi šlechtou tajně, než purkmistr o něm zvěděl.",
+      "text_cs": "Zpráva z Prahy: Někteří páni z rodu Šternberků list sepsali, v němž se proti králi staví, řkouce, že víru pravou v zemi opouštěti nedají. List koloval mezi šlechtou tajně, než purkmistr o něm zvěděl.",
+      "text_en": "News from Prague: certain lords of the house of Šternberk have penned a letter against the king, declaring they shall not suffer the true faith to be forsaken in the land. The letter passed among the nobility in secret, ere the burgomaster came to know of it.",
+      "type": "B",
+      "icon": "📜",
+      "source": "distant_events",
+      "tick": 446,
+      "year": 1465,
+      "season": "Podzim",
+      "day": 91
+    },
+    {
+      "text": "Jiskra z kovářské výhně zapálila doškovou střechu na předměstí. Během hodiny lehlo popelem šest stavení chudiny. Purkmistr nařídil strhnout sousední chlévy, aby se oheň dál nešířil.",
+      "text_cs": "Jiskra z kovářské výhně zapálila doškovou střechu na předměstí. Během hodiny lehlo popelem šest stavení chudiny. Purkmistr nařídil strhnout sousední chlévy, aby se oheň dál nešířil.",
+      "text_en": "A spark from a blacksmith's forge ignited a thatched roof in the suburbs. Within an hour, six poor dwellings were reduced to ashes. The burgomaster ordered the neighboring cowsheds torn down to prevent the fire from spreading further.",
+      "type": "D",
+      "icon": "🛖",
+      "source": "local_events",
+      "tick": 446,
+      "year": 1465,
+      "season": "Podzim",
+      "day": 91
+    },
+    {
+      "text": "Kuchmistr zapsal: Stará kuchařka kláštera vypráví, jak za válek vařila polévku z kůry a kopřiv, neb jiného nebylo. Dnes, když mladí bratři reptají na řídkou kaši, jen mlčky míchá hrnec dál.",
+      "text_cs": "Kuchmistr zapsal: Stará kuchařka kláštera vypráví, jak za válek vařila polévku z kůry a kopřiv, neb jiného nebylo. Dnes, když mladí bratři reptají na řídkou kaši, jen mlčky míchá hrnec dál.",
+      "text_en": "The kitchen master wrote: the monastery's old cook tells how during the wars she made soup of bark and nettles, for there was nothing else. Today, when the young brothers grumble at thin porridge, she only stirs the pot on in silence.",
+      "type": "A",
+      "icon": "🥣",
+      "source": "monastery_internal",
+      "tick": 446,
+      "year": 1465,
+      "season": "Podzim",
+      "day": 91
+    },
+    {
       "text": "Z Barcelony přišla pozoruhodná zpráva: florentský kupec a klenotník Baldassarre degli Ubriachi uschoval v Datiniho domě nádherné námořní mapy od dvou mistrovských židovských kartografů z Barcelony. Tyto vzácné kresby, které ho stály 111 florénů, jsou určeny jako dary pro panovníky v Anglii a Navaře. Zajišťují mu prý přízeň a bezpečný průchod pro jeho drahocenné zboží.",
       "text_cs": "Z Barcelony přišla pozoruhodná zpráva: florentský kupec a klenotník Baldassarre degli Ubriachi uschoval v Datiniho domě nádherné námořní mapy od dvou mistrovských židovských kartografů z Barcelony. Tyto vzácné kresby, které ho stály 111 florénů, jsou určeny jako dary pro panovníky v Anglii a Navaře. Zajišťují mu prý přízeň a bezpečný průchod pro jeho drahocenné zboží.",
       "text_en": "A remarkable piece of news came from Barcelona: the Florentine merchant and jeweller Baldassarre degli Ubriachi stored with the Datini house magnificent nautical maps made by two master Jewish cartographers from Barcelona. These rare drawings, which cost him 111 florins, are intended as gifts for the sovereigns of England and Navarre. They are said to secure him favor and safe passage for his precious goods.",
@@ -2079,45 +2118,33 @@
       "year": 1465,
       "season": "Podzim",
       "day": 88
-    },
-    {
-      "text": "Obyvatelé města žijí v neustálém strachu z blížící se královské posádky, která hrozí tvrdým ubytováním v měšťanských domech. Hradby se horečně zpevňují dřevem i kamením, zatímco nejbohatší patricijové raději odvážejí své rodiny i cennosti do bezpečnějších míst. Purkmistr se zoufale snaží domluvit s vojenskými veliteli dohodu o výkupném.",
-      "text_cs": "Obyvatelé města žijí v neustálém strachu z blížící se královské posádky, která hrozí tvrdým ubytováním v měšťanských domech. Hradby se horečně zpevňují dřevem i kamením, zatímco nejbohatší patricijové raději odvážejí své rodiny i cennosti do bezpečnějších míst. Purkmistr se zoufale snaží domluvit s vojenskými veliteli dohodu o výkupném.",
-      "text_en": "The town's inhabitants live in constant fear of an approaching royal garrison, which threatens harsh quartering in burgher houses. Walls are being feverishly reinforced with wood and stone, while the richest patricians prefer to cart their families and valuables away to safer places. The burgomaster is desperately trying to negotiate a ransom agreement with the military commanders.",
-      "type": "B",
-      "icon": "⚔️",
-      "source": "local_events",
-      "tick": 439,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 88
-    },
-    {
-      "text": "Infirmář zapsal: Bratr Šimon, jenž v infirmáriu leží již léta, byl za mlada raněn v boji, ač jako mnich tehdy ještě nebyl. Jizvu na rameni ukazuje novicům jako kus dávno minulého času.",
-      "text_cs": "Infirmář zapsal: Bratr Šimon, jenž v infirmáriu leží již léta, byl za mlada raněn v boji, ač jako mnich tehdy ještě nebyl. Jizvu na rameni ukazuje novicům jako kus dávno minulého času.",
-      "text_en": "The infirmarian wrote: Brother Simon, who hath lain in the infirmary these many years, was wounded in his youth in battle, though he was not then yet a monk. He showeth the scar upon his shoulder to the novices as a piece of a long-past time.",
-      "type": "A",
-      "icon": "🩹",
-      "source": "monastery_internal",
-      "tick": 439,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 88
-    },
-    {
-      "text": "Opilý podomek se v noci pokusil osedlat cizího hřebce ustájeného v zájezdním hostinci. Zvíře se splašilo a koplo muže plnou silou do hlavy, čímž mu roztříštilo lebku. Koroner případ uzavřel jako nešťastnou nehodu zaviněnou vlastní hloupostí.",
-      "text_cs": "Opilý podomek se v noci pokusil osedlat cizího hřebce ustájeného v zájezdním hostinci. Zvíře se splašilo a koplo muže plnou silou do hlavy, čímž mu roztříštilo lebku. Koroner případ uzavřel jako nešťastnou nehodu zaviněnou vlastní hloupostí.",
-      "text_en": "A drunken stable boy attempted to saddle a stranger's stallion stabled at a coaching inn at night. The animal spooked and kicked the man in the head with full force, shattering his skull. The coroner closed the case as a tragic accident caused by the man's own stupidity.",
-      "type": "A",
-      "icon": "🐴",
-      "source": "local_events",
-      "tick": 438,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 87
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Jiskra z kovářské výhně zapálila doškovou střechu na předměstí. Během hodiny lehlo popelem šest stavení chudiny. Purkmistr nařídil strhnout sousední chlévy, aby se oheň dál nešířil.",
+      "text_cs": "Jiskra z kovářské výhně zapálila doškovou střechu na předměstí. Během hodiny lehlo popelem šest stavení chudiny. Purkmistr nařídil strhnout sousední chlévy, aby se oheň dál nešířil.",
+      "text_en": "A spark from a blacksmith's forge ignited a thatched roof in the suburbs. Within an hour, six poor dwellings were reduced to ashes. The burgomaster ordered the neighboring cowsheds torn down to prevent the fire from spreading further.",
+      "type": "D",
+      "icon": "🛖",
+      "source": "local_events",
+      "tick": 446,
+      "year": 1465,
+      "season": "Podzim",
+      "day": 91
+    },
+    {
+      "text": "Kuchmistr zapsal: Stará kuchařka kláštera vypráví, jak za válek vařila polévku z kůry a kopřiv, neb jiného nebylo. Dnes, když mladí bratři reptají na řídkou kaši, jen mlčky míchá hrnec dál.",
+      "text_cs": "Kuchmistr zapsal: Stará kuchařka kláštera vypráví, jak za válek vařila polévku z kůry a kopřiv, neb jiného nebylo. Dnes, když mladí bratři reptají na řídkou kaši, jen mlčky míchá hrnec dál.",
+      "text_en": "The kitchen master wrote: the monastery's old cook tells how during the wars she made soup of bark and nettles, for there was nothing else. Today, when the young brothers grumble at thin porridge, she only stirs the pot on in silence.",
+      "type": "A",
+      "icon": "🥣",
+      "source": "monastery_internal",
+      "tick": 446,
+      "year": 1465,
+      "season": "Podzim",
+      "day": 91
+    },
     {
       "text": "V Praze vypuklo obrovské krveprolití, když rozzuřený dav zaútočil na městské radnice. Několik konšelů a staroměstský rychtář byli zavražděni a jejich těla svržena z oken přímo na ulici. Radikální utrakvisté tak zmařili tajné spiknutí katolíků a zcela ovládli metropoli.",
       "text_cs": "V Praze vypuklo obrovské krveprolití, když rozzuřený dav zaútočil na městské radnice. Několik konšelů a staroměstský rychtář byli zavražděni a jejich těla svržena z oken přímo na ulici. Radikální utrakvisté tak zmařili tajné spiknutí katolíků a zcela ovládli metropoli.",
@@ -2213,33 +2240,21 @@
       "year": 1465,
       "season": "Podzim",
       "day": 89
-    },
-    {
-      "text": "Slezský kníže projel Opavou s družinou padesáti těžkooděnců na cestě do Vratislavi. Vojáci zrekvírovali pět sudů piva a dvě desítky slepic. Radnice nyní požaduje náhradu škody po knížecím komořím.",
-      "text_cs": "Slezský kníže projel Opavou s družinou padesáti těžkooděnců na cestě do Vratislavi. Vojáci zrekvírovali pět sudů piva a dvě desítky slepic. Radnice nyní požaduje náhradu škody po knížecím komořím.",
-      "text_en": "The Silesian duke rode through Opava with a retinue of fifty heavy cavalrymen on his way to Wrocław. The soldiers requisitioned five barrels of beer and two dozen hens. The town hall is now demanding compensation from the duke's chamberlain.",
-      "type": "D",
-      "icon": "🛡️",
-      "source": "local_events",
-      "tick": 440,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 88
-    },
-    {
-      "text": "Ztratil se klíč od spíže. Po třech dnech pátrání byl nalezen v kapse bratra spíže. Bratr spíže si nevzpomíná, jak se tam dostal. Opat mu přidělil klíč na těžkém železném řetězu kolem krku.",
-      "text_cs": "Ztratil se klíč od spíže. Po třech dnech pátrání byl nalezen v kapse bratra spíže. Bratr spíže si nevzpomíná, jak se tam dostal. Opat mu přidělil klíč na těžkém železném řetězu kolem krku.",
-      "text_en": "The pantry key went missing. After three days of searching, it was found in the pocket of the pantry brother. The pantry brother does not remember how it got there. The abbot assigned him a key on a heavy iron chain around his neck.",
-      "type": "A",
-      "icon": "🗝️",
-      "source": "monastery_internal",
-      "tick": 440,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 88
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Zpráva z Prahy: Někteří páni z rodu Šternberků list sepsali, v němž se proti králi staví, řkouce, že víru pravou v zemi opouštěti nedají. List koloval mezi šlechtou tajně, než purkmistr o něm zvěděl.",
+      "text_cs": "Zpráva z Prahy: Někteří páni z rodu Šternberků list sepsali, v němž se proti králi staví, řkouce, že víru pravou v zemi opouštěti nedají. List koloval mezi šlechtou tajně, než purkmistr o něm zvěděl.",
+      "text_en": "News from Prague: certain lords of the house of Šternberk have penned a letter against the king, declaring they shall not suffer the true faith to be forsaken in the land. The letter passed among the nobility in secret, ere the burgomaster came to know of it.",
+      "type": "B",
+      "icon": "📜",
+      "source": "distant_events",
+      "tick": 446,
+      "year": 1465,
+      "season": "Podzim",
+      "day": 91
+    },
     {
       "text": "Z Barcelony přišla pozoruhodná zpráva: florentský kupec a klenotník Baldassarre degli Ubriachi uschoval v Datiniho domě nádherné námořní mapy od dvou mistrovských židovských kartografů z Barcelony. Tyto vzácné kresby, které ho stály 111 florénů, jsou určeny jako dary pro panovníky v Anglii a Navaře. Zajišťují mu prý přízeň a bezpečný průchod pro jeho drahocenné zboží.",
       "text_cs": "Z Barcelony přišla pozoruhodná zpráva: florentský kupec a klenotník Baldassarre degli Ubriachi uschoval v Datiniho domě nádherné námořní mapy od dvou mistrovských židovských kartografů z Barcelony. Tyto vzácné kresby, které ho stály 111 florénů, jsou určeny jako dary pro panovníky v Anglii a Navaře. Zajišťují mu prý přízeň a bezpečný průchod pro jeho drahocenné zboží.",
@@ -2347,22 +2362,10 @@
       "year": 1465,
       "season": "Podzim",
       "day": 86
-    },
-    {
-      "text": "Z českých zemí: Poutník jeden vyprávěl o sboru lidí prostých, kteří prý učení sepsali, an násilí jakékoliv za hřích mají, byť ve jménu víry páchané. Jméno jejich se v krajích sousedních zná jen matně.",
-      "text_cs": "Z českých zemí: Poutník jeden vyprávěl o sboru lidí prostých, kteří prý učení sepsali, an násilí jakékoliv za hřích mají, byť ve jménu víry páchané. Jméno jejich se v krajích sousedních zná jen matně.",
-      "text_en": "From the Bohemian lands: a certain pilgrim told of a band of simple folk who are said to have written a teaching, holding any violence for sin, even when committed in the name of faith. Their name is known in the neighbouring parts but dimly.",
-      "type": "A",
-      "icon": "🚶",
-      "source": "distant_events",
-      "tick": 434,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 85
     }
   ],
   "church_calendar": {
-    "day_of_year": 270,
+    "day_of_year": 271,
     "season": "Podzim",
     "season_icon": "🍂",
     "year": 1465,
