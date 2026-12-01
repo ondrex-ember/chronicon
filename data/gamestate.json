@@ -1,18 +1,18 @@
 {
   "time": {
     "year": 1465,
-    "season": 2,
-    "day": 91,
+    "season": 3,
+    "day": 1,
     "daysPerSeason": 90,
-    "totalTick": 446
+    "totalTick": 447
   },
   "weather": {
-    "key": "autumn_early_frost",
-    "name": "Ranní mráz",
-    "icon": "🌨",
-    "desc": "První mráz. Část sklizně je ohrožena.",
-    "tempC": 1,
-    "windKmH": 3,
+    "key": "winter_grey",
+    "name": "Šedá zima",
+    "icon": "☁️",
+    "desc": "Zataženo a ticho. Den plyne pomalu.",
+    "tempC": 0,
+    "windKmH": 8,
     "rainMm": 0
   },
   "virtue": {
@@ -68,8 +68,8 @@
       "label": "Vrchnost",
       "profession": "Pán panství",
       "core": true,
-      "wealth": 68.7544892708344,
-      "mood": 70.6899796325389,
+      "wealth": 67.9209401127559,
+      "mood": 69.92314134520197,
       "stores": 0,
       "storesMax": 100,
       "status": "stable",
@@ -97,8 +97,8 @@
       "label": "Mlynář",
       "profession": "Mlynář",
       "core": true,
-      "wealth": 95.86331696466857,
-      "mood": 75.29763505115335,
+      "wealth": 96.85032971205031,
+      "mood": 74.71000999811483,
       "stores": 4.893281249999999,
       "storesMax": 90,
       "status": "prosperujici",
@@ -126,8 +126,8 @@
       "label": "Kovář",
       "profession": "Kovář",
       "core": true,
-      "wealth": 98.46893593658538,
-      "mood": 80.62285225997414,
+      "wealth": 98.58420234625208,
+      "mood": 78.66645485029825,
       "stores": 3.469296244529522,
       "storesMax": 80,
       "status": "prosperujici",
@@ -155,8 +155,8 @@
       "label": "Uhlíř",
       "profession": "Uhlíř",
       "core": true,
-      "wealth": 99.9343020163887,
-      "mood": 72.06420737124013,
+      "wealth": 100,
+      "mood": 72.36526474449624,
       "stores": 1.9469957590953058,
       "storesMax": 70,
       "status": "stable",
@@ -184,8 +184,8 @@
       "label": "Vorař",
       "profession": "Vorař",
       "core": true,
-      "wealth": 99.47028840467317,
-      "mood": 77.37248641131507,
+      "wealth": 99.68657706119615,
+      "mood": 75.34147332551962,
       "stores": 2.210793303410696,
       "storesMax": 50,
       "status": "stable",
@@ -213,8 +213,8 @@
       "label": "Rybníkář",
       "profession": "Rybníkář",
       "core": true,
-      "wealth": 99.33026865680648,
-      "mood": 75.3557915135932,
+      "wealth": 99.1995816371897,
+      "mood": 73.59243208812035,
       "stores": 4.97795939570108,
       "storesMax": 70,
       "status": "prosperujici",
@@ -242,8 +242,8 @@
       "label": "Převozník",
       "profession": "Mýtný",
       "core": true,
-      "wealth": 97.63493848055336,
-      "mood": 82.09595646123731,
+      "wealth": 98.27007295583871,
+      "mood": 82.07753076880256,
       "stores": 5.3766449125314395,
       "storesMax": 60,
       "status": "prosperujici",
@@ -271,8 +271,8 @@
       "label": "Valach",
       "profession": "Valach",
       "core": true,
-      "wealth": 98.64508438547612,
-      "mood": 76.42256734539453,
+      "wealth": 99.43371322215155,
+      "mood": 74.61173044520332,
       "stores": 1.0364165516270463,
       "storesMax": 70,
       "status": "stable",
@@ -300,8 +300,8 @@
       "label": "Opat",
       "profession": "Opat ve městě",
       "core": true,
-      "wealth": 98.51381617425184,
-      "mood": 81.39578704862463,
+      "wealth": 98.59929608755543,
+      "mood": 81.93451799093177,
       "stores": 1.7156833619711007,
       "storesMax": 100,
       "status": "prosperujici",
@@ -329,8 +329,8 @@
       "label": "Včelař",
       "profession": "Včelař",
       "core": true,
-      "wealth": 96.57522040748499,
-      "mood": 81.50383397639808,
+      "wealth": 96.27773765024487,
+      "mood": 79.57629020890177,
       "stores": 2.993780707270072,
       "storesMax": 80,
       "status": "prosperujici",
@@ -360,8 +360,8 @@
       "profession": "Sklář",
       "profession_en": "Glassmaker",
       "core": true,
-      "wealth": 94.72871701697994,
-      "mood": 74.60540255252299,
+      "wealth": 95.53912088453224,
+      "mood": 74.69839774321939,
       "stores": 1.014487526532139,
       "storesMax": 75,
       "status": "stable",
@@ -397,8 +397,8 @@
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
       "core": true,
-      "wealth": 94.24552677359917,
-      "mood": 81.33367940996474,
+      "wealth": 93.67530178525507,
+      "mood": 82.0696952990893,
       "stores": 1.6819183671875004,
       "storesMax": 70,
       "literacy": 1,
@@ -484,6 +484,54 @@
     "guilds_noticed"
   ],
   "log": [
+    {
+      "text": "Ze staročeských letopisů: Král Jiří osobně vyrazil v čelo svých žoldnéřů vstříc vojsku Zelenohorské ligy, která opevnila přechody přes Sázavu. Říká se, že jeho přítomnost v sedle způsobila, že mnozí šlechtici se obrátili zpět bez boje. Pán na Poděbradech dosud nezapomněl, jak se vládne mečem.",
+      "text_cs": "Ze staročeských letopisů: Král Jiří osobně vyrazil v čelo svých žoldnéřů vstříc vojsku Zelenohorské ligy, která opevnila přechody přes Sázavu. Říká se, že jeho přítomnost v sedle způsobila, že mnozí šlechtici se obrátili zpět bez boje. Pán na Poděbradech dosud nezapomněl, jak se vládne mečem.",
+      "text_en": "From the Old Czech Chronicles: King George personally rode at the head of his mercenaries to meet the army of the League of Zelená Hora, which had fortified the crossings of the Sázava River. It is said that his presence in the saddle caused many nobles to turn back without a fight. The lord of Poděbrady has not yet forgotten how to rule by the sword.",
+      "type": "B",
+      "icon": "⚔️",
+      "source": "distant_events",
+      "tick": 447,
+      "year": 1465,
+      "season": "Zima",
+      "day": 1
+    },
+    {
+      "text": "Zápis koronera: Chlapec Matěj, syn tesaře Nováka, spadl do studny na Dolním náměstí. Byl vytažen živý, ale zlomil si ruku a roztrhl kabát. Otec žádá město o opravu poklopu. Město zamítlo.",
+      "text_cs": "Zápis koronera: Chlapec Matěj, syn tesaře Nováka, spadl do studny na Dolním náměstí. Byl vytažen živý, ale zlomil si ruku a roztrhl kabát. Otec žádá město o opravu poklopu. Město zamítlo.",
+      "text_en": "Coroner's record: Boy Matěj, son of carpenter Novák, fell into the well at the Lower Square. He was pulled out alive but broke his arm and tore his coat. His father is asking the town to repair the cover. The town declined.",
+      "type": "A",
+      "icon": "📋",
+      "source": "local_events",
+      "tick": 447,
+      "year": 1465,
+      "season": "Zima",
+      "day": 1
+    },
+    {
+      "text": "Anály z dobývání Hříčan: kněží tam byli od Žižkových upáleni v jedné jizbě. Bratr převor ten zápis předčítá novicům bez komentáře. Komentář není potřeba.",
+      "text_cs": "Anály z dobývání Hříčan: kněží tam byli od Žižkových upáleni v jedné jizbě. Bratr převor ten zápis předčítá novicům bez komentáře. Komentář není potřeba.",
+      "text_en": "The annals on the taking of Hříčany: the priests there were burned by Žižka's men in a single room. Brother prior reads that entry to the novices without comment. No comment is needed.",
+      "type": "A",
+      "icon": "🕯️",
+      "source": "monastery_internal",
+      "tick": 447,
+      "year": 1465,
+      "season": "Zima",
+      "day": 1
+    },
+    {
+      "text": "❄️ Zima Léta Páně 1465 začíná.",
+      "text_cs": "❄️ Zima Léta Páně 1465 začíná.",
+      "text_en": null,
+      "type": "A",
+      "icon": "❄️",
+      "source": "engine",
+      "tick": 447,
+      "year": 1465,
+      "season": "Podzim",
+      "day": 91
+    },
     {
       "text": "Zpráva z Prahy: Někteří páni z rodu Šternberků list sepsali, v němž se proti králi staví, řkouce, že víru pravou v zemi opouštěti nedají. List koloval mezi šlechtou tajně, než purkmistr o něm zvěděl.",
       "text_cs": "Zpráva z Prahy: Někteří páni z rodu Šternberků list sepsali, v němž se proti králi staví, řkouce, že víru pravou v zemi opouštěti nedají. List koloval mezi šlechtou tajně, než purkmistr o něm zvěděl.",
@@ -1395,54 +1443,6 @@
       "year": 1465,
       "season": "Podzim",
       "day": 77
-    },
-    {
-      "text": "Z Prahy přišla zvěst neurčitá: Kupci od jihu povídají, že král uherský mladý prý oko upírá k Čechám, ač zatím jen slovy. Dvořané tomu smích strojí, ale smích ten zní vyčkávavě.",
-      "text_cs": "Z Prahy přišla zvěst neurčitá: Kupci od jihu povídají, že král uherský mladý prý oko upírá k Čechám, ač zatím jen slovy. Dvořané tomu smích strojí, ale smích ten zní vyčkávavě.",
-      "text_en": "From Prague came an uncertain report: merchants from the south say the young Hungarian king casteth his eye toward Bohemia, though as yet only in words. The courtiers make light of it, yet that laughter soundeth watchful.",
-      "type": "B",
-      "icon": "🦅",
-      "source": "distant_events",
-      "tick": 414,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 76
-    },
-    {
-      "text": "V temné uličce u městských hradeb byl nalezen ubodaný pašerák rakouského vína. Stráže našly opodál i rozbitý sud s červeným vínem, které zbarvilo dlažební kameny do krvava. Očekává se, že jde o vyřizování účtů mezi zlodějskými bandami, které se vyhýbají placení cla.",
-      "text_cs": "V temné uličce u městských hradeb byl nalezen ubodaný pašerák rakouského vína. Stráže našly opodál i rozbitý sud s červeným vínem, které zbarvilo dlažební kameny do krvava. Očekává se, že jde o vyřizování účtů mezi zlodějskými bandami, které se vyhýbají placení cla.",
-      "text_en": "A stabbed smuggler of Austrian wine was found in a dark alley near the town walls. Guards also found a broken barrel of red wine nearby, which stained the cobblestones blood-red. It is expected to be a settling of scores between thieving gangs that evade paying duties.",
-      "type": "B",
-      "icon": "🍷",
-      "source": "local_events",
-      "tick": 414,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 76
-    },
-    {
-      "text": "Ze zápisků zbraslavských: Kněz jeden z kraje východního varuje před sborem lidí, kteří prý kostely opouštějí a vlastní cesty k Bohu hledají. Zda kacířství to jest, či pouhá prostota, neví se jistě.",
-      "text_cs": "Ze zápisků zbraslavských: Kněz jeden z kraje východního varuje před sborem lidí, kteří prý kostely opouštějí a vlastní cesty k Bohu hledají. Zda kacířství to jest, či pouhá prostota, neví se jistě.",
-      "text_en": "From the Zbraslav notes: a certain priest from the eastern parts warns against a band of people who are said to forsake the churches and seek their own paths to God. Whether this be heresy or mere simplicity, none knoweth surely.",
-      "type": "B",
-      "icon": "👁️",
-      "source": "distant_events",
-      "tick": 413,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 76
-    },
-    {
-      "text": "Královské vojsko knížete Viktorina nedokázalo udržet město Třebíč před náporem uherských oddílů. Poslední vojáci se zoufale bránili v opevněném klášteře, ale nakonec se museli vzdát za slib svobodného odchodu. Matyáš Korvín si tak upevnil svou pozici na jihozápadní Moravě.",
-      "text_cs": "Královské vojsko knížete Viktorina nedokázalo udržet město Třebíč před náporem uherských oddílů. Poslední vojáci se zoufale bránili v opevněném klášteře, ale nakonec se museli vzdát za slib svobodného odchodu. Matyáš Korvín si tak upevnil svou pozici na jihozápadní Moravě.",
-      "text_en": "The royal army of Prince Victorin failed to hold the town of Třebíč against the onslaught of Hungarian troops. The last soldiers fought desperately in the fortified monastery, but finally had to surrender in exchange for a promise of free departure. Matthias Corvinus thus strengthened his position in southwestern Moravia.",
-      "type": "D",
-      "icon": "🔥",
-      "source": "local_events",
-      "tick": 413,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 76
     }
   ],
   "portaLetterHistory": [
@@ -5662,7 +5662,7 @@
       "text": "Léta téhož Ludvík, knieže bavorské, jenž se činil římským králem, umřel jest."
     },
     "anales_sel_019": {
-      "tick": 196,
+      "tick": 447,
       "text": "Anály z dobývání Hříčan: kněží tam byli od Žižkových upáleni v jedné jizbě. Bratr převor ten zápis předčítá novicům bez komentáře. Komentář není potřeba."
     },
     "local_162": {
@@ -6846,7 +6846,7 @@
       "text": "Na výročním trhu ve Vyškově skoupili norimberští obchodníci veškerý včelí vosk. Cena stoupla na tři groše za hroudu. Místní svíčkaři protestovali u purkmistra, avšak bez úspěchu."
     },
     "frois_001": {
-      "tick": 294,
+      "tick": 447,
       "text": "Ze staročeských letopisů: Král Jiří osobně vyrazil v čelo svých žoldnéřů vstříc vojsku Zelenohorské ligy, která opevnila přechody přes Sázavu. Říká se, že jeho přítomnost v sedle způsobila, že mnozí šlechtici se obrátili zpět bez boje. Pán na Poděbradech dosud nezapomněl, jak se vládne mečem."
     },
     "datini_007": {
@@ -6922,7 +6922,7 @@
       "text": "Z Avignonu přišla obchodní zpráva: v tamní prodejně Datiniho domu se nejen prodávají štíty, přilbice a hrudní pláty, ale zbroj se v případě potřeby i výhodně pronajímá žoldnéřům. Na úpravy a opravy ocelových košil je zde dokonce zaměstnán zručný belgický zbrojíř jménem Hennequin z Brugg. Tento obchodní model prý maximalizuje zisk z každého kusu dovezené milánské oceli."
     },
     "local_028": {
-      "tick": 430,
+      "tick": 447,
       "text": "Zápis koronera: Chlapec Matěj, syn tesaře Nováka, spadl do studny na Dolním náměstí. Byl vytažen živý, ale zlomil si ruku a roztrhl kabát. Otec žádá město o opravu poklopu. Město zamítlo."
     },
     "datini_024": {

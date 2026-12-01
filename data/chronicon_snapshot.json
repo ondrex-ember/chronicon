@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-11-30T15:04:58.917Z",
-  "valid_until": "2026-12-07T15:04:58.917Z",
+  "generated": "2026-12-01T06:36:10.781Z",
+  "valid_until": "2026-12-08T06:36:10.781Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -63,25 +63,25 @@
     "active": false
   },
   "weather": {
-    "key": "autumn_early_frost",
-    "name": "Ranní mráz",
-    "icon": "🌨",
-    "desc": "První mráz. Část sklizně je ohrožena.",
-    "tempC": 1,
-    "windKmH": 3,
+    "key": "winter_grey",
+    "name": "Šedá zima",
+    "icon": "☁️",
+    "desc": "Zataženo a ticho. Den plyne pomalu.",
+    "tempC": 0,
+    "windKmH": 8,
     "rainMm": 0,
-    "season": 2,
-    "modifier_grain": 0.85,
+    "season": 3,
+    "modifier_grain": 1,
     "modifier_wood": 1
   },
   "time": {
     "year": 1465,
-    "season": 2,
-    "season_name": "Podzim",
-    "season_icon": "🍂",
-    "day": 91,
-    "total_tick": 446,
-    "date_string": "🍂 Podzim, Léta Páně 1465, den 91"
+    "season": 3,
+    "season_name": "Zima",
+    "season_icon": "❄️",
+    "day": 1,
+    "total_tick": 447,
+    "date_string": "❄️ Zima, Léta Páně 1465, den 1"
   },
   "actors": [
     {
@@ -90,8 +90,8 @@
       "label_en": "The Lordship",
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
-      "wealth": 69,
-      "mood": 71,
+      "wealth": 68,
+      "mood": 70,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -114,7 +114,7 @@
       "label_en": "The Miller",
       "profession": "Mlynář",
       "profession_en": "Miller",
-      "wealth": 96,
+      "wealth": 97,
       "mood": 75,
       "stores": 5,
       "status": "prosperujici",
@@ -138,8 +138,8 @@
       "label_en": "The Blacksmith",
       "profession": "Kovář",
       "profession_en": "Blacksmith",
-      "wealth": 98,
-      "mood": 81,
+      "wealth": 99,
+      "mood": 79,
       "stores": 3,
       "status": "prosperujici",
       "relations": {
@@ -186,8 +186,8 @@
       "label_en": "The Raftsman",
       "profession": "Vorař",
       "profession_en": "Raftsman",
-      "wealth": 99,
-      "mood": 77,
+      "wealth": 100,
+      "mood": 75,
       "stores": 2,
       "status": "stable",
       "relations": {
@@ -211,7 +211,7 @@
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
       "wealth": 99,
-      "mood": 75,
+      "mood": 74,
       "stores": 5,
       "status": "prosperujici",
       "relations": {
@@ -259,7 +259,7 @@
       "profession": "Valach",
       "profession_en": "Shepherd",
       "wealth": 99,
-      "mood": 76,
+      "mood": 75,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -283,7 +283,7 @@
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
       "wealth": 99,
-      "mood": 81,
+      "mood": 82,
       "stores": 2,
       "status": "prosperujici",
       "relations": {
@@ -306,8 +306,8 @@
       "label_en": "The Beekeeper",
       "profession": "Včelař",
       "profession_en": "Beekeeper",
-      "wealth": 97,
-      "mood": 82,
+      "wealth": 96,
+      "mood": 80,
       "stores": 3,
       "status": "prosperujici",
       "relations": {
@@ -330,7 +330,7 @@
       "label_en": "The Glassmaker",
       "profession": "Sklář",
       "profession_en": "Glassmaker",
-      "wealth": 95,
+      "wealth": 96,
       "mood": 75,
       "stores": 1,
       "status": "stable",
@@ -363,7 +363,7 @@
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
       "wealth": 94,
-      "mood": 81,
+      "mood": 82,
       "stores": 2,
       "status": "stable",
       "relations": {
@@ -1880,6 +1880,54 @@
   ],
   "chronicle": [
     {
+      "text": "Ze staročeských letopisů: Král Jiří osobně vyrazil v čelo svých žoldnéřů vstříc vojsku Zelenohorské ligy, která opevnila přechody přes Sázavu. Říká se, že jeho přítomnost v sedle způsobila, že mnozí šlechtici se obrátili zpět bez boje. Pán na Poděbradech dosud nezapomněl, jak se vládne mečem.",
+      "text_cs": "Ze staročeských letopisů: Král Jiří osobně vyrazil v čelo svých žoldnéřů vstříc vojsku Zelenohorské ligy, která opevnila přechody přes Sázavu. Říká se, že jeho přítomnost v sedle způsobila, že mnozí šlechtici se obrátili zpět bez boje. Pán na Poděbradech dosud nezapomněl, jak se vládne mečem.",
+      "text_en": "From the Old Czech Chronicles: King George personally rode at the head of his mercenaries to meet the army of the League of Zelená Hora, which had fortified the crossings of the Sázava River. It is said that his presence in the saddle caused many nobles to turn back without a fight. The lord of Poděbrady has not yet forgotten how to rule by the sword.",
+      "type": "B",
+      "icon": "⚔️",
+      "source": "distant_events",
+      "tick": 447,
+      "year": 1465,
+      "season": "Zima",
+      "day": 1
+    },
+    {
+      "text": "Zápis koronera: Chlapec Matěj, syn tesaře Nováka, spadl do studny na Dolním náměstí. Byl vytažen živý, ale zlomil si ruku a roztrhl kabát. Otec žádá město o opravu poklopu. Město zamítlo.",
+      "text_cs": "Zápis koronera: Chlapec Matěj, syn tesaře Nováka, spadl do studny na Dolním náměstí. Byl vytažen živý, ale zlomil si ruku a roztrhl kabát. Otec žádá město o opravu poklopu. Město zamítlo.",
+      "text_en": "Coroner's record: Boy Matěj, son of carpenter Novák, fell into the well at the Lower Square. He was pulled out alive but broke his arm and tore his coat. His father is asking the town to repair the cover. The town declined.",
+      "type": "A",
+      "icon": "📋",
+      "source": "local_events",
+      "tick": 447,
+      "year": 1465,
+      "season": "Zima",
+      "day": 1
+    },
+    {
+      "text": "Anály z dobývání Hříčan: kněží tam byli od Žižkových upáleni v jedné jizbě. Bratr převor ten zápis předčítá novicům bez komentáře. Komentář není potřeba.",
+      "text_cs": "Anály z dobývání Hříčan: kněží tam byli od Žižkových upáleni v jedné jizbě. Bratr převor ten zápis předčítá novicům bez komentáře. Komentář není potřeba.",
+      "text_en": "The annals on the taking of Hříčany: the priests there were burned by Žižka's men in a single room. Brother prior reads that entry to the novices without comment. No comment is needed.",
+      "type": "A",
+      "icon": "🕯️",
+      "source": "monastery_internal",
+      "tick": 447,
+      "year": 1465,
+      "season": "Zima",
+      "day": 1
+    },
+    {
+      "text": "❄️ Zima Léta Páně 1465 začíná.",
+      "text_cs": "❄️ Zima Léta Páně 1465 začíná.",
+      "text_en": null,
+      "type": "A",
+      "icon": "❄️",
+      "source": "engine",
+      "tick": 447,
+      "year": 1465,
+      "season": "Podzim",
+      "day": 91
+    },
+    {
       "text": "Zpráva z Prahy: Někteří páni z rodu Šternberků list sepsali, v němž se proti králi staví, řkouce, že víru pravou v zemi opouštěti nedají. List koloval mezi šlechtou tajně, než purkmistr o něm zvěděl.",
       "text_cs": "Zpráva z Prahy: Někteří páni z rodu Šternberků list sepsali, v němž se proti králi staví, řkouce, že víru pravou v zemi opouštěti nedají. List koloval mezi šlechtou tajně, než purkmistr o něm zvěděl.",
       "text_en": "News from Prague: certain lords of the house of Šternberk have penned a letter against the king, declaring they shall not suffer the true faith to be forsaken in the land. The letter passed among the nobility in secret, ere the burgomaster came to know of it.",
@@ -2070,57 +2118,33 @@
       "year": 1465,
       "season": "Podzim",
       "day": 89
-    },
-    {
-      "text": "Zpráva z Čech: Stařec, jenž prý za mlada s Žižkou táhl, sedává před krčmou a o bitvách vypravuje, komu se chce poslouchat. Mladí se posmívají, staří mlčky kývají hlavou.",
-      "text_cs": "Zpráva z Čech: Stařec, jenž prý za mlada s Žižkou táhl, sedává před krčmou a o bitvách vypravuje, komu se chce poslouchat. Mladí se posmívají, staří mlčky kývají hlavou.",
-      "text_en": "News from Bohemia: an old man, who is said in his youth to have marched with Žižka, sitteth before the tavern telling of battles to whoso will hear. The young mock him; the old nod silently.",
-      "type": "A",
-      "icon": "🪖",
-      "source": "distant_events",
-      "tick": 440,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 88
-    },
-    {
-      "text": "Slezský kníže projel Opavou s družinou padesáti těžkooděnců na cestě do Vratislavi. Vojáci zrekvírovali pět sudů piva a dvě desítky slepic. Radnice nyní požaduje náhradu škody po knížecím komořím.",
-      "text_cs": "Slezský kníže projel Opavou s družinou padesáti těžkooděnců na cestě do Vratislavi. Vojáci zrekvírovali pět sudů piva a dvě desítky slepic. Radnice nyní požaduje náhradu škody po knížecím komořím.",
-      "text_en": "The Silesian duke rode through Opava with a retinue of fifty heavy cavalrymen on his way to Wrocław. The soldiers requisitioned five barrels of beer and two dozen hens. The town hall is now demanding compensation from the duke's chamberlain.",
-      "type": "D",
-      "icon": "🛡️",
-      "source": "local_events",
-      "tick": 440,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 88
-    },
-    {
-      "text": "Ztratil se klíč od spíže. Po třech dnech pátrání byl nalezen v kapse bratra spíže. Bratr spíže si nevzpomíná, jak se tam dostal. Opat mu přidělil klíč na těžkém železném řetězu kolem krku.",
-      "text_cs": "Ztratil se klíč od spíže. Po třech dnech pátrání byl nalezen v kapse bratra spíže. Bratr spíže si nevzpomíná, jak se tam dostal. Opat mu přidělil klíč na těžkém železném řetězu kolem krku.",
-      "text_en": "The pantry key went missing. After three days of searching, it was found in the pocket of the pantry brother. The pantry brother does not remember how it got there. The abbot assigned him a key on a heavy iron chain around his neck.",
-      "type": "A",
-      "icon": "🗝️",
-      "source": "monastery_internal",
-      "tick": 440,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 88
-    },
-    {
-      "text": "Z Mohuče: Prý se oním strojem vytisklo dílo celé, Písmo svaté samo, ve mnoha výtiscích zcela stejných. Opat tomu kroutil hlavou, řka, že dílo psané rukou má duši, kdežto stroj má jen přesnost.",
-      "text_cs": "Z Mohuče: Prý se oním strojem vytisklo dílo celé, Písmo svaté samo, ve mnoha výtiscích zcela stejných. Opat tomu kroutil hlavou, řka, že dílo psané rukou má duši, kdežto stroj má jen přesnost.",
-      "text_en": "From Mainz: by that machine, it is said, an entire work hath been printed, the Holy Scripture itself, in many copies wholly alike. The abbot shook his head at this, saying a work written by hand hath a soul, whereas the machine hath only exactness.",
-      "type": "A",
-      "icon": "📖",
-      "source": "distant_events",
-      "tick": 439,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 88
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Zápis koronera: Chlapec Matěj, syn tesaře Nováka, spadl do studny na Dolním náměstí. Byl vytažen živý, ale zlomil si ruku a roztrhl kabát. Otec žádá město o opravu poklopu. Město zamítlo.",
+      "text_cs": "Zápis koronera: Chlapec Matěj, syn tesaře Nováka, spadl do studny na Dolním náměstí. Byl vytažen živý, ale zlomil si ruku a roztrhl kabát. Otec žádá město o opravu poklopu. Město zamítlo.",
+      "text_en": "Coroner's record: Boy Matěj, son of carpenter Novák, fell into the well at the Lower Square. He was pulled out alive but broke his arm and tore his coat. His father is asking the town to repair the cover. The town declined.",
+      "type": "A",
+      "icon": "📋",
+      "source": "local_events",
+      "tick": 447,
+      "year": 1465,
+      "season": "Zima",
+      "day": 1
+    },
+    {
+      "text": "Anály z dobývání Hříčan: kněží tam byli od Žižkových upáleni v jedné jizbě. Bratr převor ten zápis předčítá novicům bez komentáře. Komentář není potřeba.",
+      "text_cs": "Anály z dobývání Hříčan: kněží tam byli od Žižkových upáleni v jedné jizbě. Bratr převor ten zápis předčítá novicům bez komentáře. Komentář není potřeba.",
+      "text_en": "The annals on the taking of Hříčany: the priests there were burned by Žižka's men in a single room. Brother prior reads that entry to the novices without comment. No comment is needed.",
+      "type": "A",
+      "icon": "🕯️",
+      "source": "monastery_internal",
+      "tick": 447,
+      "year": 1465,
+      "season": "Zima",
+      "day": 1
+    },
     {
       "text": "Jiskra z kovářské výhně zapálila doškovou střechu na předměstí. Během hodiny lehlo popelem šest stavení chudiny. Purkmistr nařídil strhnout sousední chlévy, aby se oheň dál nešířil.",
       "text_cs": "Jiskra z kovářské výhně zapálila doškovou střechu na předměstí. Během hodiny lehlo popelem šest stavení chudiny. Purkmistr nařídil strhnout sousední chlévy, aby se oheň dál nešířil.",
@@ -2216,33 +2240,21 @@
       "year": 1465,
       "season": "Podzim",
       "day": 89
-    },
-    {
-      "text": "Díky štědrosti cechu místních voskařů získal místní kostel zásobu mohutných svící z čistého včelího vosku na celý rok. Jejich světlo při večerních mších je mnohem jasnější a nečadí jako obyčejné lojové svíčky. Všichni věřící obdivují tu nádhernou podívanou.",
-      "text_cs": "Díky štědrosti cechu místních voskařů získal místní kostel zásobu mohutných svící z čistého včelího vosku na celý rok. Jejich světlo při večerních mších je mnohem jasnější a nečadí jako obyčejné lojové svíčky. Všichni věřící obdivují tu nádhernou podívanou.",
-      "text_en": "Thanks to the generosity of the local wax-makers' guild, the local church received a year's supply of massive candles made of pure beeswax. Their light during evening masses is much brighter and does not soot like ordinary tallow candles. All the faithful admire the beautiful sight.",
-      "type": "A",
-      "icon": "🕯️",
-      "source": "local_events",
-      "tick": 442,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 89
-    },
-    {
-      "text": "Můj brk přestal psát ostře. Musel jsem ho třikrát ořezat, než jsem zjistil, že inkoust, který mi dodal infirmář, obsahuje jemný písek. Má pečlivost byla pošlapána hrubostí materiálu.",
-      "text_cs": "Můj brk přestal psát ostře. Musel jsem ho třikrát ořezat, než jsem zjistil, že inkoust, který mi dodal infirmář, obsahuje jemný písek. Má pečlivost byla pošlapána hrubostí materiálu.",
-      "text_en": "My quill stopped writing sharply. I had to trim it three times before I realized the ink supplied by the infirmarian contains fine sand. My meticulousness has been trampled by the coarseness of the material.",
-      "type": "D",
-      "icon": "🖋️",
-      "source": "monastery_internal",
-      "tick": 441,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 89
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Ze staročeských letopisů: Král Jiří osobně vyrazil v čelo svých žoldnéřů vstříc vojsku Zelenohorské ligy, která opevnila přechody přes Sázavu. Říká se, že jeho přítomnost v sedle způsobila, že mnozí šlechtici se obrátili zpět bez boje. Pán na Poděbradech dosud nezapomněl, jak se vládne mečem.",
+      "text_cs": "Ze staročeských letopisů: Král Jiří osobně vyrazil v čelo svých žoldnéřů vstříc vojsku Zelenohorské ligy, která opevnila přechody přes Sázavu. Říká se, že jeho přítomnost v sedle způsobila, že mnozí šlechtici se obrátili zpět bez boje. Pán na Poděbradech dosud nezapomněl, jak se vládne mečem.",
+      "text_en": "From the Old Czech Chronicles: King George personally rode at the head of his mercenaries to meet the army of the League of Zelená Hora, which had fortified the crossings of the Sázava River. It is said that his presence in the saddle caused many nobles to turn back without a fight. The lord of Poděbrady has not yet forgotten how to rule by the sword.",
+      "type": "B",
+      "icon": "⚔️",
+      "source": "distant_events",
+      "tick": 447,
+      "year": 1465,
+      "season": "Zima",
+      "day": 1
+    },
     {
       "text": "Zpráva z Prahy: Někteří páni z rodu Šternberků list sepsali, v němž se proti králi staví, řkouce, že víru pravou v zemi opouštěti nedají. List koloval mezi šlechtou tajně, než purkmistr o něm zvěděl.",
       "text_cs": "Zpráva z Prahy: Někteří páni z rodu Šternberků list sepsali, v němž se proti králi staví, řkouce, že víru pravou v zemi opouštěti nedají. List koloval mezi šlechtou tajně, než purkmistr o něm zvěděl.",
@@ -2350,24 +2362,12 @@
       "year": 1465,
       "season": "Podzim",
       "day": 86
-    },
-    {
-      "text": "Z Pisy přišla zpráva o rozprášení tlupy žoldnéřů v Ligurech. Společník Datiniho domu Stoldo di Lorenzo ihned vyrazil do Janova, aby skoupil veškerou jejich zbroj. Jakmile bude uzavřen mír, žoldnéři prý vše rozprodají pod cenou — a kupecký dům na tom slušně vydělá.",
-      "text_cs": "Z Pisy přišla zpráva o rozprášení tlupy žoldnéřů v Ligurech. Společník Datiniho domu Stoldo di Lorenzo ihned vyrazil do Janova, aby skoupil veškerou jejich zbroj. Jakmile bude uzavřen mír, žoldnéři prý vše rozprodají pod cenou — a kupecký dům na tom slušně vydělá.",
-      "text_en": "News reached Pisa of the routing of a company of free lances in Liguria. Stoldo di Lorenzo, a partner of the Datini house, hastened to Genoa at once to buy up all their armor. Once peace is made, the mercenaries are expected to sell everything below cost — and the trading house stands to profit handsomely.",
-      "type": "E",
-      "icon": "⚔️",
-      "source": "distant_events",
-      "tick": 435,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 86
     }
   ],
   "church_calendar": {
     "day_of_year": 271,
-    "season": "Podzim",
-    "season_icon": "🍂",
+    "season": "Zima",
+    "season_icon": "❄️",
     "year": 1465,
     "note": null
   }
