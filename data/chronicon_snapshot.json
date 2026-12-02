@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-01T06:36:10.781Z",
-  "valid_until": "2026-12-08T06:36:10.781Z",
+  "generated": "2026-12-02T07:44:24.356Z",
+  "valid_until": "2026-12-09T07:44:24.356Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -16,7 +16,11 @@
     "guilds_noticed"
   ],
   "feast": null,
-  "fast": null,
+  "fast": {
+    "active": true,
+    "name_cs": "Postní středa",
+    "name_en": "Fasting Wednesday"
+  },
   "guilds": {
     "mlynarsky": {
       "label": "Mlynářský cech",
@@ -67,7 +71,7 @@
     "name": "Šedá zima",
     "icon": "☁️",
     "desc": "Zataženo a ticho. Den plyne pomalu.",
-    "tempC": 0,
+    "tempC": -5,
     "windKmH": 8,
     "rainMm": 0,
     "season": 3,
@@ -79,9 +83,9 @@
     "season": 3,
     "season_name": "Zima",
     "season_icon": "❄️",
-    "day": 1,
-    "total_tick": 447,
-    "date_string": "❄️ Zima, Léta Páně 1465, den 1"
+    "day": 2,
+    "total_tick": 448,
+    "date_string": "❄️ Zima, Léta Páně 1465, den 2"
   },
   "actors": [
     {
@@ -90,22 +94,22 @@
       "label_en": "The Lordship",
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
-      "wealth": 68,
-      "mood": 70,
+      "wealth": 65,
+      "mood": 63,
       "stores": 0,
       "status": "stable",
       "relations": {
         "mlynar": 39.00000000000002,
-        "kovar": 29.00000000000002,
+        "kovar": 29.600000000000023,
         "uhlic": 18.400000000000002,
         "vorar": 19.000000000000004,
         "rybnikar": 27.80000000000002,
         "prevoznik": 49.00000000000002,
         "valach": 24.000000000000018,
-        "klaster": -1.6000000000000032,
+        "klaster": -1.000000000000003,
         "vcelar": 19.000000000000004,
-        "sklar": 18.400000000000002,
-        "zvonar": 29.20000000000001
+        "sklar": 19.000000000000004,
+        "zvonar": 29.80000000000001
       }
     },
     {
@@ -115,21 +119,21 @@
       "profession": "Mlynář",
       "profession_en": "Miller",
       "wealth": 97,
-      "mood": 75,
-      "stores": 5,
-      "status": "prosperujici",
+      "mood": 74,
+      "stores": 3,
+      "status": "stable",
       "relations": {
         "vrchnost": 39.00000000000002,
-        "kovar": 49.00000000000002,
-        "uhlic": 13.399999999999995,
-        "vorar": 29.00000000000002,
-        "rybnikar": -28.59999999999998,
-        "prevoznik": 19.000000000000004,
-        "valach": 8.999999999999998,
-        "klaster": 18.400000000000002,
-        "vcelar": 8.999999999999998,
-        "sklar": 13.399999999999995,
-        "zvonar": 9.199999999999998
+        "kovar": 49.60000000000002,
+        "uhlic": 13.999999999999995,
+        "vorar": 29.600000000000023,
+        "rybnikar": -27.99999999999998,
+        "prevoznik": 19.600000000000005,
+        "valach": 9.599999999999998,
+        "klaster": 19.000000000000004,
+        "vcelar": 9.599999999999998,
+        "sklar": 13.999999999999995,
+        "zvonar": 9.799999999999997
       }
     },
     {
@@ -138,22 +142,22 @@
       "label_en": "The Blacksmith",
       "profession": "Kovář",
       "profession_en": "Blacksmith",
-      "wealth": 99,
-      "mood": 79,
-      "stores": 3,
+      "wealth": 96,
+      "mood": 87,
+      "stores": 4,
       "status": "prosperujici",
       "relations": {
-        "vrchnost": 35.00000000000002,
-        "mlynar": 49.00000000000002,
-        "uhlic": 58.40000000000002,
-        "vorar": 8.999999999999998,
-        "rybnikar": 7.799999999999998,
-        "prevoznik": 8.999999999999998,
-        "valach": 29.00000000000002,
-        "klaster": 7.799999999999998,
-        "vcelar": 24.000000000000018,
-        "sklar": 28.40000000000002,
-        "zvonar": 49.20000000000001
+        "vrchnost": 35.60000000000002,
+        "mlynar": 49.60000000000002,
+        "uhlic": 59.00000000000002,
+        "vorar": 9.599999999999998,
+        "rybnikar": 8.399999999999999,
+        "prevoznik": 9.599999999999998,
+        "valach": 29.600000000000023,
+        "klaster": 8.399999999999999,
+        "vcelar": 24.60000000000002,
+        "sklar": 29.00000000000002,
+        "zvonar": 49.80000000000001
       }
     },
     {
@@ -163,21 +167,21 @@
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
       "wealth": 100,
-      "mood": 72,
-      "stores": 2,
+      "mood": 70,
+      "stores": 1,
       "status": "stable",
       "relations": {
         "vrchnost": 18.400000000000002,
-        "mlynar": 13.399999999999995,
-        "kovar": 58.40000000000002,
+        "mlynar": 13.999999999999995,
+        "kovar": 59.00000000000002,
         "vorar": 8.999999999999998,
-        "rybnikar": 7.799999999999998,
-        "prevoznik": 8.999999999999998,
+        "rybnikar": 8.399999999999999,
+        "prevoznik": 9.599999999999998,
         "valach": 13.399999999999995,
-        "klaster": 8.399999999999999,
+        "klaster": 8.999999999999998,
         "vcelar": 8.999999999999998,
-        "sklar": 53.40000000000002,
-        "zvonar": 44.20000000000001
+        "sklar": 54.00000000000002,
+        "zvonar": 44.80000000000001
       }
     },
     {
@@ -187,21 +191,21 @@
       "profession": "Vorař",
       "profession_en": "Raftsman",
       "wealth": 100,
-      "mood": 75,
-      "stores": 2,
+      "mood": 67,
+      "stores": 0,
       "status": "stable",
       "relations": {
         "vrchnost": 19.000000000000004,
-        "mlynar": 29.00000000000002,
-        "kovar": 8.999999999999998,
+        "mlynar": 29.600000000000023,
+        "kovar": 9.599999999999998,
         "uhlic": 8.999999999999998,
-        "rybnikar": -21.59999999999998,
+        "rybnikar": -20.99999999999998,
         "prevoznik": 24.000000000000018,
         "valach": 8.999999999999998,
-        "klaster": 8.399999999999999,
+        "klaster": 8.999999999999998,
         "vcelar": 8.999999999999998,
-        "sklar": 8.999999999999998,
-        "zvonar": 4.2
+        "sklar": 9.599999999999998,
+        "zvonar": 4.8
       }
     },
     {
@@ -210,22 +214,22 @@
       "label_en": "The Pondkeeper",
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
-      "wealth": 99,
-      "mood": 74,
-      "stores": 5,
-      "status": "prosperujici",
+      "wealth": 100,
+      "mood": 80,
+      "stores": 3,
+      "status": "stable",
       "relations": {
         "vrchnost": 27.80000000000002,
-        "mlynar": -26.59999999999998,
-        "kovar": 7.799999999999998,
-        "uhlic": 7.799999999999998,
-        "vorar": -21.59999999999998,
-        "prevoznik": 8.399999999999999,
-        "valach": 8.399999999999999,
-        "klaster": 60.80000000000002,
-        "vcelar": 8.399999999999999,
-        "sklar": 7.799999999999998,
-        "zvonar": 4.2
+        "mlynar": -25.99999999999998,
+        "kovar": 8.399999999999999,
+        "uhlic": 8.399999999999999,
+        "vorar": -20.99999999999998,
+        "prevoznik": 8.999999999999998,
+        "valach": 8.999999999999998,
+        "klaster": 61.40000000000002,
+        "vcelar": 8.999999999999998,
+        "sklar": 8.399999999999999,
+        "zvonar": 4.8
       }
     },
     {
@@ -234,22 +238,22 @@
       "label_en": "The Ferryman",
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
-      "wealth": 98,
-      "mood": 82,
-      "stores": 5,
-      "status": "prosperujici",
+      "wealth": 100,
+      "mood": 75,
+      "stores": 3,
+      "status": "stable",
       "relations": {
         "vrchnost": 49.00000000000002,
-        "mlynar": 19.000000000000004,
-        "kovar": 8.999999999999998,
-        "uhlic": 8.999999999999998,
+        "mlynar": 19.600000000000005,
+        "kovar": 9.599999999999998,
+        "uhlic": 9.599999999999998,
         "vorar": 24.000000000000018,
-        "rybnikar": 8.399999999999999,
-        "valach": 8.999999999999998,
-        "klaster": 8.399999999999999,
-        "vcelar": 8.999999999999998,
-        "sklar": 19.000000000000004,
-        "zvonar": 14.199999999999998
+        "rybnikar": 8.999999999999998,
+        "valach": 9.599999999999998,
+        "klaster": 8.999999999999998,
+        "vcelar": 9.599999999999998,
+        "sklar": 19.600000000000005,
+        "zvonar": 14.799999999999997
       }
     },
     {
@@ -258,22 +262,22 @@
       "label_en": "The Shepherd",
       "profession": "Valach",
       "profession_en": "Shepherd",
-      "wealth": 99,
-      "mood": 75,
-      "stores": 1,
+      "wealth": 100,
+      "mood": 72,
+      "stores": 0,
       "status": "stable",
       "relations": {
         "vrchnost": 24.000000000000018,
-        "mlynar": 8.999999999999998,
-        "kovar": 29.00000000000002,
+        "mlynar": 9.599999999999998,
+        "kovar": 29.600000000000023,
         "uhlic": 13.399999999999995,
         "vorar": 8.999999999999998,
-        "rybnikar": 8.399999999999999,
-        "prevoznik": 8.999999999999998,
-        "klaster": 28.40000000000002,
+        "rybnikar": 8.999999999999998,
+        "prevoznik": 9.599999999999998,
+        "klaster": 29.00000000000002,
         "vcelar": 8.999999999999998,
-        "sklar": 8.399999999999999,
-        "zvonar": 4.2
+        "sklar": 8.999999999999998,
+        "zvonar": 4.8
       }
     },
     {
@@ -282,22 +286,22 @@
       "label_en": "The Abbot",
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
-      "wealth": 99,
-      "mood": 82,
+      "wealth": 100,
+      "mood": 100,
       "stores": 2,
       "status": "prosperujici",
       "relations": {
-        "vrchnost": -1.6000000000000032,
-        "mlynar": 18.400000000000002,
-        "kovar": 15.799999999999997,
-        "uhlic": 8.399999999999999,
-        "vorar": 8.399999999999999,
-        "rybnikar": 52.80000000000002,
-        "prevoznik": 8.399999999999999,
-        "valach": 28.40000000000002,
-        "vcelar": 43.40000000000002,
-        "sklar": 32.80000000000002,
-        "zvonar": 34.20000000000001
+        "vrchnost": -1.000000000000003,
+        "mlynar": 19.000000000000004,
+        "kovar": 16.4,
+        "uhlic": 8.999999999999998,
+        "vorar": 8.999999999999998,
+        "rybnikar": 53.40000000000002,
+        "prevoznik": 8.999999999999998,
+        "valach": 29.00000000000002,
+        "vcelar": 44.00000000000002,
+        "sklar": 33.40000000000002,
+        "zvonar": 34.80000000000001
       }
     },
     {
@@ -306,22 +310,22 @@
       "label_en": "The Beekeeper",
       "profession": "Včelař",
       "profession_en": "Beekeeper",
-      "wealth": 96,
-      "mood": 80,
-      "stores": 3,
-      "status": "prosperujici",
+      "wealth": 100,
+      "mood": 71,
+      "stores": 1,
+      "status": "stable",
       "relations": {
         "vrchnost": 19.000000000000004,
-        "mlynar": 8.999999999999998,
-        "kovar": 24.000000000000018,
+        "mlynar": 9.599999999999998,
+        "kovar": 24.60000000000002,
         "uhlic": 8.999999999999998,
         "vorar": 8.999999999999998,
-        "rybnikar": 8.399999999999999,
-        "prevoznik": 8.999999999999998,
+        "rybnikar": 8.999999999999998,
+        "prevoznik": 9.599999999999998,
         "valach": 8.999999999999998,
-        "klaster": 43.40000000000002,
-        "sklar": 13.999999999999995,
-        "zvonar": 14.199999999999998
+        "klaster": 44.00000000000002,
+        "sklar": 14.599999999999994,
+        "zvonar": 14.799999999999997
       }
     },
     {
@@ -330,30 +334,30 @@
       "label_en": "The Glassmaker",
       "profession": "Sklář",
       "profession_en": "Glassmaker",
-      "wealth": 96,
-      "mood": 75,
+      "wealth": 95,
+      "mood": 74,
       "stores": 1,
       "status": "stable",
       "itemStock": {
-        "glass_goblet": 5.687499999999999,
-        "glass_vase": 1.9500000000000006,
-        "glass_pitcher": 2.4374999999999996,
-        "naramek_sklo_zeleny": 6.500000000000002,
-        "naramek_sklo_hnedy": 6.500000000000002,
-        "naramek_sklo_modry": 1.3
+        "glass_goblet": 6,
+        "glass_vase": 2.0580000000000007,
+        "glass_pitcher": 2.5725,
+        "naramek_sklo_zeleny": 6.860000000000002,
+        "naramek_sklo_hnedy": 6.860000000000002,
+        "naramek_sklo_modry": 1.372
       },
       "relations": {
-        "vrchnost": 18.400000000000002,
-        "mlynar": 13.399999999999995,
-        "kovar": 28.40000000000002,
-        "uhlic": 53.40000000000002,
-        "vorar": 8.999999999999998,
-        "rybnikar": 7.799999999999998,
-        "prevoznik": 19.000000000000004,
-        "valach": 8.399999999999999,
-        "klaster": 32.80000000000002,
-        "vcelar": 13.999999999999995,
-        "zvonar": 19.200000000000006
+        "vrchnost": 19.000000000000004,
+        "mlynar": 13.999999999999995,
+        "kovar": 29.00000000000002,
+        "uhlic": 54.00000000000002,
+        "vorar": 9.599999999999998,
+        "rybnikar": 8.399999999999999,
+        "prevoznik": 19.600000000000005,
+        "valach": 8.999999999999998,
+        "klaster": 33.40000000000002,
+        "vcelar": 14.599999999999994,
+        "zvonar": 19.800000000000008
       }
     },
     {
@@ -362,30 +366,30 @@
       "label_en": "The Bellfounder",
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
-      "wealth": 94,
-      "mood": 82,
-      "stores": 2,
+      "wealth": 100,
+      "mood": 100,
+      "stores": 1,
       "status": "stable",
       "relations": {
-        "vrchnost": 29.20000000000001,
-        "mlynar": 9.199999999999998,
-        "kovar": 49.20000000000001,
-        "uhlic": 44.20000000000001,
-        "vorar": 4.2,
-        "rybnikar": 4.2,
-        "prevoznik": 14.199999999999998,
-        "valach": 4.2,
-        "klaster": 34.20000000000001,
-        "vcelar": 14.199999999999998,
-        "sklar": 19.200000000000006
+        "vrchnost": 29.80000000000001,
+        "mlynar": 9.799999999999997,
+        "kovar": 49.80000000000001,
+        "uhlic": 44.80000000000001,
+        "vorar": 4.8,
+        "rybnikar": 4.8,
+        "prevoznik": 14.799999999999997,
+        "valach": 4.8,
+        "klaster": 34.80000000000001,
+        "vcelar": 14.799999999999997,
+        "sklar": 19.800000000000008
       }
     }
   ],
   "region": {
-    "tension": 12,
+    "tension": 15,
     "goldenAge": true,
     "totalFuneralEvents": 0,
-    "population": 10119
+    "population": 10129
   },
   "advisory_events": [
     {
@@ -459,30 +463,24 @@
       ]
     },
     {
-      "id": "vypujcka_15",
-      "icon": "📤",
-      "kind": "vypujcka",
-      "contactId": "zvonar",
-      "durationDays": 14,
-      "title_cs": "Žádost o opis",
-      "title_en": "A request to copy",
-      "text_cs": "Zvonař by rád nechal knihu opsat vlastním písařem a potřebuje ji na 14 dní mimo klášter. Nabízí zástavu.",
-      "text_en": "The Bellfounder would like to have the book copied by his own scribe and needs it away from the monastery for 14 days. He offers a pledge.",
+      "id": "ctenar_16",
+      "icon": "📖",
+      "kind": "ctenar",
+      "contactId": "prevoznik",
+      "title_cs": "Prostá zvědavost",
+      "title_en": "Simple curiosity",
+      "text_cs": "Převozník je v kraji známý svou zvědavostí — doslechl se o vaší knihovně a rád by nahlédl, co ukrývá, aspoň na jedno odpoledne.",
+      "text_en": "The Ferryman is known in these parts for his curiosity — word of your library reached him, and he would like to see what it holds, if only for an afternoon.",
       "choices": [
         {
-          "id": "accept_standard",
-          "label_cs": "Přijmout za nabídnutou zástavu",
-          "label_en": "Accept the offered pledge"
-        },
-        {
-          "id": "accept_higher",
-          "label_cs": "Žádat vyšší zástavu",
-          "label_en": "Demand a higher pledge"
+          "id": "accept",
+          "label_cs": "Přijmout do Studovny",
+          "label_en": "Receive in the study room"
         },
         {
           "id": "decline",
-          "label_cs": "Odmítnout",
-          "label_en": "Decline"
+          "label_cs": "Zdvořile odmítnout",
+          "label_en": "Politely decline"
         }
       ]
     }
@@ -1880,6 +1878,42 @@
   ],
   "chronicle": [
     {
+      "text": "Ze starých zápisků: Tvrz, jež kdysi stávala na kopci u řeky, dosud leží v rozvalinách z dob válek husitských. Pastýři ovce mezi kameny pasou, nikdo ji znovu nestavěl. Země pamatuje déle než lidé.",
+      "text_cs": "Ze starých zápisků: Tvrz, jež kdysi stávala na kopci u řeky, dosud leží v rozvalinách z dob válek husitských. Pastýři ovce mezi kameny pasou, nikdo ji znovu nestavěl. Země pamatuje déle než lidé.",
+      "text_en": "From old notes: the fortress that once stood upon the hill by the river lieth yet in ruin from the Hussite wars. Shepherds graze their sheep among the stones; none hath rebuilt it. The land remembereth longer than men.",
+      "type": "D",
+      "icon": "🏚️",
+      "source": "distant_events",
+      "tick": 448,
+      "year": 1465,
+      "season": "Zima",
+      "day": 2
+    },
+    {
+      "text": "Zápis koronera: Dřevorubec Jíra kácel starou jedli na svazích Hostýna, když se kmen nečekaně rozštípl a srazil ho k zemi. Zemřel na vnitřní krvácení dříve, než ho tovaryši donesli do vsi.",
+      "text_cs": "Zápis koronera: Dřevorubec Jíra kácel starou jedli na svazích Hostýna, když se kmen nečekaně rozštípl a srazil ho k zemi. Zemřel na vnitřní krvácení dříve, než ho tovaryši donesli do vsi.",
+      "text_en": "Coroner's record: Woodcutter Jíra was felling an old fir on the slopes of Hostýn when the trunk unexpectedly splintered and struck him down. He died of internal bleeding before his journeymen could carry him to the village.",
+      "type": "A",
+      "icon": "🌲",
+      "source": "local_events",
+      "tick": 448,
+      "year": 1465,
+      "season": "Zima",
+      "day": 2
+    },
+    {
+      "text": "Má teorie o prospěšnosti konzumace křídy proti žaludečním vředům byla dnes otestována. Bratr skriptor si ji olízl omylem a přežil. Zítra nabídnu prášek z vápence celému sboru.",
+      "text_cs": "Má teorie o prospěšnosti konzumace křídy proti žaludečním vředům byla dnes otestována. Bratr skriptor si ji olízl omylem a přežil. Zítra nabídnu prášek z vápence celému sboru.",
+      "text_en": "My theory about the benefits of consuming chalk against stomach ulcers was tested today. Brother scribe licked it by mistake and survived. Tomorrow I will offer limestone powder to the whole choir.",
+      "type": "E",
+      "icon": "🩹",
+      "source": "monastery_internal",
+      "tick": 448,
+      "year": 1465,
+      "season": "Zima",
+      "day": 2
+    },
+    {
       "text": "Ze staročeských letopisů: Král Jiří osobně vyrazil v čelo svých žoldnéřů vstříc vojsku Zelenohorské ligy, která opevnila přechody přes Sázavu. Říká se, že jeho přítomnost v sedle způsobila, že mnozí šlechtici se obrátili zpět bez boje. Pán na Poděbradech dosud nezapomněl, jak se vládne mečem.",
       "text_cs": "Ze staročeských letopisů: Král Jiří osobně vyrazil v čelo svých žoldnéřů vstříc vojsku Zelenohorské ligy, která opevnila přechody přes Sázavu. Říká se, že jeho přítomnost v sedle způsobila, že mnozí šlechtici se obrátili zpět bez boje. Pán na Poděbradech dosud nezapomněl, jak se vládne mečem.",
       "text_en": "From the Old Czech Chronicles: King George personally rode at the head of his mercenaries to meet the army of the League of Zelená Hora, which had fortified the crossings of the Sázava River. It is said that his presence in the saddle caused many nobles to turn back without a fight. The lord of Poděbrady has not yet forgotten how to rule by the sword.",
@@ -2082,45 +2116,33 @@
       "year": 1465,
       "season": "Podzim",
       "day": 89
-    },
-    {
-      "text": "Díky štědrosti cechu místních voskařů získal místní kostel zásobu mohutných svící z čistého včelího vosku na celý rok. Jejich světlo při večerních mších je mnohem jasnější a nečadí jako obyčejné lojové svíčky. Všichni věřící obdivují tu nádhernou podívanou.",
-      "text_cs": "Díky štědrosti cechu místních voskařů získal místní kostel zásobu mohutných svící z čistého včelího vosku na celý rok. Jejich světlo při večerních mších je mnohem jasnější a nečadí jako obyčejné lojové svíčky. Všichni věřící obdivují tu nádhernou podívanou.",
-      "text_en": "Thanks to the generosity of the local wax-makers' guild, the local church received a year's supply of massive candles made of pure beeswax. Their light during evening masses is much brighter and does not soot like ordinary tallow candles. All the faithful admire the beautiful sight.",
-      "type": "A",
-      "icon": "🕯️",
-      "source": "local_events",
-      "tick": 442,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 89
-    },
-    {
-      "text": "Ze zpráv z Čech: Posel jeden vyprávěl, že na jihu prý páni mezi sebou hovoří o válce, jež teprve přijít má, ne o té minulé. Bratři se modlí, aby zvěst ta zůstala jen zvěstí.",
-      "text_cs": "Ze zpráv z Čech: Posel jeden vyprávěl, že na jihu prý páni mezi sebou hovoří o válce, jež teprve přijít má, ne o té minulé. Bratři se modlí, aby zvěst ta zůstala jen zvěstí.",
-      "text_en": "From reports from Bohemia: a certain messenger told that in the south the lords speak among themselves of a war yet to come, not the one past. The brothers pray that this report remain but a report.",
-      "type": "B",
-      "icon": "🌫️",
-      "source": "distant_events",
-      "tick": 441,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 89
-    },
-    {
-      "text": "Můj brk přestal psát ostře. Musel jsem ho třikrát ořezat, než jsem zjistil, že inkoust, který mi dodal infirmář, obsahuje jemný písek. Má pečlivost byla pošlapána hrubostí materiálu.",
-      "text_cs": "Můj brk přestal psát ostře. Musel jsem ho třikrát ořezat, než jsem zjistil, že inkoust, který mi dodal infirmář, obsahuje jemný písek. Má pečlivost byla pošlapána hrubostí materiálu.",
-      "text_en": "My quill stopped writing sharply. I had to trim it three times before I realized the ink supplied by the infirmarian contains fine sand. My meticulousness has been trampled by the coarseness of the material.",
-      "type": "D",
-      "icon": "🖋️",
-      "source": "monastery_internal",
-      "tick": 441,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 89
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Zápis koronera: Dřevorubec Jíra kácel starou jedli na svazích Hostýna, když se kmen nečekaně rozštípl a srazil ho k zemi. Zemřel na vnitřní krvácení dříve, než ho tovaryši donesli do vsi.",
+      "text_cs": "Zápis koronera: Dřevorubec Jíra kácel starou jedli na svazích Hostýna, když se kmen nečekaně rozštípl a srazil ho k zemi. Zemřel na vnitřní krvácení dříve, než ho tovaryši donesli do vsi.",
+      "text_en": "Coroner's record: Woodcutter Jíra was felling an old fir on the slopes of Hostýn when the trunk unexpectedly splintered and struck him down. He died of internal bleeding before his journeymen could carry him to the village.",
+      "type": "A",
+      "icon": "🌲",
+      "source": "local_events",
+      "tick": 448,
+      "year": 1465,
+      "season": "Zima",
+      "day": 2
+    },
+    {
+      "text": "Má teorie o prospěšnosti konzumace křídy proti žaludečním vředům byla dnes otestována. Bratr skriptor si ji olízl omylem a přežil. Zítra nabídnu prášek z vápence celému sboru.",
+      "text_cs": "Má teorie o prospěšnosti konzumace křídy proti žaludečním vředům byla dnes otestována. Bratr skriptor si ji olízl omylem a přežil. Zítra nabídnu prášek z vápence celému sboru.",
+      "text_en": "My theory about the benefits of consuming chalk against stomach ulcers was tested today. Brother scribe licked it by mistake and survived. Tomorrow I will offer limestone powder to the whole choir.",
+      "type": "E",
+      "icon": "🩹",
+      "source": "monastery_internal",
+      "tick": 448,
+      "year": 1465,
+      "season": "Zima",
+      "day": 2
+    },
     {
       "text": "Zápis koronera: Chlapec Matěj, syn tesaře Nováka, spadl do studny na Dolním náměstí. Byl vytažen živý, ale zlomil si ruku a roztrhl kabát. Otec žádá město o opravu poklopu. Město zamítlo.",
       "text_cs": "Zápis koronera: Chlapec Matěj, syn tesaře Nováka, spadl do studny na Dolním náměstí. Byl vytažen živý, ale zlomil si ruku a roztrhl kabát. Otec žádá město o opravu poklopu. Město zamítlo.",
@@ -2216,33 +2238,21 @@
       "year": 1465,
       "season": "Podzim",
       "day": 90
-    },
-    {
-      "text": "Stará bylinkářka z okraje města byla nalezena oběšená na trámu ve své chalupě. Místní o ní dlouho šířili zvěsti, že svými odvary uhranula dobytek i děti. Koroner případ rychle uzavřel, aby předešel případnému lynčování ze strany pobouřeného davu.",
-      "text_cs": "Stará bylinkářka z okraje města byla nalezena oběšená na trámu ve své chalupě. Místní o ní dlouho šířili zvěsti, že svými odvary uhranula dobytek i děti. Koroner případ rychle uzavřel, aby předešel případnému lynčování ze strany pobouřeného davu.",
-      "text_en": "An old herbalist from the edge of town was found hanged from a beam in her cottage. Locals had long spread rumors that her decoctions had hexed cattle and children. The coroner quickly closed the case to prevent a potential lynching by an outraged mob.",
-      "type": "A",
-      "icon": "⚖️",
-      "source": "local_events",
-      "tick": 443,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 89
-    },
-    {
-      "text": "Z análů: biskup Jan z Dražic, sedmadvacátý na pražském stolci, zemřel poté, co založil klášter, špitál i kamenný most v Roudnici a dal zhotovit stříbrný náhrobek svatému Vojtěchovi. Bratr převor dodává: biskupy soudí kámen, který po nich zůstal.",
-      "text_cs": "Z análů: biskup Jan z Dražic, sedmadvacátý na pražském stolci, zemřel poté, co založil klášter, špitál i kamenný most v Roudnici a dal zhotovit stříbrný náhrobek svatému Vojtěchovi. Bratr převor dodává: biskupy soudí kámen, který po nich zůstal.",
-      "text_en": "From the annals: Bishop John of Dražice, twenty-seventh on the see of Prague, died after founding a monastery, a hospital and a stone bridge at Roudnice, and having a silver tomb wrought for St Adalbert. Brother prior adds: bishops are judged by the stone they leave behind.",
-      "type": "A",
-      "icon": "⛪",
-      "source": "monastery_internal",
-      "tick": 443,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 89
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Ze starých zápisků: Tvrz, jež kdysi stávala na kopci u řeky, dosud leží v rozvalinách z dob válek husitských. Pastýři ovce mezi kameny pasou, nikdo ji znovu nestavěl. Země pamatuje déle než lidé.",
+      "text_cs": "Ze starých zápisků: Tvrz, jež kdysi stávala na kopci u řeky, dosud leží v rozvalinách z dob válek husitských. Pastýři ovce mezi kameny pasou, nikdo ji znovu nestavěl. Země pamatuje déle než lidé.",
+      "text_en": "From old notes: the fortress that once stood upon the hill by the river lieth yet in ruin from the Hussite wars. Shepherds graze their sheep among the stones; none hath rebuilt it. The land remembereth longer than men.",
+      "type": "D",
+      "icon": "🏚️",
+      "source": "distant_events",
+      "tick": 448,
+      "year": 1465,
+      "season": "Zima",
+      "day": 2
+    },
     {
       "text": "Ze staročeských letopisů: Král Jiří osobně vyrazil v čelo svých žoldnéřů vstříc vojsku Zelenohorské ligy, která opevnila přechody přes Sázavu. Říká se, že jeho přítomnost v sedle způsobila, že mnozí šlechtici se obrátili zpět bez boje. Pán na Poděbradech dosud nezapomněl, jak se vládne mečem.",
       "text_cs": "Ze staročeských letopisů: Král Jiří osobně vyrazil v čelo svých žoldnéřů vstříc vojsku Zelenohorské ligy, která opevnila přechody přes Sázavu. Říká se, že jeho přítomnost v sedle způsobila, že mnozí šlechtici se obrátili zpět bez boje. Pán na Poděbradech dosud nezapomněl, jak se vládne mečem.",
@@ -2350,22 +2360,10 @@
       "year": 1465,
       "season": "Podzim",
       "day": 87
-    },
-    {
-      "text": "Z českých zemí: Knihy psané proti králi po krajích kolují, opisované rukou v noci. Kdo je čte, mlčí, kdo je má, skrývá. Kněz jeden je v kostele veřejně spálil, lid mlčky přihlížel.",
-      "text_cs": "Z českých zemí: Knihy psané proti králi po krajích kolují, opisované rukou v noci. Kdo je čte, mlčí, kdo je má, skrývá. Kněz jeden je v kostele veřejně spálil, lid mlčky přihlížel.",
-      "text_en": "From the Bohemian lands: books written against the king circulate through the countryside, copied by hand in the night. Whoso readeth them holdeth his peace; whoso hath them, hideth them. One priest burned them openly in the church; the people watched in silence.",
-      "type": "A",
-      "icon": "📖",
-      "source": "distant_events",
-      "tick": 436,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 86
     }
   ],
   "church_calendar": {
-    "day_of_year": 271,
+    "day_of_year": 272,
     "season": "Zima",
     "season_icon": "❄️",
     "year": 1465,
