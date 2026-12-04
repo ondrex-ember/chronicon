@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-04T08:54:24.803Z",
-  "valid_until": "2026-12-11T08:54:24.803Z",
+  "generated": "2026-12-04T18:51:43.772Z",
+  "valid_until": "2026-12-11T18:51:43.772Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -67,10 +67,13 @@
     "active": false
   },
   "weather": {
-    "key": "winter_thaw",
-    "name": "Obleva",
-    "icon": "🌧",
-    "desc": "Neočekávaná obleva. Dřevo vydrží déle.",
+    "key": "winter_grey",
+    "name": "Šedá zima",
+    "icon": "☁️",
+    "desc": "Zataženo a ticho. Den plyne pomalu.",
+    "tempC": -1,
+    "windKmH": 3,
+    "rainMm": 0,
     "season": 3,
     "modifier_grain": 1,
     "modifier_wood": 1
@@ -81,7 +84,7 @@
     "season_name": "Zima",
     "season_icon": "❄️",
     "day": 4,
-    "total_tick": 450,
+    "total_tick": 451,
     "date_string": "❄️ Zima, Léta Páně 1465, den 4"
   },
   "actors": [
@@ -91,7 +94,7 @@
       "label_en": "The Lordship",
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
-      "wealth": 64,
+      "wealth": 63,
       "mood": 67,
       "stores": 0,
       "status": "stable",
@@ -115,8 +118,8 @@
       "label_en": "The Miller",
       "profession": "Mlynář",
       "profession_en": "Miller",
-      "wealth": 98,
-      "mood": 71,
+      "wealth": 97,
+      "mood": 72,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -140,7 +143,7 @@
       "profession": "Kovář",
       "profession_en": "Blacksmith",
       "wealth": 95,
-      "mood": 82,
+      "mood": 81,
       "stores": 4,
       "status": "prosperujici",
       "relations": {
@@ -164,7 +167,7 @@
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
       "wealth": 99,
-      "mood": 71,
+      "mood": 72,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -188,7 +191,7 @@
       "profession": "Vorař",
       "profession_en": "Raftsman",
       "wealth": 98,
-      "mood": 69,
+      "mood": 68,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -211,8 +214,8 @@
       "label_en": "The Pondkeeper",
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
-      "wealth": 100,
-      "mood": 82,
+      "wealth": 99,
+      "mood": 83,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -260,7 +263,7 @@
       "profession": "Valach",
       "profession_en": "Shepherd",
       "wealth": 100,
-      "mood": 70,
+      "mood": 72,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -284,7 +287,7 @@
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
       "wealth": 100,
-      "mood": 96,
+      "mood": 95,
       "stores": 2,
       "status": "prosperujici",
       "relations": {
@@ -308,7 +311,7 @@
       "profession": "Včelař",
       "profession_en": "Beekeeper",
       "wealth": 100,
-      "mood": 72,
+      "mood": 71,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -331,8 +334,8 @@
       "label_en": "The Glassmaker",
       "profession": "Sklář",
       "profession_en": "Glassmaker",
-      "wealth": 95,
-      "mood": 76,
+      "wealth": 96,
+      "mood": 78,
       "stores": 1,
       "status": "stable",
       "itemStock": {
@@ -363,8 +366,8 @@
       "label_en": "The Bellfounder",
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
-      "wealth": 100,
-      "mood": 95,
+      "wealth": 99,
+      "mood": 93,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -1875,6 +1878,42 @@
   ],
   "chronicle": [
     {
+      "text": "Z českých zemí zpráva stará: Páni se prý spolčili, slib daný před oltářem, že víru otců svých brániti budou, byť proti králi samému. Co z toho vzejde, ví jen Bůh a oni sami.",
+      "text_cs": "Z českých zemí zpráva stará: Páni se prý spolčili, slib daný před oltářem, že víru otců svých brániti budou, byť proti králi samému. Co z toho vzejde, ví jen Bůh a oni sami.",
+      "text_en": "An old report from the Bohemian lands: lords are said to have banded together, vowing before the altar to defend the faith of their fathers, even against the king himself. What shall come of it, God alone knoweth, and they themselves.",
+      "type": "C",
+      "icon": "🤝",
+      "source": "distant_events",
+      "tick": 451,
+      "year": 1465,
+      "season": "Zima",
+      "day": 4
+    },
+    {
+      "text": "Mistr zvonař po třech měsících náročné práce úspěšně odlil nový bronzový zvon pro tamní farní kostel. Dnes proběhlo jeho slavnostní svěcení a zavěšení do věže za jásotu stovek měšťanů. Jeho čistý hlas nyní odhání bouřkové mraky široko daleko.",
+      "text_cs": "Mistr zvonař po třech měsících náročné práce úspěšně odlil nový bronzový zvon pro tamní farní kostel. Dnes proběhlo jeho slavnostní svěcení a zavěšení do věže za jásotu stovek měšťanů. Jeho čistý hlas nyní odhání bouřkové mraky široko daleko.",
+      "text_en": "After three months of arduous work, the master bell-founder successfully cast a new bronze bell for the local parish church. Today it was solemnly consecrated and hoisted into the tower amid the cheering of hundreds of burghers. Its clear voice now drives storm clouds away far and wide.",
+      "type": "E",
+      "icon": "🔔",
+      "source": "local_events",
+      "tick": 451,
+      "year": 1465,
+      "season": "Zima",
+      "day": 4
+    },
+    {
+      "text": "Můj nový obklad ze zelných listů a bláta měl vyléčit bratrovu dnu. Bohužel, bláto zaschlo tak tvrdě, že se bratr nemůže pohnout. Ale nestěžuje si na bolest kloubů, léčba je tedy zjevně úspěšná.",
+      "text_cs": "Můj nový obklad ze zelných listů a bláta měl vyléčit bratrovu dnu. Bohužel, bláto zaschlo tak tvrdě, že se bratr nemůže pohnout. Ale nestěžuje si na bolest kloubů, léčba je tedy zjevně úspěšná.",
+      "text_en": "My new compress of cabbage leaves and mud was supposed to cure the brother's gout. Unfortunately, the mud dried so hard that the brother cannot move. But he doesn't complain of joint pain, so the treatment is clearly a success.",
+      "type": "D",
+      "icon": "💊",
+      "source": "monastery_internal",
+      "tick": 451,
+      "year": 1465,
+      "season": "Zima",
+      "day": 4
+    },
+    {
       "text": "Bohatý donátor, jenž zbohatl na obchodu s dřevem, odkázal tamnímu chrámu nádherně vázaný misál dovezený z Itálie. Stránky jsou z nejčistšího pergamenu a iniciály září plátkovým zlatem. Kniha byla okamžitě připoutána železným řetězem k pultu, aby se zabránilo krádeži.",
       "text_cs": "Bohatý donátor, jenž zbohatl na obchodu s dřevem, odkázal tamnímu chrámu nádherně vázaný misál dovezený z Itálie. Stránky jsou z nejčistšího pergamenu a iniciály září plátkovým zlatem. Kniha byla okamžitě připoutána železným řetězem k pultu, aby se zabránilo krádeži.",
       "text_en": "A wealthy donor, who grew rich from the timber trade, bequeathed to the local church a beautifully bound missal imported from Italy. The pages are of the purest parchment, and the initials shine with gold leaf. The book was immediately shackled to the lectern with an iron chain to prevent theft.",
@@ -2077,45 +2116,33 @@
       "year": 1465,
       "season": "Podzim",
       "day": 90
-    },
-    {
-      "text": "Exemplum o panně, jež chtěla v noci utéci z kláštera: u každých dveří potkala Ukřižovaného. Když padla před obrazem Panny Marie, obraz jí dal políček tak krutý, že ležela do jitra — „Kam jsi chtěla odejít, bláznice?“ Vyznala vše sestrám a v pokání došla Bohu. Novicky se u toho příběhu dívají do země.",
-      "text_cs": "Exemplum o panně, jež chtěla v noci utéci z kláštera: u každých dveří potkala Ukřižovaného. Když padla před obrazem Panny Marie, obraz jí dal políček tak krutý, že ležela do jitra — „Kam jsi chtěla odejít, bláznice?“ Vyznala vše sestrám a v pokání došla Bohu. Novicky se u toho příběhu dívají do země.",
-      "text_en": "An exemplum of a maiden who would flee the convent by night: at every door she met the Crucified. When she fell before the image of Our Lady, the image dealt her a slap so fierce she lay till morning — 'Where did you mean to go, foolish girl?' She confessed all to the sisters and through penance came to God. The novices study the floor at that story.",
-      "type": "B",
-      "icon": "✋",
-      "source": "monastery_internal",
-      "tick": 445,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 90
-    },
-    {
-      "text": "⛈ Bouřka poškodila část uskladněného dřeva.",
-      "text_cs": "⛈ Bouřka poškodila část uskladněného dřeva.",
-      "text_en": null,
-      "type": "A",
-      "icon": "⛈",
-      "source": "weather",
-      "tick": 445,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 90
-    },
-    {
-      "text": "Z Prahy: Zbrojíři na Starém Městě hlásí, že objednávky od panstva jižního vzrostly náhle a beze slova vysvětlení. Král o tom prý ví, ale mlčí, vyčkávaje, co se dál semele.",
-      "text_cs": "Z Prahy: Zbrojíři na Starém Městě hlásí, že objednávky od panstva jižního vzrostly náhle a beze slova vysvětlení. Král o tom prý ví, ale mlčí, vyčkávaje, co se dál semele.",
-      "text_en": "From Prague: the armourers of the Old Town report that orders from the southern nobility have risen suddenly, without a word of explanation. The king, it is said, knoweth of this but holdeth his peace, awaiting what shall yet come to pass.",
-      "type": "B",
-      "icon": "🛡️",
-      "source": "distant_events",
-      "tick": 444,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 90
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Mistr zvonař po třech měsících náročné práce úspěšně odlil nový bronzový zvon pro tamní farní kostel. Dnes proběhlo jeho slavnostní svěcení a zavěšení do věže za jásotu stovek měšťanů. Jeho čistý hlas nyní odhání bouřkové mraky široko daleko.",
+      "text_cs": "Mistr zvonař po třech měsících náročné práce úspěšně odlil nový bronzový zvon pro tamní farní kostel. Dnes proběhlo jeho slavnostní svěcení a zavěšení do věže za jásotu stovek měšťanů. Jeho čistý hlas nyní odhání bouřkové mraky široko daleko.",
+      "text_en": "After three months of arduous work, the master bell-founder successfully cast a new bronze bell for the local parish church. Today it was solemnly consecrated and hoisted into the tower amid the cheering of hundreds of burghers. Its clear voice now drives storm clouds away far and wide.",
+      "type": "E",
+      "icon": "🔔",
+      "source": "local_events",
+      "tick": 451,
+      "year": 1465,
+      "season": "Zima",
+      "day": 4
+    },
+    {
+      "text": "Můj nový obklad ze zelných listů a bláta měl vyléčit bratrovu dnu. Bohužel, bláto zaschlo tak tvrdě, že se bratr nemůže pohnout. Ale nestěžuje si na bolest kloubů, léčba je tedy zjevně úspěšná.",
+      "text_cs": "Můj nový obklad ze zelných listů a bláta měl vyléčit bratrovu dnu. Bohužel, bláto zaschlo tak tvrdě, že se bratr nemůže pohnout. Ale nestěžuje si na bolest kloubů, léčba je tedy zjevně úspěšná.",
+      "text_en": "My new compress of cabbage leaves and mud was supposed to cure the brother's gout. Unfortunately, the mud dried so hard that the brother cannot move. But he doesn't complain of joint pain, so the treatment is clearly a success.",
+      "type": "D",
+      "icon": "💊",
+      "source": "monastery_internal",
+      "tick": 451,
+      "year": 1465,
+      "season": "Zima",
+      "day": 4
+    },
     {
       "text": "Bohatý donátor, jenž zbohatl na obchodu s dřevem, odkázal tamnímu chrámu nádherně vázaný misál dovezený z Itálie. Stránky jsou z nejčistšího pergamenu a iniciály září plátkovým zlatem. Kniha byla okamžitě připoutána železným řetězem k pultu, aby se zabránilo krádeži.",
       "text_cs": "Bohatý donátor, jenž zbohatl na obchodu s dřevem, odkázal tamnímu chrámu nádherně vázaný misál dovezený z Itálie. Stránky jsou z nejčistšího pergamenu a iniciály září plátkovým zlatem. Kniha byla okamžitě připoutána železným řetězem k pultu, aby se zabránilo krádeži.",
@@ -2211,33 +2238,21 @@
       "year": 1465,
       "season": "Zima",
       "day": 1
-    },
-    {
-      "text": "Jiskra z kovářské výhně zapálila doškovou střechu na předměstí. Během hodiny lehlo popelem šest stavení chudiny. Purkmistr nařídil strhnout sousední chlévy, aby se oheň dál nešířil.",
-      "text_cs": "Jiskra z kovářské výhně zapálila doškovou střechu na předměstí. Během hodiny lehlo popelem šest stavení chudiny. Purkmistr nařídil strhnout sousední chlévy, aby se oheň dál nešířil.",
-      "text_en": "A spark from a blacksmith's forge ignited a thatched roof in the suburbs. Within an hour, six poor dwellings were reduced to ashes. The burgomaster ordered the neighboring cowsheds torn down to prevent the fire from spreading further.",
-      "type": "D",
-      "icon": "🛖",
-      "source": "local_events",
-      "tick": 446,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 91
-    },
-    {
-      "text": "Kuchmistr zapsal: Stará kuchařka kláštera vypráví, jak za válek vařila polévku z kůry a kopřiv, neb jiného nebylo. Dnes, když mladí bratři reptají na řídkou kaši, jen mlčky míchá hrnec dál.",
-      "text_cs": "Kuchmistr zapsal: Stará kuchařka kláštera vypráví, jak za válek vařila polévku z kůry a kopřiv, neb jiného nebylo. Dnes, když mladí bratři reptají na řídkou kaši, jen mlčky míchá hrnec dál.",
-      "text_en": "The kitchen master wrote: the monastery's old cook tells how during the wars she made soup of bark and nettles, for there was nothing else. Today, when the young brothers grumble at thin porridge, she only stirs the pot on in silence.",
-      "type": "A",
-      "icon": "🥣",
-      "source": "monastery_internal",
-      "tick": 446,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 91
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Z českých zemí zpráva stará: Páni se prý spolčili, slib daný před oltářem, že víru otců svých brániti budou, byť proti králi samému. Co z toho vzejde, ví jen Bůh a oni sami.",
+      "text_cs": "Z českých zemí zpráva stará: Páni se prý spolčili, slib daný před oltářem, že víru otců svých brániti budou, byť proti králi samému. Co z toho vzejde, ví jen Bůh a oni sami.",
+      "text_en": "An old report from the Bohemian lands: lords are said to have banded together, vowing before the altar to defend the faith of their fathers, even against the king himself. What shall come of it, God alone knoweth, and they themselves.",
+      "type": "C",
+      "icon": "🤝",
+      "source": "distant_events",
+      "tick": 451,
+      "year": 1465,
+      "season": "Zima",
+      "day": 4
+    },
     {
       "text": "Z českých zemí: Pole, jež za válek husitských ležela ladem, nyní konečně znovu osetá jsou. Trvalo to skoro třicet let, než se sedláci vrátili. Země zarostlá býv šípkem nesnadno vydává úrodu.",
       "text_cs": "Z českých zemí: Pole, jež za válek husitských ležela ladem, nyní konečně znovu osetá jsou. Trvalo to skoro třicet let, než se sedláci vrátili. Země zarostlá býv šípkem nesnadno vydává úrodu.",
@@ -2342,18 +2357,6 @@
       "icon": "🪖",
       "source": "distant_events",
       "tick": 440,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 88
-    },
-    {
-      "text": "Z Mohuče: Prý se oním strojem vytisklo dílo celé, Písmo svaté samo, ve mnoha výtiscích zcela stejných. Opat tomu kroutil hlavou, řka, že dílo psané rukou má duši, kdežto stroj má jen přesnost.",
-      "text_cs": "Z Mohuče: Prý se oním strojem vytisklo dílo celé, Písmo svaté samo, ve mnoha výtiscích zcela stejných. Opat tomu kroutil hlavou, řka, že dílo psané rukou má duši, kdežto stroj má jen přesnost.",
-      "text_en": "From Mainz: by that machine, it is said, an entire work hath been printed, the Holy Scripture itself, in many copies wholly alike. The abbot shook his head at this, saying a work written by hand hath a soul, whereas the machine hath only exactness.",
-      "type": "A",
-      "icon": "📖",
-      "source": "distant_events",
-      "tick": 439,
       "year": 1465,
       "season": "Podzim",
       "day": 88

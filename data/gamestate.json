@@ -4,13 +4,16 @@
     "season": 3,
     "day": 4,
     "daysPerSeason": 90,
-    "totalTick": 450
+    "totalTick": 451
   },
   "weather": {
-    "key": "winter_thaw",
-    "name": "Obleva",
-    "icon": "🌧",
-    "desc": "Neočekávaná obleva. Dřevo vydrží déle."
+    "key": "winter_grey",
+    "name": "Šedá zima",
+    "icon": "☁️",
+    "desc": "Zataženo a ticho. Den plyne pomalu.",
+    "tempC": -1,
+    "windKmH": 3,
+    "rainMm": 0
   },
   "virtue": {
     "value": 3,
@@ -65,8 +68,8 @@
       "label": "Vrchnost",
       "profession": "Pán panství",
       "core": true,
-      "wealth": 63.55802690815295,
-      "mood": 66.61529050399608,
+      "wealth": 63.23398256490265,
+      "mood": 67.3738399803266,
       "stores": 0,
       "storesMax": 100,
       "status": "stable",
@@ -94,8 +97,8 @@
       "label": "Mlynář",
       "profession": "Mlynář",
       "core": true,
-      "wealth": 97.78869737739842,
-      "mood": 71.45653314744601,
+      "wealth": 97.31841570620539,
+      "mood": 72.06908392252404,
       "stores": 3.2456328124999994,
       "storesMax": 90,
       "status": "stable",
@@ -123,8 +126,8 @@
       "label": "Kovář",
       "profession": "Kovář",
       "core": true,
-      "wealth": 95.05475169697002,
-      "mood": 82.36279059637239,
+      "wealth": 94.83828321426326,
+      "mood": 80.68394898784366,
       "stores": 3.6362925589441897,
       "storesMax": 80,
       "status": "prosperujici",
@@ -152,8 +155,8 @@
       "label": "Uhlíř",
       "profession": "Uhlíř",
       "core": true,
-      "wealth": 99.28620261847317,
-      "mood": 70.92483058138494,
+      "wealth": 99.39930850163258,
+      "mood": 71.54260998462445,
       "stores": 0.946995759095306,
       "storesMax": 70,
       "status": "stable",
@@ -181,8 +184,8 @@
       "label": "Vorař",
       "profession": "Vorař",
       "core": true,
-      "wealth": 98.3921078835165,
-      "mood": 68.86051792668461,
+      "wealth": 97.67109979489629,
+      "mood": 68.37056399861086,
       "stores": 0.4607933034106959,
       "storesMax": 50,
       "status": "stable",
@@ -210,8 +213,8 @@
       "label": "Rybníkář",
       "profession": "Rybníkář",
       "core": true,
-      "wealth": 99.60162178801214,
-      "mood": 82.06666550958796,
+      "wealth": 99.21543416887444,
+      "mood": 82.61850991090559,
       "stores": 2.9106736072057022,
       "storesMax": 70,
       "status": "stable",
@@ -240,7 +243,7 @@
       "profession": "Mýtný",
       "core": true,
       "wealth": 100,
-      "mood": 74.56448166248599,
+      "mood": 75.15199731229383,
       "stores": 2.779819193145436,
       "storesMax": 60,
       "status": "stable",
@@ -268,8 +271,8 @@
       "label": "Valach",
       "profession": "Valach",
       "core": true,
-      "wealth": 100,
-      "mood": 69.73463197368064,
+      "wealth": 99.85448099336634,
+      "mood": 71.59498476820285,
       "stores": 0.28641655162704627,
       "storesMax": 70,
       "status": "stable",
@@ -298,7 +301,7 @@
       "profession": "Opat ve městě",
       "core": true,
       "wealth": 100,
-      "mood": 96.0097910930488,
+      "mood": 95.08037433700348,
       "stores": 2.2526941852812152,
       "storesMax": 100,
       "status": "prosperujici",
@@ -327,7 +330,7 @@
       "profession": "Včelař",
       "core": true,
       "wealth": 100,
-      "mood": 71.94780924235931,
+      "mood": 70.91990866955538,
       "stores": 0.993780707270072,
       "storesMax": 80,
       "status": "stable",
@@ -357,8 +360,8 @@
       "profession": "Sklář",
       "profession_en": "Glassmaker",
       "core": true,
-      "wealth": 95.30708597997985,
-      "mood": 76.49859485623993,
+      "wealth": 95.63930266912098,
+      "mood": 77.7640832177693,
       "stores": 1.2644875265321387,
       "storesMax": 75,
       "status": "stable",
@@ -394,8 +397,8 @@
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
       "core": true,
-      "wealth": 99.71083706546946,
-      "mood": 95.41274986521276,
+      "wealth": 98.98440661999572,
+      "mood": 93.23536339636794,
       "stores": 0.9632469386718752,
       "storesMax": 70,
       "literacy": 1,
@@ -481,6 +484,42 @@
     "guilds_noticed"
   ],
   "log": [
+    {
+      "text": "Z českých zemí zpráva stará: Páni se prý spolčili, slib daný před oltářem, že víru otců svých brániti budou, byť proti králi samému. Co z toho vzejde, ví jen Bůh a oni sami.",
+      "text_cs": "Z českých zemí zpráva stará: Páni se prý spolčili, slib daný před oltářem, že víru otců svých brániti budou, byť proti králi samému. Co z toho vzejde, ví jen Bůh a oni sami.",
+      "text_en": "An old report from the Bohemian lands: lords are said to have banded together, vowing before the altar to defend the faith of their fathers, even against the king himself. What shall come of it, God alone knoweth, and they themselves.",
+      "type": "C",
+      "icon": "🤝",
+      "source": "distant_events",
+      "tick": 451,
+      "year": 1465,
+      "season": "Zima",
+      "day": 4
+    },
+    {
+      "text": "Mistr zvonař po třech měsících náročné práce úspěšně odlil nový bronzový zvon pro tamní farní kostel. Dnes proběhlo jeho slavnostní svěcení a zavěšení do věže za jásotu stovek měšťanů. Jeho čistý hlas nyní odhání bouřkové mraky široko daleko.",
+      "text_cs": "Mistr zvonař po třech měsících náročné práce úspěšně odlil nový bronzový zvon pro tamní farní kostel. Dnes proběhlo jeho slavnostní svěcení a zavěšení do věže za jásotu stovek měšťanů. Jeho čistý hlas nyní odhání bouřkové mraky široko daleko.",
+      "text_en": "After three months of arduous work, the master bell-founder successfully cast a new bronze bell for the local parish church. Today it was solemnly consecrated and hoisted into the tower amid the cheering of hundreds of burghers. Its clear voice now drives storm clouds away far and wide.",
+      "type": "E",
+      "icon": "🔔",
+      "source": "local_events",
+      "tick": 451,
+      "year": 1465,
+      "season": "Zima",
+      "day": 4
+    },
+    {
+      "text": "Můj nový obklad ze zelných listů a bláta měl vyléčit bratrovu dnu. Bohužel, bláto zaschlo tak tvrdě, že se bratr nemůže pohnout. Ale nestěžuje si na bolest kloubů, léčba je tedy zjevně úspěšná.",
+      "text_cs": "Můj nový obklad ze zelných listů a bláta měl vyléčit bratrovu dnu. Bohužel, bláto zaschlo tak tvrdě, že se bratr nemůže pohnout. Ale nestěžuje si na bolest kloubů, léčba je tedy zjevně úspěšná.",
+      "text_en": "My new compress of cabbage leaves and mud was supposed to cure the brother's gout. Unfortunately, the mud dried so hard that the brother cannot move. But he doesn't complain of joint pain, so the treatment is clearly a success.",
+      "type": "D",
+      "icon": "💊",
+      "source": "monastery_internal",
+      "tick": 451,
+      "year": 1465,
+      "season": "Zima",
+      "day": 4
+    },
     {
       "text": "Bohatý donátor, jenž zbohatl na obchodu s dřevem, odkázal tamnímu chrámu nádherně vázaný misál dovezený z Itálie. Stránky jsou z nejčistšího pergamenu a iniciály září plátkovým zlatem. Kniha byla okamžitě připoutána železným řetězem k pultu, aby se zabránilo krádeži.",
       "text_cs": "Bohatý donátor, jenž zbohatl na obchodu s dřevem, odkázal tamnímu chrámu nádherně vázaný misál dovezený z Itálie. Stránky jsou z nejčistšího pergamenu a iniciály září plátkovým zlatem. Kniha byla okamžitě připoutána železným řetězem k pultu, aby se zabránilo krádeži.",
@@ -1401,42 +1440,6 @@
       "icon": "🐂",
       "source": "distant_events",
       "tick": 418,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 78
-    },
-    {
-      "text": "Z Olomouce: Mistr hodinář z Prahy úspěšně dokončil instalaci nového věžního stroje. Měšťané se shromáždili na náměstí, aby s úžasem sledovali odbíjení hodin. Zvony se prý rozléhají široko za hradby.",
-      "text_cs": "Z Olomouce: Mistr hodinář z Prahy úspěšně dokončil instalaci nového věžního stroje. Měšťané se shromáždili na náměstí, aby s úžasem sledovali odbíjení hodin. Zvony se prý rozléhají široko za hradby.",
-      "text_en": "From Olomouc: A master clockmaker from Prague successfully completed the installation of a new tower mechanism. Burghers gathered in the square to watch in awe as the hours struck. The bells reportedly echo far beyond the walls.",
-      "type": "E",
-      "icon": "🕰️",
-      "source": "local_events",
-      "tick": 418,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 78
-    },
-    {
-      "text": "Sklepmistr zapsal: Úly, jichž dům tento za starého opata choval na čtyři desítky, válka husitská zredukovala na čtyři. Dnes jich klášter má přes dvacet, ale starý počet, řekl bratr včelař, snad už nikdy nedohoníme.",
-      "text_cs": "Sklepmistr zapsal: Úly, jichž dům tento za starého opata choval na čtyři desítky, válka husitská zredukovala na čtyři. Dnes jich klášter má přes dvacet, ale starý počet, řekl bratr včelař, snad už nikdy nedohoníme.",
-      "text_en": "The cellarer wrote: the hives our house kept under the old abbot, four score in number, the Hussite war reduced to four. Today we have above twenty, but the old number, said the brother beekeeper, we shall perhaps never again match.",
-      "type": "D",
-      "icon": "🍯",
-      "source": "monastery_internal",
-      "tick": 418,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 78
-    },
-    {
-      "text": "Zpráva z Porýní: Prý onen vynálezce z Mohuče zadlužil se těžce, neb stroj jeho zlato požírá jako pec dříví. Někteří kupci se domnívají, že brzy zkrachuje. Jiní praví, že vynález jeho zboháne potomky.",
-      "text_cs": "Zpráva z Porýní: Prý onen vynálezce z Mohuče zadlužil se těžce, neb stroj jeho zlato požírá jako pec dříví. Někteří kupci se domnívají, že brzy zkrachuje. Jiní praví, že vynález jeho zboháne potomky.",
-      "text_en": "News from the Rhineland: that inventor of Mainz, it is said, hath fallen heavily into debt, for his machine devoureth gold as a furnace devoureth wood. Some merchants suppose he shall soon fail. Others say his invention shall enrich his heirs.",
-      "type": "C",
-      "icon": "💰",
-      "source": "distant_events",
-      "tick": 417,
       "year": 1465,
       "season": "Podzim",
       "day": 78
@@ -5307,7 +5310,7 @@
       "text": "Z českých zemí: Daň zemská, kterou král na obranu hranic vypsal, vybírá se s nevolí. Někteří páni platí beze slova, jiní s reptáním, a najdou se i takoví, co dveře poslům zavírají."
     },
     "mono_084": {
-      "tick": 187,
+      "tick": 451,
       "text": "Můj nový obklad ze zelných listů a bláta měl vyléčit bratrovu dnu. Bohužel, bláto zaschlo tak tvrdě, že se bratr nemůže pohnout. Ale nestěžuje si na bolest kloubů, léčba je tedy zjevně úspěšná."
     },
     "local_126": {
@@ -5451,7 +5454,7 @@
       "text": "Z Uničova: Mistr pekař usnul u pece a přepečený chléb způsobil požár, který zachvátil celou ulici. Vyhořely čtyři domy včetně sladovny. Pekař přežil, ale město po něm žádá uhrazení všech škod."
     },
     "zbras_007": {
-      "tick": 357,
+      "tick": 451,
       "text": "Z českých zemí zpráva stará: Páni se prý spolčili, slib daný před oltářem, že víru otců svých brániti budou, byť proti králi samému. Co z toho vzejde, ví jen Bůh a oni sami."
     },
     "porta_cletter_008": {
@@ -6035,7 +6038,7 @@
       "text": "Zemský soud po dlouhém líčení rozhodl ve prospěch italského kupce, jehož zboží bylo neoprávněně zadrženo místním šlechticem. Kupec získal zpět své balíky luxusního hedvábí a navíc tučné odškodné ve zlatě. Tento verdikt obnovil důvěru zahraničních obchodníků v bezpečnost místních trhů."
     },
     "local_178": {
-      "tick": 94,
+      "tick": 451,
       "text": "Mistr zvonař po třech měsících náročné práce úspěšně odlil nový bronzový zvon pro tamní farní kostel. Dnes proběhlo jeho slavnostní svěcení a zavěšení do věže za jásotu stovek měšťanů. Jeho čistý hlas nyní odhání bouřkové mraky široko daleko."
     },
     "praha_022": {
