@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-03T12:24:14.505Z",
-  "valid_until": "2026-12-10T12:24:14.505Z",
+  "generated": "2026-12-04T08:54:24.803Z",
+  "valid_until": "2026-12-11T08:54:24.803Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -16,7 +16,11 @@
     "guilds_noticed"
   ],
   "feast": null,
-  "fast": null,
+  "fast": {
+    "active": true,
+    "name_cs": "Postní pátek",
+    "name_en": "Fasting Friday"
+  },
   "guilds": {
     "mlynarsky": {
       "label": "Mlynářský cech",
@@ -63,13 +67,10 @@
     "active": false
   },
   "weather": {
-    "key": "winter_grey",
-    "name": "Šedá zima",
-    "icon": "☁️",
-    "desc": "Zataženo a ticho. Den plyne pomalu.",
-    "tempC": -1,
-    "windKmH": 2,
-    "rainMm": 0,
+    "key": "winter_thaw",
+    "name": "Obleva",
+    "icon": "🌧",
+    "desc": "Neočekávaná obleva. Dřevo vydrží déle.",
     "season": 3,
     "modifier_grain": 1,
     "modifier_wood": 1
@@ -79,9 +80,9 @@
     "season": 3,
     "season_name": "Zima",
     "season_icon": "❄️",
-    "day": 3,
-    "total_tick": 449,
-    "date_string": "❄️ Zima, Léta Páně 1465, den 3"
+    "day": 4,
+    "total_tick": 450,
+    "date_string": "❄️ Zima, Léta Páně 1465, den 4"
   },
   "actors": [
     {
@@ -91,7 +92,7 @@
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
       "wealth": 64,
-      "mood": 66,
+      "mood": 67,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -115,7 +116,7 @@
       "profession": "Mlynář",
       "profession_en": "Miller",
       "wealth": 98,
-      "mood": 73,
+      "mood": 71,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -139,7 +140,7 @@
       "profession": "Kovář",
       "profession_en": "Blacksmith",
       "wealth": 95,
-      "mood": 85,
+      "mood": 82,
       "stores": 4,
       "status": "prosperujici",
       "relations": {
@@ -163,7 +164,7 @@
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
       "wealth": 99,
-      "mood": 72,
+      "mood": 71,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -186,7 +187,7 @@
       "label_en": "The Raftsman",
       "profession": "Vorař",
       "profession_en": "Raftsman",
-      "wealth": 99,
+      "wealth": 98,
       "mood": 69,
       "stores": 0,
       "status": "stable",
@@ -211,7 +212,7 @@
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
       "wealth": 100,
-      "mood": 81,
+      "mood": 82,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -234,8 +235,8 @@
       "label_en": "The Ferryman",
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
-      "wealth": 99,
-      "mood": 74,
+      "wealth": 100,
+      "mood": 75,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -259,7 +260,7 @@
       "profession": "Valach",
       "profession_en": "Shepherd",
       "wealth": 100,
-      "mood": 71,
+      "mood": 70,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -282,8 +283,8 @@
       "label_en": "The Abbot",
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
-      "wealth": 99,
-      "mood": 98,
+      "wealth": 100,
+      "mood": 96,
       "stores": 2,
       "status": "prosperujici",
       "relations": {
@@ -307,7 +308,7 @@
       "profession": "Včelař",
       "profession_en": "Beekeeper",
       "wealth": 100,
-      "mood": 70,
+      "mood": 72,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -331,7 +332,7 @@
       "profession": "Sklář",
       "profession_en": "Glassmaker",
       "wealth": 95,
-      "mood": 75,
+      "mood": 76,
       "stores": 1,
       "status": "stable",
       "itemStock": {
@@ -363,7 +364,7 @@
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
       "wealth": 100,
-      "mood": 99,
+      "mood": 95,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -1874,6 +1875,30 @@
   ],
   "chronicle": [
     {
+      "text": "Bohatý donátor, jenž zbohatl na obchodu s dřevem, odkázal tamnímu chrámu nádherně vázaný misál dovezený z Itálie. Stránky jsou z nejčistšího pergamenu a iniciály září plátkovým zlatem. Kniha byla okamžitě připoutána železným řetězem k pultu, aby se zabránilo krádeži.",
+      "text_cs": "Bohatý donátor, jenž zbohatl na obchodu s dřevem, odkázal tamnímu chrámu nádherně vázaný misál dovezený z Itálie. Stránky jsou z nejčistšího pergamenu a iniciály září plátkovým zlatem. Kniha byla okamžitě připoutána železným řetězem k pultu, aby se zabránilo krádeži.",
+      "text_en": "A wealthy donor, who grew rich from the timber trade, bequeathed to the local church a beautifully bound missal imported from Italy. The pages are of the purest parchment, and the initials shine with gold leaf. The book was immediately shackled to the lectern with an iron chain to prevent theft.",
+      "type": "A",
+      "icon": "📖",
+      "source": "local_events",
+      "tick": 450,
+      "year": 1465,
+      "season": "Zima",
+      "day": 4
+    },
+    {
+      "text": "Z let válek: v sobotu před svatým Martinem vydrancovali měšťané pražští Malou Stranu pod Hradem a vypálili ji. U toho zápisu začíná v análech jméno, které se pak vrací na každé straně: Žižka.",
+      "text_cs": "Z let válek: v sobotu před svatým Martinem vydrancovali měšťané pražští Malou Stranu pod Hradem a vypálili ji. U toho zápisu začíná v análech jméno, které se pak vrací na každé straně: Žižka.",
+      "text_en": "From the war years: on the Saturday before St Martin the Prague burghers plundered the Lesser Town beneath the Castle and burned it. At that entry begins a name that then returns on every page of the annals: Žižka.",
+      "type": "A",
+      "icon": "💥",
+      "source": "monastery_internal",
+      "tick": 450,
+      "year": 1465,
+      "season": "Zima",
+      "day": 4
+    },
+    {
       "text": "Z českých zemí: Pole, jež za válek husitských ležela ladem, nyní konečně znovu osetá jsou. Trvalo to skoro třicet let, než se sedláci vrátili. Země zarostlá býv šípkem nesnadno vydává úrodu.",
       "text_cs": "Z českých zemí: Pole, jež za válek husitských ležela ladem, nyní konečně znovu osetá jsou. Trvalo to skoro třicet let, než se sedláci vrátili. Země zarostlá býv šípkem nesnadno vydává úrodu.",
       "text_en": "From the Bohemian lands: fields that lay fallow during the Hussite wars are now at last sown again. Nigh thirty years it took ere the farmers returned. Land overgrown with briar yieldeth its harvest but slowly.",
@@ -2088,33 +2113,33 @@
       "year": 1465,
       "season": "Podzim",
       "day": 90
-    },
-    {
-      "text": "Pohraniční stráže hlásí pohyb uherské lehké jízdy v blízkosti zemských stezek. Tito žoldnéři necestují s těžkými zásobovacími vozy, ale rekvírují oves a dobytek přímo z místních usedlostí. Purkmistr nařídil zesílit hlídky na hradbách a shromáždit zásoby uvnitř města.",
-      "text_cs": "Pohraniční stráže hlásí pohyb uherské lehké jízdy v blízkosti zemských stezek. Tito žoldnéři necestují s těžkými zásobovacími vozy, ale rekvírují oves a dobytek přímo z místních usedlostí. Purkmistr nařídil zesílit hlídky na hradbách a shromáždit zásoby uvnitř města.",
-      "text_en": "Border guards report the movement of Hungarian light cavalry near the provincial trails. These mercenaries do not travel with heavy supply wagons but requisition oats and cattle directly from local farmsteads. The burgomaster ordered reinforced patrols on the walls and the gathering of supplies inside the town.",
-      "type": "B",
-      "icon": "⚔️",
-      "source": "local_events",
-      "tick": 444,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 90
-    },
-    {
-      "text": "Krátký zápis v análech, nejkratší z celého roku: „Byl hlad v Čechách a zima velmi ukrutná.“ Bratr celerář říká, že čím kratší zápis, tím delší byla zima.",
-      "text_cs": "Krátký zápis v análech, nejkratší z celého roku: „Byl hlad v Čechách a zima velmi ukrutná.“ Bratr celerář říká, že čím kratší zápis, tím delší byla zima.",
-      "text_en": "A short entry in the annals, the shortest of its year: 'There was famine in Bohemia and a most cruel winter.' Brother cellarer says the shorter the entry, the longer the winter.",
-      "type": "A",
-      "icon": "❄️",
-      "source": "monastery_internal",
-      "tick": 444,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 90
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Bohatý donátor, jenž zbohatl na obchodu s dřevem, odkázal tamnímu chrámu nádherně vázaný misál dovezený z Itálie. Stránky jsou z nejčistšího pergamenu a iniciály září plátkovým zlatem. Kniha byla okamžitě připoutána železným řetězem k pultu, aby se zabránilo krádeži.",
+      "text_cs": "Bohatý donátor, jenž zbohatl na obchodu s dřevem, odkázal tamnímu chrámu nádherně vázaný misál dovezený z Itálie. Stránky jsou z nejčistšího pergamenu a iniciály září plátkovým zlatem. Kniha byla okamžitě připoutána železným řetězem k pultu, aby se zabránilo krádeži.",
+      "text_en": "A wealthy donor, who grew rich from the timber trade, bequeathed to the local church a beautifully bound missal imported from Italy. The pages are of the purest parchment, and the initials shine with gold leaf. The book was immediately shackled to the lectern with an iron chain to prevent theft.",
+      "type": "A",
+      "icon": "📖",
+      "source": "local_events",
+      "tick": 450,
+      "year": 1465,
+      "season": "Zima",
+      "day": 4
+    },
+    {
+      "text": "Z let válek: v sobotu před svatým Martinem vydrancovali měšťané pražští Malou Stranu pod Hradem a vypálili ji. U toho zápisu začíná v análech jméno, které se pak vrací na každé straně: Žižka.",
+      "text_cs": "Z let válek: v sobotu před svatým Martinem vydrancovali měšťané pražští Malou Stranu pod Hradem a vypálili ji. U toho zápisu začíná v análech jméno, které se pak vrací na každé straně: Žižka.",
+      "text_en": "From the war years: on the Saturday before St Martin the Prague burghers plundered the Lesser Town beneath the Castle and burned it. At that entry begins a name that then returns on every page of the annals: Žižka.",
+      "type": "A",
+      "icon": "💥",
+      "source": "monastery_internal",
+      "tick": 450,
+      "year": 1465,
+      "season": "Zima",
+      "day": 4
+    },
     {
       "text": "Z Kroměříže: Samotný olomoucký biskup přijel zkontrolovat správu svých panství. Během slavnostní mše varoval před pýchou a nařídil opravu chátrající střechy špitálu z peněz místní kapituly.",
       "text_cs": "Z Kroměříže: Samotný olomoucký biskup přijel zkontrolovat správu svých panství. Během slavnostní mše varoval před pýchou a nařídil opravu chátrající střechy špitálu z peněz místní kapituly.",
@@ -2210,30 +2235,6 @@
       "year": 1465,
       "season": "Podzim",
       "day": 91
-    },
-    {
-      "text": "V Praze vypuklo obrovské krveprolití, když rozzuřený dav zaútočil na městské radnice. Několik konšelů a staroměstský rychtář byli zavražděni a jejich těla svržena z oken přímo na ulici. Radikální utrakvisté tak zmařili tajné spiknutí katolíků a zcela ovládli metropoli.",
-      "text_cs": "V Praze vypuklo obrovské krveprolití, když rozzuřený dav zaútočil na městské radnice. Několik konšelů a staroměstský rychtář byli zavražděni a jejich těla svržena z oken přímo na ulici. Radikální utrakvisté tak zmařili tajné spiknutí katolíků a zcela ovládli metropoli.",
-      "text_en": "Massive bloodshed broke out in Prague when an enraged mob attacked the town halls. Several aldermen and the Old Town bailiff were murdered, and their bodies were thrown from windows directly into the street. Radical Utraquists thus thwarted a secret Catholic plot and completely seized the capital.",
-      "type": "B",
-      "icon": "🔪",
-      "source": "local_events",
-      "tick": 445,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 90
-    },
-    {
-      "text": "Exemplum o panně, jež chtěla v noci utéci z kláštera: u každých dveří potkala Ukřižovaného. Když padla před obrazem Panny Marie, obraz jí dal políček tak krutý, že ležela do jitra — „Kam jsi chtěla odejít, bláznice?“ Vyznala vše sestrám a v pokání došla Bohu. Novicky se u toho příběhu dívají do země.",
-      "text_cs": "Exemplum o panně, jež chtěla v noci utéci z kláštera: u každých dveří potkala Ukřižovaného. Když padla před obrazem Panny Marie, obraz jí dal políček tak krutý, že ležela do jitra — „Kam jsi chtěla odejít, bláznice?“ Vyznala vše sestrám a v pokání došla Bohu. Novicky se u toho příběhu dívají do země.",
-      "text_en": "An exemplum of a maiden who would flee the convent by night: at every door she met the Crucified. When she fell before the image of Our Lady, the image dealt her a slap so fierce she lay till morning — 'Where did you mean to go, foolish girl?' She confessed all to the sisters and through penance came to God. The novices study the floor at that story.",
-      "type": "B",
-      "icon": "✋",
-      "source": "monastery_internal",
-      "tick": 445,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 90
     }
   ],
   "chronicle_distant": [
@@ -2359,7 +2360,7 @@
     }
   ],
   "church_calendar": {
-    "day_of_year": 273,
+    "day_of_year": 274,
     "season": "Zima",
     "season_icon": "❄️",
     "year": 1465,
