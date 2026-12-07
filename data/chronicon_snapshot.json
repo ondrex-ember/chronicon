@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-06T22:42:18.721Z",
-  "valid_until": "2026-12-13T22:42:18.721Z",
+  "generated": "2026-12-07T14:56:02.140Z",
+  "valid_until": "2026-12-14T14:56:02.140Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -67,6 +67,8 @@
     "name": "Šedá zima",
     "icon": "☁️",
     "desc": "Zataženo a ticho. Den plyne pomalu.",
+    "name_en": "Grey winter",
+    "desc_en": "Overcast and quiet. The day passes slowly.",
     "tempC": -2,
     "windKmH": 1,
     "rainMm": 0,
@@ -78,10 +80,12 @@
     "year": 1465,
     "season": 3,
     "season_name": "Zima",
+    "season_name_en": "Winter",
     "season_icon": "❄️",
-    "day": 6,
-    "total_tick": 456,
-    "date_string": "❄️ Zima, Léta Páně 1465, den 6"
+    "day": 7,
+    "total_tick": 457,
+    "date_string": "❄️ Zima, Léta Páně 1465, den 7",
+    "date_string_en": "❄️ Winter, Anno Domini 1465, day 7"
   },
   "actors": [
     {
@@ -90,7 +94,7 @@
       "label_en": "The Lordship",
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
-      "wealth": 65,
+      "wealth": 64,
       "mood": 67,
       "stores": 0,
       "status": "stable",
@@ -114,8 +118,8 @@
       "label_en": "The Miller",
       "profession": "Mlynář",
       "profession_en": "Miller",
-      "wealth": 100,
-      "mood": 73,
+      "wealth": 99,
+      "mood": 72,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -139,7 +143,7 @@
       "profession": "Kovář",
       "profession_en": "Blacksmith",
       "wealth": 95,
-      "mood": 78,
+      "mood": 79,
       "stores": 4,
       "status": "prosperujici",
       "relations": {
@@ -162,7 +166,7 @@
       "label_en": "The Charcoal Burner",
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
-      "wealth": 100,
+      "wealth": 99,
       "mood": 71,
       "stores": 1,
       "status": "stable",
@@ -186,8 +190,8 @@
       "label_en": "The Raftsman",
       "profession": "Vorař",
       "profession_en": "Raftsman",
-      "wealth": 97,
-      "mood": 67,
+      "wealth": 98,
+      "mood": 68,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -211,7 +215,7 @@
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
       "wealth": 98,
-      "mood": 78,
+      "mood": 77,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -235,7 +239,7 @@
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
       "wealth": 99,
-      "mood": 73,
+      "mood": 75,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -258,8 +262,8 @@
       "label_en": "The Shepherd",
       "profession": "Valach",
       "profession_en": "Shepherd",
-      "wealth": 100,
-      "mood": 72,
+      "wealth": 99,
+      "mood": 73,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -283,7 +287,7 @@
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
       "wealth": 99,
-      "mood": 87,
+      "mood": 85,
       "stores": 2,
       "status": "prosperujici",
       "relations": {
@@ -307,7 +311,7 @@
       "profession": "Včelař",
       "profession_en": "Beekeeper",
       "wealth": 99,
-      "mood": 71,
+      "mood": 72,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -331,7 +335,7 @@
       "profession": "Sklář",
       "profession_en": "Glassmaker",
       "wealth": 96,
-      "mood": 79,
+      "mood": 77,
       "stores": 1,
       "status": "stable",
       "itemStock": {
@@ -1874,6 +1878,45 @@
   ],
   "chronicle": [
     {
+      "text": "Londýnský koronerský záznam: Petr Provazník se pokusil přejít Temží po ledu v noci. Led praskl. Tělo bylo nalezeno o tři dny později u mostu. Byl dlužen dvěma sousedům. Ti své peníze nedostanou.",
+      "text_cs": "Londýnský koronerský záznam: Petr Provazník se pokusil přejít Temží po ledu v noci. Led praskl. Tělo bylo nalezeno o tři dny později u mostu. Byl dlužen dvěma sousedům. Ti své peníze nedostanou.",
+      "text_en": "London coroner's record: Peter Ropemaker attempted to cross the Thames on ice at night. The ice broke. The body was found three days later near the bridge. He owed money to two neighbors. They will not get their money.",
+      "type": "A",
+      "icon": "📋",
+      "source": "distant_events",
+      "tick": 457,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 7
+    },
+    {
+      "text": "Norimberští kupci přivezli na slezský trh nové typy těžkých plátových zbrojí s leštěným povrchem. Cena těchto brnění je tak vysoká, že si je mohou dovolit jen nejbohatší knížata. Platnéři hlásí obrovské zisky a objednávky mají nasmlouvané na rok dopředu.",
+      "text_cs": "Norimberští kupci přivezli na slezský trh nové typy těžkých plátových zbrojí s leštěným povrchem. Cena těchto brnění je tak vysoká, že si je mohou dovolit jen nejbohatší knížata. Platnéři hlásí obrovské zisky a objednávky mají nasmlouvané na rok dopředu.",
+      "text_en": "Nuremberg merchants brought new types of heavy plate armor with polished surfaces to the Silesian market. The price of these armors is so high that only the richest dukes can afford them. Armorers report huge profits and have contracts for orders a year in advance.",
+      "type": "C",
+      "icon": "🛡️",
+      "source": "local_events",
+      "tick": 457,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 7
+    },
+    {
+      "text": "Anály vzpomínají zimu, jaké nebylo pamětníka přes sto let: začala na svatého Ondřeje a držela do konce února. Z města do města nebylo cesty pro sníh. Bratr vrátný tvrdí, že tehdy klášterní brána týden nezavrzala — nikdo nepřišel.",
+      "text_cs": "Anály vzpomínají zimu, jaké nebylo pamětníka přes sto let: začala na svatého Ondřeje a držela do konce února. Z města do města nebylo cesty pro sníh. Bratr vrátný tvrdí, že tehdy klášterní brána týden nezavrzala — nikdo nepřišel.",
+      "text_en": "The annals recall a winter without living memory in a hundred years: it began on St Andrew's day and held till the end of February. There was no road from town to town for the snow. Brother porter claims the monastery gate did not creak for a week — no one came.",
+      "type": "A",
+      "icon": "❄️",
+      "source": "monastery_internal",
+      "tick": 457,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 7
+    },
+    {
       "text": "Ze staročeských letopisů: Z téhož tažení: Páni Zelenohorské ligy prý ztratili korouhev pana z Pernštejna i většinu urozených zbrojnošů z jihomoravských statků. Říká se, že velitel ligy uprchl na koni tak rychle, že zanechal stan i pokladnici. Takové zprávy potěší každého věrného poddaného krále Jiřího.",
       "text_cs": "Ze staročeských letopisů: Z téhož tažení: Páni Zelenohorské ligy prý ztratili korouhev pana z Pernštejna i většinu urozených zbrojnošů z jihomoravských statků. Říká se, že velitel ligy uprchl na koni tak rychle, že zanechal stan i pokladnici. Takové zprávy potěší každého věrného poddaného krále Jiřího.",
       "text_en": "From the Old Czech Chronicles: From the same campaign: The lords of the League of Zelená Hora reportedly lost the banner of Lord of Pernštejn and most of the noble squires from the south Moravian estates. It is said that the league's commander fled on horseback so swiftly that he left behind his tent and treasury. Such news will gladden every loyal subject of King George.",
@@ -2076,45 +2119,35 @@
       "year": 1465,
       "season": "Zima",
       "day": 4
-    },
-    {
-      "text": "Z let válek: v sobotu před svatým Martinem vydrancovali měšťané pražští Malou Stranu pod Hradem a vypálili ji. U toho zápisu začíná v análech jméno, které se pak vrací na každé straně: Žižka.",
-      "text_cs": "Z let válek: v sobotu před svatým Martinem vydrancovali měšťané pražští Malou Stranu pod Hradem a vypálili ji. U toho zápisu začíná v análech jméno, které se pak vrací na každé straně: Žižka.",
-      "text_en": "From the war years: on the Saturday before St Martin the Prague burghers plundered the Lesser Town beneath the Castle and burned it. At that entry begins a name that then returns on every page of the annals: Žižka.",
-      "type": "A",
-      "icon": "💥",
-      "source": "monastery_internal",
-      "tick": 450,
-      "year": 1465,
-      "season": "Zima",
-      "day": 4
-    },
-    {
-      "text": "Z českých zemí: Pole, jež za válek husitských ležela ladem, nyní konečně znovu osetá jsou. Trvalo to skoro třicet let, než se sedláci vrátili. Země zarostlá býv šípkem nesnadno vydává úrodu.",
-      "text_cs": "Z českých zemí: Pole, jež za válek husitských ležela ladem, nyní konečně znovu osetá jsou. Trvalo to skoro třicet let, než se sedláci vrátili. Země zarostlá býv šípkem nesnadno vydává úrodu.",
-      "text_en": "From the Bohemian lands: fields that lay fallow during the Hussite wars are now at last sown again. Nigh thirty years it took ere the farmers returned. Land overgrown with briar yieldeth its harvest but slowly.",
-      "type": "A",
-      "icon": "🌾",
-      "source": "distant_events",
-      "tick": 449,
-      "year": 1465,
-      "season": "Zima",
-      "day": 3
-    },
-    {
-      "text": "Z Kroměříže: Samotný olomoucký biskup přijel zkontrolovat správu svých panství. Během slavnostní mše varoval před pýchou a nařídil opravu chátrající střechy špitálu z peněz místní kapituly.",
-      "text_cs": "Z Kroměříže: Samotný olomoucký biskup přijel zkontrolovat správu svých panství. Během slavnostní mše varoval před pýchou a nařídil opravu chátrající střechy špitálu z peněz místní kapituly.",
-      "text_en": "From Kroměříž: The Bishop of Olomouc himself arrived to inspect the administration of his estates. During a solemn mass, he warned against pride and ordered the repair of the decaying hospital roof using funds from the local chapter.",
-      "type": "C",
-      "icon": "✝️",
-      "source": "local_events",
-      "tick": 449,
-      "year": 1465,
-      "season": "Zima",
-      "day": 3
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Norimberští kupci přivezli na slezský trh nové typy těžkých plátových zbrojí s leštěným povrchem. Cena těchto brnění je tak vysoká, že si je mohou dovolit jen nejbohatší knížata. Platnéři hlásí obrovské zisky a objednávky mají nasmlouvané na rok dopředu.",
+      "text_cs": "Norimberští kupci přivezli na slezský trh nové typy těžkých plátových zbrojí s leštěným povrchem. Cena těchto brnění je tak vysoká, že si je mohou dovolit jen nejbohatší knížata. Platnéři hlásí obrovské zisky a objednávky mají nasmlouvané na rok dopředu.",
+      "text_en": "Nuremberg merchants brought new types of heavy plate armor with polished surfaces to the Silesian market. The price of these armors is so high that only the richest dukes can afford them. Armorers report huge profits and have contracts for orders a year in advance.",
+      "type": "C",
+      "icon": "🛡️",
+      "source": "local_events",
+      "tick": 457,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 7
+    },
+    {
+      "text": "Anály vzpomínají zimu, jaké nebylo pamětníka přes sto let: začala na svatého Ondřeje a držela do konce února. Z města do města nebylo cesty pro sníh. Bratr vrátný tvrdí, že tehdy klášterní brána týden nezavrzala — nikdo nepřišel.",
+      "text_cs": "Anály vzpomínají zimu, jaké nebylo pamětníka přes sto let: začala na svatého Ondřeje a držela do konce února. Z města do města nebylo cesty pro sníh. Bratr vrátný tvrdí, že tehdy klášterní brána týden nezavrzala — nikdo nepřišel.",
+      "text_en": "The annals recall a winter without living memory in a hundred years: it began on St Andrew's day and held till the end of February. There was no road from town to town for the snow. Brother porter claims the monastery gate did not creak for a week — no one came.",
+      "type": "A",
+      "icon": "❄️",
+      "source": "monastery_internal",
+      "tick": 457,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 7
+    },
     {
       "text": "Při stahování kůže z čerstvě poraženého vola v masných krámech uklouzl řeznický tovaryš na krvavé podlaze. Nešťastník padl přímo na ostrý stahovací nůž, který mu prorazil plíci. Přes rychlou pomoc umřel do několika minut a koroner nařídil podlahy posypat popelem a pilinami.",
       "text_cs": "Při stahování kůže z čerstvě poraženého vola v masných krámech uklouzl řeznický tovaryš na krvavé podlaze. Nešťastník padl přímo na ostrý stahovací nůž, který mu prorazil plíci. Přes rychlou pomoc umřel do několika minut a koroner nařídil podlahy posypat popelem a pilinami.",
@@ -2210,33 +2243,22 @@
       "year": 1465,
       "season": "Zima",
       "day": 5
-    },
-    {
-      "text": "Mistr zvonař po třech měsících náročné práce úspěšně odlil nový bronzový zvon pro tamní farní kostel. Dnes proběhlo jeho slavnostní svěcení a zavěšení do věže za jásotu stovek měšťanů. Jeho čistý hlas nyní odhání bouřkové mraky široko daleko.",
-      "text_cs": "Mistr zvonař po třech měsících náročné práce úspěšně odlil nový bronzový zvon pro tamní farní kostel. Dnes proběhlo jeho slavnostní svěcení a zavěšení do věže za jásotu stovek měšťanů. Jeho čistý hlas nyní odhání bouřkové mraky široko daleko.",
-      "text_en": "After three months of arduous work, the master bell-founder successfully cast a new bronze bell for the local parish church. Today it was solemnly consecrated and hoisted into the tower amid the cheering of hundreds of burghers. Its clear voice now drives storm clouds away far and wide.",
-      "type": "E",
-      "icon": "🔔",
-      "source": "local_events",
-      "tick": 451,
-      "year": 1465,
-      "season": "Zima",
-      "day": 4
-    },
-    {
-      "text": "Můj nový obklad ze zelných listů a bláta měl vyléčit bratrovu dnu. Bohužel, bláto zaschlo tak tvrdě, že se bratr nemůže pohnout. Ale nestěžuje si na bolest kloubů, léčba je tedy zjevně úspěšná.",
-      "text_cs": "Můj nový obklad ze zelných listů a bláta měl vyléčit bratrovu dnu. Bohužel, bláto zaschlo tak tvrdě, že se bratr nemůže pohnout. Ale nestěžuje si na bolest kloubů, léčba je tedy zjevně úspěšná.",
-      "text_en": "My new compress of cabbage leaves and mud was supposed to cure the brother's gout. Unfortunately, the mud dried so hard that the brother cannot move. But he doesn't complain of joint pain, so the treatment is clearly a success.",
-      "type": "D",
-      "icon": "💊",
-      "source": "monastery_internal",
-      "tick": 451,
-      "year": 1465,
-      "season": "Zima",
-      "day": 4
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Londýnský koronerský záznam: Petr Provazník se pokusil přejít Temží po ledu v noci. Led praskl. Tělo bylo nalezeno o tři dny později u mostu. Byl dlužen dvěma sousedům. Ti své peníze nedostanou.",
+      "text_cs": "Londýnský koronerský záznam: Petr Provazník se pokusil přejít Temží po ledu v noci. Led praskl. Tělo bylo nalezeno o tři dny později u mostu. Byl dlužen dvěma sousedům. Ti své peníze nedostanou.",
+      "text_en": "London coroner's record: Peter Ropemaker attempted to cross the Thames on ice at night. The ice broke. The body was found three days later near the bridge. He owed money to two neighbors. They will not get their money.",
+      "type": "A",
+      "icon": "📋",
+      "source": "distant_events",
+      "tick": 457,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 7
+    },
     {
       "text": "Ze staročeských letopisů: Z téhož tažení: Páni Zelenohorské ligy prý ztratili korouhev pana z Pernštejna i většinu urozených zbrojnošů z jihomoravských statků. Říká se, že velitel ligy uprchl na koni tak rychle, že zanechal stan i pokladnici. Takové zprávy potěší každého věrného poddaného krále Jiřího.",
       "text_cs": "Ze staročeských letopisů: Z téhož tažení: Páni Zelenohorské ligy prý ztratili korouhev pana z Pernštejna i většinu urozených zbrojnošů z jihomoravských statků. Říká se, že velitel ligy uprchl na koni tak rychle, že zanechal stan i pokladnici. Takové zprávy potěší každého věrného poddaného krále Jiřího.",
@@ -2344,22 +2366,10 @@
       "year": 1465,
       "season": "Zima",
       "day": 1
-    },
-    {
-      "text": "Zpráva z Prahy: Někteří páni z rodu Šternberků list sepsali, v němž se proti králi staví, řkouce, že víru pravou v zemi opouštěti nedají. List koloval mezi šlechtou tajně, než purkmistr o něm zvěděl.",
-      "text_cs": "Zpráva z Prahy: Někteří páni z rodu Šternberků list sepsali, v němž se proti králi staví, řkouce, že víru pravou v zemi opouštěti nedají. List koloval mezi šlechtou tajně, než purkmistr o něm zvěděl.",
-      "text_en": "News from Prague: certain lords of the house of Šternberk have penned a letter against the king, declaring they shall not suffer the true faith to be forsaken in the land. The letter passed among the nobility in secret, ere the burgomaster came to know of it.",
-      "type": "B",
-      "icon": "📜",
-      "source": "distant_events",
-      "tick": 446,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 91
     }
   ],
   "church_calendar": {
-    "day_of_year": 276,
+    "day_of_year": 277,
     "season": "Zima",
     "season_icon": "❄️",
     "year": 1465,
