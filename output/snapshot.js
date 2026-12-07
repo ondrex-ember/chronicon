@@ -64,6 +64,8 @@ const Snapshot = {
         name:             GameState.weather.name,
         icon:             GameState.weather.icon,
         desc:             GameState.weather.desc,
+        name_en:          GameState.weather.name_en,
+        desc_en:          GameState.weather.desc_en,
         tempC:            GameState.weather.tempC,
         windKmH:          GameState.weather.windKmH,
         rainMm:           GameState.weather.rainMm,
@@ -76,10 +78,12 @@ const Snapshot = {
         year:       GameState.time.year,
         season:     GameState.time.season,
         season_name: StateHelpers.seasonName(),
+        season_name_en: StateHelpers.seasonNameEn(),
         season_icon: StateHelpers.seasonIcon(),
         day:        GameState.time.day,
         total_tick: GameState.time.totalTick,
         date_string: StateHelpers.dateString(),
+        date_string_en: StateHelpers.dateStringEn(),
       },
 
       // V2: dynamický seznam aktérů (Betlém model, profil 'ricni') —
