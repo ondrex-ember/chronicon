@@ -51,6 +51,7 @@ const GameLog = {
       tick:   time.totalTick,
       year:   time.year,
       season: StateHelpers.seasonName(),
+      season_en: StateHelpers.seasonNameEn(),
       day:    time.day,
     };
 
@@ -162,7 +163,10 @@ const GameEngine = {
 
     GameLog.add(
       `${seasonIcons[real.season]} ${seasonNames[real.season]} Léta Páně ${real.year} začíná.`,
-      { type: 'A', icon: seasonIcons[real.season], source: 'engine' }
+      {
+        type: 'A', icon: seasonIcons[real.season], source: 'engine',
+        text_en: `${seasonIcons[real.season]} ${['Spring', 'Summer', 'Autumn', 'Winter'][real.season]} of the Year of Our Lord ${real.year} begins.`,
+      }
     );
 
     GameState.time.season = real.season;
