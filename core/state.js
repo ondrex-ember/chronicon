@@ -173,6 +173,10 @@ const StateHelpers = {
     return ['Jaro', 'Léto', 'Podzim', 'Zima'][GameState.time.season];
   },
 
+  seasonNameEn() {
+    return ['Spring', 'Summer', 'Autumn', 'Winter'][GameState.time.season];
+  },
+
   seasonIcon() {
     return ['🌱', '☀️', '🍂', '❄️'][GameState.time.season];
   },
@@ -193,6 +197,11 @@ const StateHelpers = {
   dateString() {
     const t = GameState.time;
     return `${StateHelpers.seasonIcon()} ${StateHelpers.seasonName()}, Léta Páně ${t.year}, den ${t.day}`;
+  },
+
+  dateStringEn() {
+    const t = GameState.time;
+    return `${StateHelpers.seasonIcon()} ${StateHelpers.seasonNameEn()}, Anno Domini ${t.year}, day ${t.day}`;
   },
 
   livingActors() {
