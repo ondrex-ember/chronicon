@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-08T21:50:09.076Z",
-  "valid_until": "2026-12-15T21:50:09.076Z",
+  "generated": "2026-12-09T06:32:11.927Z",
+  "valid_until": "2026-12-16T06:32:11.927Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -16,7 +16,11 @@
     "guilds_noticed"
   ],
   "feast": null,
-  "fast": null,
+  "fast": {
+    "active": true,
+    "name_cs": "Postní středa",
+    "name_en": "Fasting Wednesday"
+  },
   "guilds": {
     "mlynarsky": {
       "label": "Mlynářský cech",
@@ -63,12 +67,12 @@
     "active": false
   },
   "weather": {
-    "key": "winter_grey",
-    "name": "Šedá zima",
-    "icon": "☁️",
-    "desc": "Zataženo a ticho. Den plyne pomalu.",
-    "name_en": "Grey winter",
-    "desc_en": "Overcast and quiet. The day passes slowly.",
+    "key": "winter_thaw",
+    "name": "Obleva",
+    "icon": "🌧",
+    "desc": "Neočekávaná obleva. Dřevo vydrží déle.",
+    "name_en": "Thaw",
+    "desc_en": "An unexpected thaw. The firewood lasts longer.",
     "tempC": 1,
     "windKmH": 9,
     "rainMm": 0,
@@ -82,10 +86,10 @@
     "season_name": "Zima",
     "season_name_en": "Winter",
     "season_icon": "❄️",
-    "day": 8,
-    "total_tick": 459,
-    "date_string": "❄️ Zima, Léta Páně 1465, den 8",
-    "date_string_en": "❄️ Winter, Anno Domini 1465, day 8"
+    "day": 9,
+    "total_tick": 460,
+    "date_string": "❄️ Zima, Léta Páně 1465, den 9",
+    "date_string_en": "❄️ Winter, Anno Domini 1465, day 9"
   },
   "actors": [
     {
@@ -95,7 +99,7 @@
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
       "wealth": 65,
-      "mood": 65,
+      "mood": 64,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -119,7 +123,7 @@
       "profession": "Mlynář",
       "profession_en": "Miller",
       "wealth": 99,
-      "mood": 71,
+      "mood": 70,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -142,8 +146,8 @@
       "label_en": "The Blacksmith",
       "profession": "Kovář",
       "profession_en": "Blacksmith",
-      "wealth": 95,
-      "mood": 80,
+      "wealth": 94,
+      "mood": 79,
       "stores": 4,
       "status": "prosperujici",
       "relations": {
@@ -166,8 +170,8 @@
       "label_en": "The Charcoal Burner",
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
-      "wealth": 99,
-      "mood": 72,
+      "wealth": 100,
+      "mood": 71,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -190,8 +194,8 @@
       "label_en": "The Raftsman",
       "profession": "Vorař",
       "profession_en": "Raftsman",
-      "wealth": 97,
-      "mood": 69,
+      "wealth": 96,
+      "mood": 68,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -214,8 +218,8 @@
       "label_en": "The Pondkeeper",
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
-      "wealth": 98,
-      "mood": 78,
+      "wealth": 99,
+      "mood": 77,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -238,7 +242,7 @@
       "label_en": "The Ferryman",
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
-      "wealth": 98,
+      "wealth": 99,
       "mood": 74,
       "stores": 3,
       "status": "stable",
@@ -262,7 +266,7 @@
       "label_en": "The Shepherd",
       "profession": "Valach",
       "profession_en": "Shepherd",
-      "wealth": 98,
+      "wealth": 99,
       "mood": 71,
       "stores": 0,
       "status": "stable",
@@ -287,7 +291,7 @@
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
       "wealth": 99,
-      "mood": 85,
+      "mood": 82,
       "stores": 2,
       "status": "prosperujici",
       "relations": {
@@ -310,8 +314,8 @@
       "label_en": "The Beekeeper",
       "profession": "Včelař",
       "profession_en": "Beekeeper",
-      "wealth": 99,
-      "mood": 75,
+      "wealth": 98,
+      "mood": 77,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -334,8 +338,8 @@
       "label_en": "The Glassmaker",
       "profession": "Sklář",
       "profession_en": "Glassmaker",
-      "wealth": 96,
-      "mood": 78,
+      "wealth": 97,
+      "mood": 80,
       "stores": 1,
       "status": "stable",
       "itemStock": {
@@ -366,8 +370,8 @@
       "label_en": "The Bellfounder",
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
-      "wealth": 97,
-      "mood": 85,
+      "wealth": 98,
+      "mood": 82,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -1878,6 +1882,32 @@
   ],
   "chronicle": [
     {
+      "text": "Zpráva z Prahy: Král obeslal před soud zemský pány, kteří proti němu řeči vedli. Tři z nich se nedostavili, výmluvu posílajíce psanou. Soud odložen, hněv královský prý roste.",
+      "text_cs": "Zpráva z Prahy: Král obeslal před soud zemský pány, kteří proti němu řeči vedli. Tři z nich se nedostavili, výmluvu posílajíce psanou. Soud odložen, hněv královský prý roste.",
+      "text_en": "News from Prague: the king hath summoned before the land's court those lords who spoke against him. Three came not, sending instead a written excuse. The court is delayed, and the king's wrath, it is said, doth grow.",
+      "type": "C",
+      "icon": "⚖️",
+      "source": "distant_events",
+      "tick": 460,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 9
+    },
+    {
+      "text": "Mistři z krejčovského cechu obvinili městské švadleny, že jim přebírají zakázky na šití plášťů, ačkoliv k tomu nemají cechovní právo. Došlo dokonce k potyčce na tržišti, při níž létaly jehly a nůžky. Spor musí nyní rozsoudit samotný purkmistr, aby se zabránilo dalším nepokojům.",
+      "text_cs": "Mistři z krejčovského cechu obvinili městské švadleny, že jim přebírají zakázky na šití plášťů, ačkoliv k tomu nemají cechovní právo. Došlo dokonce k potyčce na tržišti, při níž létaly jehly a nůžky. Spor musí nyní rozsoudit samotný purkmistr, aby se zabránilo dalším nepokojům.",
+      "text_en": "Masters from the tailors' guild accused the town seamstresses of taking their cloak-making commissions, even though they lack the guild right to do so. A scuffle even broke out in the marketplace, with needles and scissors flying. The burgomaster himself must now judge the dispute to prevent further unrest.",
+      "type": "A",
+      "icon": "✂️",
+      "source": "local_events",
+      "tick": 460,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 9
+    },
+    {
       "text": "Léta tisíc CCCXLIII založena jest kapla Všech svatých na Hradě pražském.",
       "text_cs": "Léta tisíc CCCXLIII založena jest kapla Všech svatých na Hradě pražském.",
       "text_en": "In 1343 the chapel of All Saints was founded at Prague Castle.",
@@ -2099,33 +2129,22 @@
       "year": 1465,
       "season": "Zima",
       "day": 5
-    },
-    {
-      "text": "Tajný transport stříbra mířící z horního města do královské mincovny byl v noci drze oloupen. Strážci byli uspáni zkaženým vínem a těžké truhly s pruty zmizely beze stopy. Podezření padlo na samotného velitele eskorty, který se po události nečekaně vypařil.",
-      "text_cs": "Tajný transport stříbra mířící z horního města do královské mincovny byl v noci drze oloupen. Strážci byli uspáni zkaženým vínem a těžké truhly s pruty zmizely beze stopy. Podezření padlo na samotného velitele eskorty, který se po události nečekaně vypařil.",
-      "text_en": "A secret transport of silver heading from the mining town to the royal mint was brazenly robbed at night. The guards were drugged with tainted wine, and the heavy chests of bars disappeared without a trace. Suspicion fell on the commander of the escort himself, who vanished unexpectedly after the event.",
-      "type": "B",
-      "icon": "🏴‍☠️",
-      "source": "local_events",
-      "tick": 452,
-      "year": 1465,
-      "season": "Zima",
-      "day": 5
-    },
-    {
-      "text": "Zkoušel jsem do iluminace přidat více červené, ale vylil se mi kalíšek. Teď to vypadá, že svatý Jeroným trpí vážnou nemocí krve. Připsal jsem k tomu modlitbu za zdraví. Umění se nedá plánovat.",
-      "text_cs": "Zkoušel jsem do iluminace přidat více červené, ale vylil se mi kalíšek. Teď to vypadá, že svatý Jeroným trpí vážnou nemocí krve. Připsal jsem k tomu modlitbu za zdraví. Umění se nedá plánovat.",
-      "text_en": "I tried adding more red to the illumination but spilled the cup. Now it looks like Saint Jerome is suffering from a serious blood disease. I added a prayer for health next to it. Art cannot be planned.",
-      "type": "A",
-      "icon": "🖋️",
-      "source": "monastery_internal",
-      "tick": 452,
-      "year": 1465,
-      "season": "Zima",
-      "day": 5
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Mistři z krejčovského cechu obvinili městské švadleny, že jim přebírají zakázky na šití plášťů, ačkoliv k tomu nemají cechovní právo. Došlo dokonce k potyčce na tržišti, při níž létaly jehly a nůžky. Spor musí nyní rozsoudit samotný purkmistr, aby se zabránilo dalším nepokojům.",
+      "text_cs": "Mistři z krejčovského cechu obvinili městské švadleny, že jim přebírají zakázky na šití plášťů, ačkoliv k tomu nemají cechovní právo. Došlo dokonce k potyčce na tržišti, při níž létaly jehly a nůžky. Spor musí nyní rozsoudit samotný purkmistr, aby se zabránilo dalším nepokojům.",
+      "text_en": "Masters from the tailors' guild accused the town seamstresses of taking their cloak-making commissions, even though they lack the guild right to do so. A scuffle even broke out in the marketplace, with needles and scissors flying. The burgomaster himself must now judge the dispute to prevent further unrest.",
+      "type": "A",
+      "icon": "✂️",
+      "source": "local_events",
+      "tick": 460,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 9
+    },
     {
       "text": "Dlouhý a vyčerpávající spor mezi dvěma statkáři o posunutý hraniční kámen vyvrcholil fyzickým napadením vidlemi. Purkmistr proto nechal měřiče, aby pozemek znovu vytyčil, a oba aktéry poslal na dva dny na pranýř. Odškodnění propadlo ve prospěch městské pokladny.",
       "text_cs": "Dlouhý a vyčerpávající spor mezi dvěma statkáři o posunutý hraniční kámen vyvrcholil fyzickým napadením vidlemi. Purkmistr proto nechal měřiče, aby pozemek znovu vytyčil, a oba aktéry poslal na dva dny na pranýř. Odškodnění propadlo ve prospěch městské pokladny.",
@@ -2237,21 +2256,22 @@
       "year": 1465,
       "season": "Zima",
       "day": 5
-    },
-    {
-      "text": "Z análů: Léta MCCCXLII bylo drahé léto v Čechách — strych žita za kopu, pšenice za sedmdesát grošů, ječmene za padesát. Bratr celerář ta čísla předčítá pokaždé, když někdo reptá na cenu na olomouckém trhu.",
-      "text_cs": "Z análů: Léta MCCCXLII bylo drahé léto v Čechách — strych žita za kopu, pšenice za sedmdesát grošů, ječmene za padesát. Bratr celerář ta čísla předčítá pokaždé, když někdo reptá na cenu na olomouckém trhu.",
-      "text_en": "From the annals: 1342 was a dear year in Bohemia — a strych of rye for a threescore of groschen, wheat for seventy, barley for fifty. Brother cellarer recites those figures whenever anyone grumbles at the Olomouc market price.",
-      "type": "A",
-      "icon": "🌾",
-      "source": "monastery_internal",
-      "tick": 453,
-      "year": 1465,
-      "season": "Zima",
-      "day": 5
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Zpráva z Prahy: Král obeslal před soud zemský pány, kteří proti němu řeči vedli. Tři z nich se nedostavili, výmluvu posílajíce psanou. Soud odložen, hněv královský prý roste.",
+      "text_cs": "Zpráva z Prahy: Král obeslal před soud zemský pány, kteří proti němu řeči vedli. Tři z nich se nedostavili, výmluvu posílajíce psanou. Soud odložen, hněv královský prý roste.",
+      "text_en": "News from Prague: the king hath summoned before the land's court those lords who spoke against him. Three came not, sending instead a written excuse. The court is delayed, and the king's wrath, it is said, doth grow.",
+      "type": "C",
+      "icon": "⚖️",
+      "source": "distant_events",
+      "tick": 460,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 9
+    },
     {
       "text": "Léta tisíc CCCXLIII založena jest kapla Všech svatých na Hradě pražském.",
       "text_cs": "Léta tisíc CCCXLIII založena jest kapla Všech svatých na Hradě pražském.",
@@ -2362,22 +2382,10 @@
       "year": 1465,
       "season": "Zima",
       "day": 4
-    },
-    {
-      "text": "Z českých zemí: Pole, jež za válek husitských ležela ladem, nyní konečně znovu osetá jsou. Trvalo to skoro třicet let, než se sedláci vrátili. Země zarostlá býv šípkem nesnadno vydává úrodu.",
-      "text_cs": "Z českých zemí: Pole, jež za válek husitských ležela ladem, nyní konečně znovu osetá jsou. Trvalo to skoro třicet let, než se sedláci vrátili. Země zarostlá býv šípkem nesnadno vydává úrodu.",
-      "text_en": "From the Bohemian lands: fields that lay fallow during the Hussite wars are now at last sown again. Nigh thirty years it took ere the farmers returned. Land overgrown with briar yieldeth its harvest but slowly.",
-      "type": "A",
-      "icon": "🌾",
-      "source": "distant_events",
-      "tick": 449,
-      "year": 1465,
-      "season": "Zima",
-      "day": 3
     }
   ],
   "church_calendar": {
-    "day_of_year": 278,
+    "day_of_year": 279,
     "season": "Zima",
     "season_icon": "❄️",
     "year": 1465,
