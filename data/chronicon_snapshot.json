@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-10T00:41:53.045Z",
-  "valid_until": "2026-12-17T00:41:53.045Z",
+  "generated": "2026-12-10T19:24:42.886Z",
+  "valid_until": "2026-12-17T19:24:42.886Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -63,15 +63,15 @@
     "active": false
   },
   "weather": {
-    "key": "winter_grey",
-    "name": "Šedá zima",
-    "icon": "☁️",
-    "desc": "Zataženo a ticho. Den plyne pomalu.",
-    "name_en": "Grey winter",
-    "desc_en": "Overcast and quiet. The day passes slowly.",
-    "tempC": 3,
-    "windKmH": 18,
-    "rainMm": 0,
+    "key": "winter_thaw",
+    "name": "Obleva",
+    "icon": "🌧",
+    "desc": "Neočekávaná obleva. Dřevo vydrží déle.",
+    "name_en": "Thaw",
+    "desc_en": "An unexpected thaw. The firewood lasts longer.",
+    "tempC": 7,
+    "windKmH": 24,
+    "rainMm": 0.1,
     "season": 3,
     "modifier_grain": 1,
     "modifier_wood": 1
@@ -83,7 +83,7 @@
     "season_name_en": "Winter",
     "season_icon": "❄️",
     "day": 10,
-    "total_tick": 461,
+    "total_tick": 462,
     "date_string": "❄️ Zima, Léta Páně 1465, den 10",
     "date_string_en": "❄️ Winter, Anno Domini 1465, day 10"
   },
@@ -94,7 +94,7 @@
       "label_en": "The Lordship",
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
-      "wealth": 64,
+      "wealth": 63,
       "mood": 63,
       "stores": 0,
       "status": "stable",
@@ -119,7 +119,7 @@
       "profession": "Mlynář",
       "profession_en": "Miller",
       "wealth": 99,
-      "mood": 71,
+      "mood": 70,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -143,7 +143,7 @@
       "profession": "Kovář",
       "profession_en": "Blacksmith",
       "wealth": 95,
-      "mood": 80,
+      "mood": 78,
       "stores": 4,
       "status": "prosperujici",
       "relations": {
@@ -166,8 +166,8 @@
       "label_en": "The Charcoal Burner",
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
-      "wealth": 100,
-      "mood": 72,
+      "wealth": 99,
+      "mood": 73,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -191,7 +191,7 @@
       "profession": "Vorař",
       "profession_en": "Raftsman",
       "wealth": 95,
-      "mood": 68,
+      "mood": 69,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -214,8 +214,8 @@
       "label_en": "The Pondkeeper",
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
-      "wealth": 98,
-      "mood": 78,
+      "wealth": 99,
+      "mood": 76,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -239,7 +239,7 @@
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
       "wealth": 98,
-      "mood": 75,
+      "mood": 76,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -263,7 +263,7 @@
       "profession": "Valach",
       "profession_en": "Shepherd",
       "wealth": 99,
-      "mood": 70,
+      "mood": 69,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -287,7 +287,7 @@
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
       "wealth": 99,
-      "mood": 81,
+      "mood": 79,
       "stores": 2,
       "status": "prosperujici",
       "relations": {
@@ -311,7 +311,7 @@
       "profession": "Včelař",
       "profession_en": "Beekeeper",
       "wealth": 97,
-      "mood": 76,
+      "mood": 78,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -334,8 +334,8 @@
       "label_en": "The Glassmaker",
       "profession": "Sklář",
       "profession_en": "Glassmaker",
-      "wealth": 97,
-      "mood": 78,
+      "wealth": 98,
+      "mood": 79,
       "stores": 1,
       "status": "stable",
       "itemStock": {
@@ -367,7 +367,7 @@
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
       "wealth": 98,
-      "mood": 79,
+      "mood": 80,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -1878,6 +1878,45 @@
   ],
   "chronicle": [
     {
+      "text": "Z Prahy: Kazatel přespolní na trhu hlásal, že kdo krále poslouchá, sám kacířem se stává. Stráž jej odvedla, lid se však nerozešel hned, ale dlouho ještě o tom rokoval.",
+      "text_cs": "Z Prahy: Kazatel přespolní na trhu hlásal, že kdo krále poslouchá, sám kacířem se stává. Stráž jej odvedla, lid se však nerozešel hned, ale dlouho ještě o tom rokoval.",
+      "text_en": "From Prague: a wandering preacher proclaimed in the marketplace that whoso obeyeth the king becometh himself a heretic. The watch led him away, yet the people did not disperse at once, but long debated the matter still.",
+      "type": "B",
+      "icon": "⛪",
+      "source": "distant_events",
+      "tick": 462,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 10
+    },
+    {
+      "text": "Dlouholetý spor o pozemky a mýto mezi dvěma vlivnými zemany byl konečně urovnán smírnou smlouvou. Obě strany si slíbily věrnost a na zpečetění dohody uspořádaly velkou pitku na bruntálském hradě. Cesty v kraji jsou opět bezpečné pro svobodný průjezd kupeckých vozů.",
+      "text_cs": "Dlouholetý spor o pozemky a mýto mezi dvěma vlivnými zemany byl konečně urovnán smírnou smlouvou. Obě strany si slíbily věrnost a na zpečetění dohody uspořádaly velkou pitku na bruntálském hradě. Cesty v kraji jsou opět bezpečné pro svobodný průjezd kupeckých vozů.",
+      "text_en": "A long-standing dispute over land and tolls between two influential squires was finally settled by an amicable treaty. Both sides pledged loyalty and hosted a great drinking bout at Bruntál Castle to seal the agreement. Roads in the region are once again safe for the free passage of merchant wagons.",
+      "type": "E",
+      "icon": "🤝",
+      "source": "local_events",
+      "tick": 462,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 10
+    },
+    {
+      "text": "Z knihy exempel: žena, jíž muž lásku vrátit neuměl kouzly, ukradla v kostele tělo Páně a rok je věznila v truhle. Když je v hněvu vhodila do ohně, vyskočilo z plamenů bez úhony. Bratr sakristán dodává: co je svaté, hoří jen tomu, kdo to ctí.",
+      "text_cs": "Z knihy exempel: žena, jíž muž lásku vrátit neuměl kouzly, ukradla v kostele tělo Páně a rok je věznila v truhle. Když je v hněvu vhodila do ohně, vyskočilo z plamenů bez úhony. Bratr sakristán dodává: co je svaté, hoří jen tomu, kdo to ctí.",
+      "text_en": "From the book of exempla: a woman whose husband's love no charm could win stole the Lord's Body from church and kept it locked a year in a chest. When in anger she cast it into the fire, it leapt from the flames unharmed. Brother sacristan adds: what is holy burns only for those who honour it.",
+      "type": "B",
+      "icon": "🔥",
+      "source": "monastery_internal",
+      "tick": 462,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 10
+    },
+    {
       "text": "Zpráva z Prahy: Vyslanec z Říma na hrad přijel, řeč o víře krále vedl za zavřenými dveřmi. Po odjezdu jeho tvář králova prý ztemněla. Co praveno bylo, dvořané netuší, leč obávají se nejhoršího.",
       "text_cs": "Zpráva z Prahy: Vyslanec z Říma na hrad přijel, řeč o víře krále vedl za zavřenými dveřmi. Po odjezdu jeho tvář králova prý ztemněla. Co praveno bylo, dvořané netuší, leč obávají se nejhoršího.",
       "text_en": "News from Prague: an envoy from Rome came to the castle, speaking of the king's faith behind closed doors. After his departure the king's countenance, it is said, grew dark. What was spoken the courtiers know not, yet they fear the worst.",
@@ -2092,45 +2131,35 @@
       "year": 1465,
       "season": "Zima",
       "day": 6
-    },
-    {
-      "text": "Léta téhož táboři a sirotci v Slezí mnoho měst dobyli sú.",
-      "text_cs": "Léta téhož táboři a sirotci v Slezí mnoho měst dobyli sú.",
-      "text_en": "That year the Taborites and Orphans took many towns in Silesia.",
-      "type": "C",
-      "icon": "📜",
-      "source": "distant_events",
-      "tick": 454,
-      "year": 1465,
-      "season": "Zima",
-      "day": 5
-    },
-    {
-      "text": "V reakci na vlnu nočních výtržností omezili konšelé otevírací dobu všech městských výčepů. Jakmile zazní večerní zvon, nesmí se nalévat ani pivo, ani víno, a hospodští musí své hosty vyhnat domů. Pijáci reptají, ale stráže už odvedly do klády prvních deset hříšníků.",
-      "text_cs": "V reakci na vlnu nočních výtržností omezili konšelé otevírací dobu všech městských výčepů. Jakmile zazní večerní zvon, nesmí se nalévat ani pivo, ani víno, a hospodští musí své hosty vyhnat domů. Pijáci reptají, ale stráže už odvedly do klády prvních deset hříšníků.",
-      "text_en": "In response to a wave of night-time disturbances, aldermen restricted the opening hours of all town taverns. Once the evening bell rings, neither beer nor wine may be poured, and innkeepers must drive their guests home. Drinkers grumble, but guards have already taken the first ten sinners to the stocks.",
-      "type": "A",
-      "icon": "🍺",
-      "source": "local_events",
-      "tick": 454,
-      "year": 1465,
-      "season": "Zima",
-      "day": 5
-    },
-    {
-      "text": "Bratr zahradník dnes požadoval knihu o léčbě plevele. Dal jsem mu spisek o trpělivosti a vytrvalosti. Nechápal to. Očekávám, že kniha skončí jako podložka pro nějaký květináč.",
-      "text_cs": "Bratr zahradník dnes požadoval knihu o léčbě plevele. Dal jsem mu spisek o trpělivosti a vytrvalosti. Nechápal to. Očekávám, že kniha skončí jako podložka pro nějaký květináč.",
-      "text_en": "The gardener brother asked for a book on weed treatment today. I gave him a tract on patience and perseverance. He didn't understand it. I expect the book will end up as a coaster for some flowerpot.",
-      "type": "C",
-      "icon": "📖",
-      "source": "monastery_internal",
-      "tick": 454,
-      "year": 1465,
-      "season": "Zima",
-      "day": 5
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Dlouholetý spor o pozemky a mýto mezi dvěma vlivnými zemany byl konečně urovnán smírnou smlouvou. Obě strany si slíbily věrnost a na zpečetění dohody uspořádaly velkou pitku na bruntálském hradě. Cesty v kraji jsou opět bezpečné pro svobodný průjezd kupeckých vozů.",
+      "text_cs": "Dlouholetý spor o pozemky a mýto mezi dvěma vlivnými zemany byl konečně urovnán smírnou smlouvou. Obě strany si slíbily věrnost a na zpečetění dohody uspořádaly velkou pitku na bruntálském hradě. Cesty v kraji jsou opět bezpečné pro svobodný průjezd kupeckých vozů.",
+      "text_en": "A long-standing dispute over land and tolls between two influential squires was finally settled by an amicable treaty. Both sides pledged loyalty and hosted a great drinking bout at Bruntál Castle to seal the agreement. Roads in the region are once again safe for the free passage of merchant wagons.",
+      "type": "E",
+      "icon": "🤝",
+      "source": "local_events",
+      "tick": 462,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 10
+    },
+    {
+      "text": "Z knihy exempel: žena, jíž muž lásku vrátit neuměl kouzly, ukradla v kostele tělo Páně a rok je věznila v truhle. Když je v hněvu vhodila do ohně, vyskočilo z plamenů bez úhony. Bratr sakristán dodává: co je svaté, hoří jen tomu, kdo to ctí.",
+      "text_cs": "Z knihy exempel: žena, jíž muž lásku vrátit neuměl kouzly, ukradla v kostele tělo Páně a rok je věznila v truhle. Když je v hněvu vhodila do ohně, vyskočilo z plamenů bez úhony. Bratr sakristán dodává: co je svaté, hoří jen tomu, kdo to ctí.",
+      "text_en": "From the book of exempla: a woman whose husband's love no charm could win stole the Lord's Body from church and kept it locked a year in a chest. When in anger she cast it into the fire, it leapt from the flames unharmed. Brother sacristan adds: what is holy burns only for those who honour it.",
+      "type": "B",
+      "icon": "🔥",
+      "source": "monastery_internal",
+      "tick": 462,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 10
+    },
     {
       "text": "Kvůli zvěstem o pohybu nepřátelských vojsk purkmistr najal skupinu italských kameníků. Ti mají za úkol urychleně zpevnit chátrající severní věž a vybudovat nový příkop. Místní dělníci žárlí na jejich vysoké mzdy a v krčmách dochází ke slovním potyčkám.",
       "text_cs": "Kvůli zvěstem o pohybu nepřátelských vojsk purkmistr najal skupinu italských kameníků. Ti mají za úkol urychleně zpevnit chátrající severní věž a vybudovat nový příkop. Místní dělníci žárlí na jejich vysoké mzdy a v krčmách dochází ke slovním potyčkám.",
@@ -2233,33 +2262,22 @@
       "year": 1465,
       "season": "Zima",
       "day": 6
-    },
-    {
-      "text": "Zápis koronera: Vdova Kateřina Tkalcová vystoupila na střechu svého domu opravit krytinu po bouřce. Střecha nevydržela. Sousedé sbírali tašky i ji. Dům přechází na nejstaršího syna.",
-      "text_cs": "Zápis koronera: Vdova Kateřina Tkalcová vystoupila na střechu svého domu opravit krytinu po bouřce. Střecha nevydržela. Sousedé sbírali tašky i ji. Dům přechází na nejstaršího syna.",
-      "text_en": "Coroner's record: Widow Kateřina the Weaver climbed onto the roof to repair the roofing after a storm. The roof did not hold. Neighbors gathered both the tiles and her. The house passes to the eldest son.",
-      "type": "A",
-      "icon": "📋",
-      "source": "local_events",
-      "tick": 455,
-      "year": 1465,
-      "season": "Zima",
-      "day": 6
-    },
-    {
-      "text": "Anály praví: v pondělí před svatou Máří Magdalenou byla v Praze povodeň tak veliká, že po Rynku Starého Města jezdili na lodích. Voda zbořila nový kamenný most a všechny mlýny. Náš mlynář to vypráví pokaždé, když někdo reptá na cenu mletí.",
-      "text_cs": "Anály praví: v pondělí před svatou Máří Magdalenou byla v Praze povodeň tak veliká, že po Rynku Starého Města jezdili na lodích. Voda zbořila nový kamenný most a všechny mlýny. Náš mlynář to vypráví pokaždé, když někdo reptá na cenu mletí.",
-      "text_en": "The annals say: on the Monday before St Mary Magdalene there was in Prague a flood so great that boats sailed the Old Town Square. The water broke the new stone bridge and every mill. Our miller tells it whenever someone grumbles at the price of grinding.",
-      "type": "A",
-      "icon": "🌊",
-      "source": "monastery_internal",
-      "tick": 455,
-      "year": 1465,
-      "season": "Zima",
-      "day": 6
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Z Prahy: Kazatel přespolní na trhu hlásal, že kdo krále poslouchá, sám kacířem se stává. Stráž jej odvedla, lid se však nerozešel hned, ale dlouho ještě o tom rokoval.",
+      "text_cs": "Z Prahy: Kazatel přespolní na trhu hlásal, že kdo krále poslouchá, sám kacířem se stává. Stráž jej odvedla, lid se však nerozešel hned, ale dlouho ještě o tom rokoval.",
+      "text_en": "From Prague: a wandering preacher proclaimed in the marketplace that whoso obeyeth the king becometh himself a heretic. The watch led him away, yet the people did not disperse at once, but long debated the matter still.",
+      "type": "B",
+      "icon": "⛪",
+      "source": "distant_events",
+      "tick": 462,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 10
+    },
     {
       "text": "Zpráva z Prahy: Vyslanec z Říma na hrad přijel, řeč o víře krále vedl za zavřenými dveřmi. Po odjezdu jeho tvář králova prý ztemněla. Co praveno bylo, dvořané netuší, leč obávají se nejhoršího.",
       "text_cs": "Zpráva z Prahy: Vyslanec z Říma na hrad přijel, řeč o víře krále vedl za zavřenými dveřmi. Po odjezdu jeho tvář králova prý ztemněla. Co praveno bylo, dvořané netuší, leč obávají se nejhoršího.",
@@ -2369,18 +2387,6 @@
       "icon": "🧂",
       "source": "distant_events",
       "tick": 453,
-      "year": 1465,
-      "season": "Zima",
-      "day": 5
-    },
-    {
-      "text": "Z moravských krajů, pamět stará: Ves jedna za válek husitských zanikla zcela, jen jméno v deskách zemských zůstalo. Kde stávaly chalupy, dnes roste les. Pastýři tomu místu říkají Tichá.",
-      "text_cs": "Z moravských krajů, pamět stará: Ves jedna za válek husitských zanikla zcela, jen jméno v deskách zemských zůstalo. Kde stávaly chalupy, dnes roste les. Pastýři tomu místu říkají Tichá.",
-      "text_en": "From the Moravian lands, an old memory: a certain village perished utterly during the Hussite wars; only its name remained in the land registers. Where cottages once stood, a forest now grows. The shepherds call that place the Silent Place.",
-      "type": "D",
-      "icon": "🌫️",
-      "source": "distant_events",
-      "tick": 452,
       "year": 1465,
       "season": "Zima",
       "day": 5

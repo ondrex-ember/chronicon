@@ -4,18 +4,18 @@
     "season": 3,
     "day": 10,
     "daysPerSeason": 90,
-    "totalTick": 461
+    "totalTick": 462
   },
   "weather": {
-    "key": "winter_grey",
-    "name": "Šedá zima",
-    "icon": "☁️",
-    "desc": "Zataženo a ticho. Den plyne pomalu.",
-    "name_en": "Grey winter",
-    "desc_en": "Overcast and quiet. The day passes slowly.",
-    "tempC": 3,
-    "windKmH": 18,
-    "rainMm": 0
+    "key": "winter_thaw",
+    "name": "Obleva",
+    "icon": "🌧",
+    "desc": "Neočekávaná obleva. Dřevo vydrží déle.",
+    "name_en": "Thaw",
+    "desc_en": "An unexpected thaw. The firewood lasts longer.",
+    "tempC": 7,
+    "windKmH": 24,
+    "rainMm": 0.1
   },
   "virtue": {
     "value": 3,
@@ -70,8 +70,8 @@
       "label": "Vrchnost",
       "profession": "Pán panství",
       "core": true,
-      "wealth": 63.96992957855169,
-      "mood": 62.761132821324,
+      "wealth": 63.247253537536785,
+      "mood": 63.25832303190403,
       "stores": 0,
       "storesMax": 100,
       "status": "stable",
@@ -99,8 +99,8 @@
       "label": "Mlynář",
       "profession": "Mlynář",
       "core": true,
-      "wealth": 99.02251476057813,
-      "mood": 71.07195831883253,
+      "wealth": 99.37215264670637,
+      "mood": 69.59494900716881,
       "stores": 3.2456328124999994,
       "storesMax": 90,
       "status": "stable",
@@ -128,8 +128,8 @@
       "label": "Kovář",
       "profession": "Kovář",
       "core": true,
-      "wealth": 95.11550866484632,
-      "mood": 79.94175512070524,
+      "wealth": 94.84422449559074,
+      "mood": 78.48325028273081,
       "stores": 3.6362925589441897,
       "storesMax": 80,
       "status": "prosperujici",
@@ -157,8 +157,8 @@
       "label": "Uhlíř",
       "profession": "Uhlíř",
       "core": true,
-      "wealth": 99.7050744087133,
-      "mood": 71.67916134707322,
+      "wealth": 99.36109929431535,
+      "mood": 72.80727686353845,
       "stores": 0.946995759095306,
       "storesMax": 70,
       "status": "stable",
@@ -186,8 +186,8 @@
       "label": "Vorař",
       "profession": "Vorař",
       "core": true,
-      "wealth": 95.49408795985973,
-      "mood": 67.95633337733523,
+      "wealth": 95.43411128073453,
+      "mood": 69.20281285134865,
       "stores": 0.4607933034106959,
       "storesMax": 50,
       "status": "stable",
@@ -215,8 +215,8 @@
       "label": "Rybníkář",
       "profession": "Rybníkář",
       "core": true,
-      "wealth": 98.26279363439333,
-      "mood": 78.41835171267638,
+      "wealth": 98.51095589863571,
+      "mood": 76.41071717441105,
       "stores": 2.9106736072057022,
       "storesMax": 70,
       "status": "stable",
@@ -244,8 +244,8 @@
       "label": "Převozník",
       "profession": "Mýtný",
       "core": true,
-      "wealth": 98.04781461207261,
-      "mood": 75.39861309101502,
+      "wealth": 98.32539771830042,
+      "mood": 76.45669363816579,
       "stores": 2.779819193145436,
       "storesMax": 60,
       "status": "stable",
@@ -273,8 +273,8 @@
       "label": "Valach",
       "profession": "Valach",
       "core": true,
-      "wealth": 99.39856358416509,
-      "mood": 70.14579660903979,
+      "wealth": 99.3916415319354,
+      "mood": 68.6404060474603,
       "stores": 0.28641655162704627,
       "storesMax": 70,
       "status": "stable",
@@ -302,8 +302,8 @@
       "label": "Opat",
       "profession": "Opat ve městě",
       "core": true,
-      "wealth": 99.31842063576903,
-      "mood": 81.12515795920584,
+      "wealth": 99.25909236192531,
+      "mood": 79.06782539021249,
       "stores": 2.2526941852812152,
       "storesMax": 100,
       "status": "prosperujici",
@@ -331,8 +331,8 @@
       "label": "Včelař",
       "profession": "Včelař",
       "core": true,
-      "wealth": 97.10308119422342,
-      "mood": 76.10295819700308,
+      "wealth": 97.04634423758792,
+      "mood": 77.63374259567559,
       "stores": 0.993780707270072,
       "storesMax": 80,
       "status": "stable",
@@ -362,8 +362,8 @@
       "profession": "Sklář",
       "profession_en": "Glassmaker",
       "core": true,
-      "wealth": 97.17023038491826,
-      "mood": 78.4165953033526,
+      "wealth": 97.60311135470135,
+      "mood": 78.65846339651638,
       "stores": 1.2644875265321387,
       "storesMax": 75,
       "status": "stable",
@@ -399,8 +399,8 @@
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
       "core": true,
-      "wealth": 97.91755358321979,
-      "mood": 79.45859282632631,
+      "wealth": 97.8145697433456,
+      "mood": 79.6885020131883,
       "stores": 0.9632469386718752,
       "storesMax": 70,
       "literacy": 1,
@@ -486,6 +486,45 @@
     "guilds_noticed"
   ],
   "log": [
+    {
+      "text": "Z Prahy: Kazatel přespolní na trhu hlásal, že kdo krále poslouchá, sám kacířem se stává. Stráž jej odvedla, lid se však nerozešel hned, ale dlouho ještě o tom rokoval.",
+      "text_cs": "Z Prahy: Kazatel přespolní na trhu hlásal, že kdo krále poslouchá, sám kacířem se stává. Stráž jej odvedla, lid se však nerozešel hned, ale dlouho ještě o tom rokoval.",
+      "text_en": "From Prague: a wandering preacher proclaimed in the marketplace that whoso obeyeth the king becometh himself a heretic. The watch led him away, yet the people did not disperse at once, but long debated the matter still.",
+      "type": "B",
+      "icon": "⛪",
+      "source": "distant_events",
+      "tick": 462,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 10
+    },
+    {
+      "text": "Dlouholetý spor o pozemky a mýto mezi dvěma vlivnými zemany byl konečně urovnán smírnou smlouvou. Obě strany si slíbily věrnost a na zpečetění dohody uspořádaly velkou pitku na bruntálském hradě. Cesty v kraji jsou opět bezpečné pro svobodný průjezd kupeckých vozů.",
+      "text_cs": "Dlouholetý spor o pozemky a mýto mezi dvěma vlivnými zemany byl konečně urovnán smírnou smlouvou. Obě strany si slíbily věrnost a na zpečetění dohody uspořádaly velkou pitku na bruntálském hradě. Cesty v kraji jsou opět bezpečné pro svobodný průjezd kupeckých vozů.",
+      "text_en": "A long-standing dispute over land and tolls between two influential squires was finally settled by an amicable treaty. Both sides pledged loyalty and hosted a great drinking bout at Bruntál Castle to seal the agreement. Roads in the region are once again safe for the free passage of merchant wagons.",
+      "type": "E",
+      "icon": "🤝",
+      "source": "local_events",
+      "tick": 462,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 10
+    },
+    {
+      "text": "Z knihy exempel: žena, jíž muž lásku vrátit neuměl kouzly, ukradla v kostele tělo Páně a rok je věznila v truhle. Když je v hněvu vhodila do ohně, vyskočilo z plamenů bez úhony. Bratr sakristán dodává: co je svaté, hoří jen tomu, kdo to ctí.",
+      "text_cs": "Z knihy exempel: žena, jíž muž lásku vrátit neuměl kouzly, ukradla v kostele tělo Páně a rok je věznila v truhle. Když je v hněvu vhodila do ohně, vyskočilo z plamenů bez úhony. Bratr sakristán dodává: co je svaté, hoří jen tomu, kdo to ctí.",
+      "text_en": "From the book of exempla: a woman whose husband's love no charm could win stole the Lord's Body from church and kept it locked a year in a chest. When in anger she cast it into the fire, it leapt from the flames unharmed. Brother sacristan adds: what is holy burns only for those who honour it.",
+      "type": "B",
+      "icon": "🔥",
+      "source": "monastery_internal",
+      "tick": 462,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 10
+    },
     {
       "text": "Zpráva z Prahy: Vyslanec z Říma na hrad přijel, řeč o víře krále vedl za zavřenými dveřmi. Po odjezdu jeho tvář králova prý ztemněla. Co praveno bylo, dvořané netuší, leč obávají se nejhoršího.",
       "text_cs": "Zpráva z Prahy: Vyslanec z Říma na hrad přijel, řeč o víře krále vedl za zavřenými dveřmi. Po odjezdu jeho tvář králova prý ztemněla. Co praveno bylo, dvořané netuší, leč obávají se nejhoršího.",
@@ -1421,42 +1460,6 @@
       "year": 1465,
       "season": "Podzim",
       "day": 84
-    },
-    {
-      "text": "Nejtěžší zápis análů pro naše bratrstvo: Žižka spálil mnoho vsí a městeček — a v Turnově v klášteře upálil mnichy. Za ty bratry sloužíme mši každý rok. Jména neznáme; Bůh ano.",
-      "text_cs": "Nejtěžší zápis análů pro naše bratrstvo: Žižka spálil mnoho vsí a městeček — a v Turnově v klášteře upálil mnichy. Za ty bratry sloužíme mši každý rok. Jména neznáme; Bůh ano.",
-      "text_en": "The heaviest entry in the annals for our brotherhood: Žižka burned many villages and towns — and at Turnov burned the monks in their monastery. We hold a mass for those brothers every year. We do not know their names; God does.",
-      "type": "A",
-      "icon": "🔥",
-      "source": "monastery_internal",
-      "tick": 431,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 84
-    },
-    {
-      "text": "Zápis koronera: Chlapec Matěj, syn tesaře Nováka, spadl do studny na Dolním náměstí. Byl vytažen živý, ale zlomil si ruku a roztrhl kabát. Otec žádá město o opravu poklopu. Město zamítlo.",
-      "text_cs": "Zápis koronera: Chlapec Matěj, syn tesaře Nováka, spadl do studny na Dolním náměstí. Byl vytažen živý, ale zlomil si ruku a roztrhl kabát. Otec žádá město o opravu poklopu. Město zamítlo.",
-      "text_en": "Coroner's record: Boy Matěj, son of carpenter Novák, fell into the well at the Lower Square. He was pulled out alive but broke his arm and tore his coat. His father is asking the town to repair the cover. The town declined.",
-      "type": "A",
-      "icon": "📋",
-      "source": "local_events",
-      "tick": 430,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 83
-    },
-    {
-      "text": "Při oprašování kronik jsem našel na polici pavouka. Bratr zahradník mě přesvědčoval, abych ho vynesl ven. Zabil jsem ho kodexem kanonického práva. Zákon platí pro všechny vetřelce stejně.",
-      "text_cs": "Při oprašování kronik jsem našel na polici pavouka. Bratr zahradník mě přesvědčoval, abych ho vynesl ven. Zabil jsem ho kodexem kanonického práva. Zákon platí pro všechny vetřelce stejně.",
-      "text_en": "While dusting the chronicles, I found a spider on the shelf. Brother gardener tried to persuade me to take it outside. I killed it with a codex of canon law. The law applies equally to all intruders.",
-      "type": "B",
-      "icon": "🕸️",
-      "source": "monastery_internal",
-      "tick": 430,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 83
     }
   ],
   "portaLetterHistory": [
@@ -5560,7 +5563,7 @@
       "text": "Během nedělní mše vběhl do kostela rozzuřený řezník a obvinil varhaníka ze svádění své dcery. Došlo k potyčce přímo před oltářem. Kostel musí být znovu vysvěcen a varhaník utekl z města."
     },
     "praha_018": {
-      "tick": 382,
+      "tick": 462,
       "text": "Z Prahy: Kazatel přespolní na trhu hlásal, že kdo krále poslouchá, sám kacířem se stává. Stráž jej odvedla, lid se však nerozešel hned, ale dlouho ještě o tom rokoval."
     },
     "porta_cletter_005": {
@@ -5836,7 +5839,7 @@
       "text": "Zápis z Prahy: Stařena jedna na trhu prorokovala, že po králi tomto přijde král cizí, a po něm zas jiný, a že země tato ještě dlouho mezi pány tahanou bude. Lidé se smáli, ale poslouchali."
     },
     "refect_ex_005": {
-      "tick": 225,
+      "tick": 462,
       "text": "Z knihy exempel: žena, jíž muž lásku vrátit neuměl kouzly, ukradla v kostele tělo Páně a rok je věznila v truhle. Když je v hněvu vhodila do ohně, vyskočilo z plamenů bez úhony. Bratr sakristán dodává: co je svaté, hoří jen tomu, kdo to ctí."
     },
     "local_176": {
@@ -7154,6 +7157,10 @@
     "praha_010": {
       "tick": 460,
       "text": "Zpráva z Prahy: Král obeslal před soud zemský pány, kteří proti němu řeči vedli. Tři z nich se nedostavili, výmluvu posílajíce psanou. Soud odložen, hněv královský prý roste."
+    },
+    "local_224": {
+      "tick": 462,
+      "text": "Dlouholetý spor o pozemky a mýto mezi dvěma vlivnými zemany byl konečně urovnán smírnou smlouvou. Obě strany si slíbily věrnost a na zpečetění dohody uspořádaly velkou pitku na bruntálském hradě. Cesty v kraji jsou opět bezpečné pro svobodný průjezd kupeckých vozů."
     }
   },
   "_lastAbbotLetterKey": "msg_20260824_401",
