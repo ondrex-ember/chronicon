@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-10T19:24:42.886Z",
-  "valid_until": "2026-12-17T19:24:42.886Z",
+  "generated": "2026-12-11T11:27:36.783Z",
+  "valid_until": "2026-12-18T11:27:36.783Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -16,7 +16,11 @@
     "guilds_noticed"
   ],
   "feast": null,
-  "fast": null,
+  "fast": {
+    "active": true,
+    "name_cs": "Postní pátek",
+    "name_en": "Fasting Friday"
+  },
   "guilds": {
     "mlynarsky": {
       "label": "Mlynářský cech",
@@ -63,15 +67,15 @@
     "active": false
   },
   "weather": {
-    "key": "winter_thaw",
-    "name": "Obleva",
-    "icon": "🌧",
-    "desc": "Neočekávaná obleva. Dřevo vydrží déle.",
-    "name_en": "Thaw",
-    "desc_en": "An unexpected thaw. The firewood lasts longer.",
-    "tempC": 7,
-    "windKmH": 24,
-    "rainMm": 0.1,
+    "key": "winter_grey",
+    "name": "Šedá zima",
+    "icon": "☁️",
+    "desc": "Zataženo a ticho. Den plyne pomalu.",
+    "name_en": "Grey winter",
+    "desc_en": "Overcast and quiet. The day passes slowly.",
+    "tempC": 4,
+    "windKmH": 16,
+    "rainMm": 0,
     "season": 3,
     "modifier_grain": 1,
     "modifier_wood": 1
@@ -82,10 +86,10 @@
     "season_name": "Zima",
     "season_name_en": "Winter",
     "season_icon": "❄️",
-    "day": 10,
-    "total_tick": 462,
-    "date_string": "❄️ Zima, Léta Páně 1465, den 10",
-    "date_string_en": "❄️ Winter, Anno Domini 1465, day 10"
+    "day": 11,
+    "total_tick": 463,
+    "date_string": "❄️ Zima, Léta Páně 1465, den 11",
+    "date_string_en": "❄️ Winter, Anno Domini 1465, day 11"
   },
   "actors": [
     {
@@ -94,8 +98,8 @@
       "label_en": "The Lordship",
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
-      "wealth": 63,
-      "mood": 63,
+      "wealth": 64,
+      "mood": 65,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -119,7 +123,7 @@
       "profession": "Mlynář",
       "profession_en": "Miller",
       "wealth": 99,
-      "mood": 70,
+      "mood": 71,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -143,7 +147,7 @@
       "profession": "Kovář",
       "profession_en": "Blacksmith",
       "wealth": 95,
-      "mood": 78,
+      "mood": 79,
       "stores": 4,
       "status": "prosperujici",
       "relations": {
@@ -166,7 +170,7 @@
       "label_en": "The Charcoal Burner",
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
-      "wealth": 99,
+      "wealth": 100,
       "mood": 73,
       "stores": 1,
       "status": "stable",
@@ -214,8 +218,8 @@
       "label_en": "The Pondkeeper",
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
-      "wealth": 99,
-      "mood": 76,
+      "wealth": 98,
+      "mood": 75,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -239,7 +243,7 @@
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
       "wealth": 98,
-      "mood": 76,
+      "mood": 75,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -262,8 +266,8 @@
       "label_en": "The Shepherd",
       "profession": "Valach",
       "profession_en": "Shepherd",
-      "wealth": 99,
-      "mood": 69,
+      "wealth": 100,
+      "mood": 70,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -287,7 +291,7 @@
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
       "wealth": 99,
-      "mood": 79,
+      "mood": 80,
       "stores": 2,
       "status": "prosperujici",
       "relations": {
@@ -311,7 +315,7 @@
       "profession": "Včelař",
       "profession_en": "Beekeeper",
       "wealth": 97,
-      "mood": 78,
+      "mood": 79,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -334,8 +338,8 @@
       "label_en": "The Glassmaker",
       "profession": "Sklář",
       "profession_en": "Glassmaker",
-      "wealth": 98,
-      "mood": 79,
+      "wealth": 97,
+      "mood": 78,
       "stores": 1,
       "status": "stable",
       "itemStock": {
@@ -367,7 +371,7 @@
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
       "wealth": 98,
-      "mood": 80,
+      "mood": 77,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -1878,6 +1882,45 @@
   ],
   "chronicle": [
     {
+      "text": "Z Prahy: V kostelích staroměstských se zvoní déle než obvykle, kněží lid k modlitbám za mír v zemi svolávajíce. Lidé chodí ochotně, neb úzkost z budoucnosti v srdcích nosí.",
+      "text_cs": "Z Prahy: V kostelích staroměstských se zvoní déle než obvykle, kněží lid k modlitbám za mír v zemi svolávajíce. Lidé chodí ochotně, neb úzkost z budoucnosti v srdcích nosí.",
+      "text_en": "From Prague: the bells of the Old Town churches ring longer than is custom, the priests calling the people to prayer for peace in the land. People come willingly, for they bear in their hearts an anxious dread of what is to come.",
+      "type": "A",
+      "icon": "🔔",
+      "source": "distant_events",
+      "tick": 463,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 11
+    },
+    {
+      "text": "Starý mlýn na okraji řeky nevydržel vibrace nového mohutného mlýnského kamene a jeho chatrná výdřeva se zřítila. Konstrukce pohřbila dva učedníky a samotného mlynáře, kteří zrovna opravovali převody. Mlýnské kolo se zastavilo a škody jsou ohromné.",
+      "text_cs": "Starý mlýn na okraji řeky nevydržel vibrace nového mohutného mlýnského kamene a jeho chatrná výdřeva se zřítila. Konstrukce pohřbila dva učedníky a samotného mlynáře, kteří zrovna opravovali převody. Mlýnské kolo se zastavilo a škody jsou ohromné.",
+      "text_en": "The old mill on the edge of the river could not withstand the vibrations of a new massive millstone, and its frail timbering collapsed. The structure buried two apprentices and the miller himself, who were just repairing the gears. The mill wheel has stopped, and the damages are enormous.",
+      "type": "D",
+      "icon": "🛖",
+      "source": "local_events",
+      "tick": 463,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 11
+    },
+    {
+      "text": "Bratr Metoděj si při zpěvu odkašlal a zcela vypadl z rytmu. Zbytek chóru ho z nějakého nepochopitelného důvodu následoval. Výsledek zněl jako hejno plašených hus. Varhaník se zlomyslně usmíval.",
+      "text_cs": "Bratr Metoděj si při zpěvu odkašlal a zcela vypadl z rytmu. Zbytek chóru ho z nějakého nepochopitelného důvodu následoval. Výsledek zněl jako hejno plašených hus. Varhaník se zlomyslně usmíval.",
+      "text_en": "Brother Metoděj cleared his throat while singing and fell completely out of rhythm. For some incomprehensible reason, the rest of the choir followed him. The result sounded like a flock of startled geese. The organist smiled maliciously.",
+      "type": "B",
+      "icon": "🎶",
+      "source": "monastery_internal",
+      "tick": 463,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 11
+    },
+    {
       "text": "Z Prahy: Kazatel přespolní na trhu hlásal, že kdo krále poslouchá, sám kacířem se stává. Stráž jej odvedla, lid se však nerozešel hned, ale dlouho ještě o tom rokoval.",
       "text_cs": "Z Prahy: Kazatel přespolní na trhu hlásal, že kdo krále poslouchá, sám kacířem se stává. Stráž jej odvedla, lid se však nerozešel hned, ale dlouho ještě o tom rokoval.",
       "text_en": "From Prague: a wandering preacher proclaimed in the marketplace that whoso obeyeth the king becometh himself a heretic. The watch led him away, yet the people did not disperse at once, but long debated the matter still.",
@@ -2095,45 +2138,35 @@
       "year": 1465,
       "season": "Zima",
       "day": 6
-    },
-    {
-      "text": "Léta téhož Ludvík, knieže bavorské, jenž se činil římským králem, umřel jest.",
-      "text_cs": "Léta téhož Ludvík, knieže bavorské, jenž se činil římským králem, umřel jest.",
-      "text_en": "That year died Louis, Duke of Bavaria, who styled himself King of the Romans.",
-      "type": "C",
-      "icon": "📜",
-      "source": "distant_events",
-      "tick": 455,
-      "year": 1465,
-      "season": "Zima",
-      "day": 6
-    },
-    {
-      "text": "Zápis koronera: Vdova Kateřina Tkalcová vystoupila na střechu svého domu opravit krytinu po bouřce. Střecha nevydržela. Sousedé sbírali tašky i ji. Dům přechází na nejstaršího syna.",
-      "text_cs": "Zápis koronera: Vdova Kateřina Tkalcová vystoupila na střechu svého domu opravit krytinu po bouřce. Střecha nevydržela. Sousedé sbírali tašky i ji. Dům přechází na nejstaršího syna.",
-      "text_en": "Coroner's record: Widow Kateřina the Weaver climbed onto the roof to repair the roofing after a storm. The roof did not hold. Neighbors gathered both the tiles and her. The house passes to the eldest son.",
-      "type": "A",
-      "icon": "📋",
-      "source": "local_events",
-      "tick": 455,
-      "year": 1465,
-      "season": "Zima",
-      "day": 6
-    },
-    {
-      "text": "Anály praví: v pondělí před svatou Máří Magdalenou byla v Praze povodeň tak veliká, že po Rynku Starého Města jezdili na lodích. Voda zbořila nový kamenný most a všechny mlýny. Náš mlynář to vypráví pokaždé, když někdo reptá na cenu mletí.",
-      "text_cs": "Anály praví: v pondělí před svatou Máří Magdalenou byla v Praze povodeň tak veliká, že po Rynku Starého Města jezdili na lodích. Voda zbořila nový kamenný most a všechny mlýny. Náš mlynář to vypráví pokaždé, když někdo reptá na cenu mletí.",
-      "text_en": "The annals say: on the Monday before St Mary Magdalene there was in Prague a flood so great that boats sailed the Old Town Square. The water broke the new stone bridge and every mill. Our miller tells it whenever someone grumbles at the price of grinding.",
-      "type": "A",
-      "icon": "🌊",
-      "source": "monastery_internal",
-      "tick": 455,
-      "year": 1465,
-      "season": "Zima",
-      "day": 6
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Starý mlýn na okraji řeky nevydržel vibrace nového mohutného mlýnského kamene a jeho chatrná výdřeva se zřítila. Konstrukce pohřbila dva učedníky a samotného mlynáře, kteří zrovna opravovali převody. Mlýnské kolo se zastavilo a škody jsou ohromné.",
+      "text_cs": "Starý mlýn na okraji řeky nevydržel vibrace nového mohutného mlýnského kamene a jeho chatrná výdřeva se zřítila. Konstrukce pohřbila dva učedníky a samotného mlynáře, kteří zrovna opravovali převody. Mlýnské kolo se zastavilo a škody jsou ohromné.",
+      "text_en": "The old mill on the edge of the river could not withstand the vibrations of a new massive millstone, and its frail timbering collapsed. The structure buried two apprentices and the miller himself, who were just repairing the gears. The mill wheel has stopped, and the damages are enormous.",
+      "type": "D",
+      "icon": "🛖",
+      "source": "local_events",
+      "tick": 463,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 11
+    },
+    {
+      "text": "Bratr Metoděj si při zpěvu odkašlal a zcela vypadl z rytmu. Zbytek chóru ho z nějakého nepochopitelného důvodu následoval. Výsledek zněl jako hejno plašených hus. Varhaník se zlomyslně usmíval.",
+      "text_cs": "Bratr Metoděj si při zpěvu odkašlal a zcela vypadl z rytmu. Zbytek chóru ho z nějakého nepochopitelného důvodu následoval. Výsledek zněl jako hejno plašených hus. Varhaník se zlomyslně usmíval.",
+      "text_en": "Brother Metoděj cleared his throat while singing and fell completely out of rhythm. For some incomprehensible reason, the rest of the choir followed him. The result sounded like a flock of startled geese. The organist smiled maliciously.",
+      "type": "B",
+      "icon": "🎶",
+      "source": "monastery_internal",
+      "tick": 463,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 11
+    },
     {
       "text": "Dlouholetý spor o pozemky a mýto mezi dvěma vlivnými zemany byl konečně urovnán smírnou smlouvou. Obě strany si slíbily věrnost a na zpečetění dohody uspořádaly velkou pitku na bruntálském hradě. Cesty v kraji jsou opět bezpečné pro svobodný průjezd kupeckých vozů.",
       "text_cs": "Dlouholetý spor o pozemky a mýto mezi dvěma vlivnými zemany byl konečně urovnán smírnou smlouvou. Obě strany si slíbily věrnost a na zpečetění dohody uspořádaly velkou pitku na bruntálském hradě. Cesty v kraji jsou opět bezpečné pro svobodný průjezd kupeckých vozů.",
@@ -2237,34 +2270,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 7
-    },
-    {
-      "text": "Anály vzpomínají zimu, jaké nebylo pamětníka přes sto let: začala na svatého Ondřeje a držela do konce února. Z města do města nebylo cesty pro sníh. Bratr vrátný tvrdí, že tehdy klášterní brána týden nezavrzala — nikdo nepřišel.",
-      "text_cs": "Anály vzpomínají zimu, jaké nebylo pamětníka přes sto let: začala na svatého Ondřeje a držela do konce února. Z města do města nebylo cesty pro sníh. Bratr vrátný tvrdí, že tehdy klášterní brána týden nezavrzala — nikdo nepřišel.",
-      "text_en": "The annals recall a winter without living memory in a hundred years: it began on St Andrew's day and held till the end of February. There was no road from town to town for the snow. Brother porter claims the monastery gate did not creak for a week — no one came.",
-      "type": "A",
-      "icon": "❄️",
-      "source": "monastery_internal",
-      "tick": 457,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 7
-    },
-    {
-      "text": "Při stahování kůže z čerstvě poraženého vola v masných krámech uklouzl řeznický tovaryš na krvavé podlaze. Nešťastník padl přímo na ostrý stahovací nůž, který mu prorazil plíci. Přes rychlou pomoc umřel do několika minut a koroner nařídil podlahy posypat popelem a pilinami.",
-      "text_cs": "Při stahování kůže z čerstvě poraženého vola v masných krámech uklouzl řeznický tovaryš na krvavé podlaze. Nešťastník padl přímo na ostrý stahovací nůž, který mu prorazil plíci. Přes rychlou pomoc umřel do několika minut a koroner nařídil podlahy posypat popelem a pilinami.",
-      "text_en": "While skinning a freshly slaughtered ox in the meat stalls, a butcher's journeyman slipped on the bloody floor. The unfortunate man fell directly onto a sharp flaying knife, which pierced his lung. Despite quick help, he died within minutes, and the coroner ordered the floors sprinkled with ash and sawdust.",
-      "type": "A",
-      "icon": "🔪",
-      "source": "local_events",
-      "tick": 456,
-      "year": 1465,
-      "season": "Zima",
-      "day": 6
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Z Prahy: V kostelích staroměstských se zvoní déle než obvykle, kněží lid k modlitbám za mír v zemi svolávajíce. Lidé chodí ochotně, neb úzkost z budoucnosti v srdcích nosí.",
+      "text_cs": "Z Prahy: V kostelích staroměstských se zvoní déle než obvykle, kněží lid k modlitbám za mír v zemi svolávajíce. Lidé chodí ochotně, neb úzkost z budoucnosti v srdcích nosí.",
+      "text_en": "From Prague: the bells of the Old Town churches ring longer than is custom, the priests calling the people to prayer for peace in the land. People come willingly, for they bear in their hearts an anxious dread of what is to come.",
+      "type": "A",
+      "icon": "🔔",
+      "source": "distant_events",
+      "tick": 463,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 11
+    },
     {
       "text": "Z Prahy: Kazatel přespolní na trhu hlásal, že kdo krále poslouchá, sám kacířem se stává. Stráž jej odvedla, lid se však nerozešel hned, ale dlouho ještě o tom rokoval.",
       "text_cs": "Z Prahy: Kazatel přespolní na trhu hlásal, že kdo krále poslouchá, sám kacířem se stává. Stráž jej odvedla, lid se však nerozešel hned, ale dlouho ještě o tom rokoval.",
@@ -2378,22 +2399,10 @@
       "year": 1465,
       "season": "Zima",
       "day": 5
-    },
-    {
-      "text": "Místní produkce soli běží naplno a poptávka roste. Dne 13. dorazily do přístavu na Ibize dokonce dvě německé lodě připlouvající až z dalekých Flander. Všichni místní se velmi podivují, že cizinci vážili tak dlouhou a nákladnou cestu po moři jen kvůli nákladu soli.",
-      "text_cs": "Místní produkce soli běží naplno a poptávka roste. Dne 13. dorazily do přístavu na Ibize dokonce dvě německé lodě připlouvající až z dalekých Flander. Všichni místní se velmi podivují, že cizinci vážili tak dlouhou a nákladnou cestu po moři jen kvůli nákladu soli.",
-      "text_en": "Local salt production is running at full capacity and demand is growing. On the 13th, two German ships arriving all the way from distant Flanders entered the port of Ibiza. All the locals marvel greatly that strangers would undertake such a long and costly voyage by sea just for a cargo of salt.",
-      "type": "C",
-      "icon": "🧂",
-      "source": "distant_events",
-      "tick": 453,
-      "year": 1465,
-      "season": "Zima",
-      "day": 5
     }
   ],
   "church_calendar": {
-    "day_of_year": 280,
+    "day_of_year": 281,
     "season": "Zima",
     "season_icon": "❄️",
     "year": 1465,

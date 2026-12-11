@@ -2,20 +2,20 @@
   "time": {
     "year": 1465,
     "season": 3,
-    "day": 10,
+    "day": 11,
     "daysPerSeason": 90,
-    "totalTick": 462
+    "totalTick": 463
   },
   "weather": {
-    "key": "winter_thaw",
-    "name": "Obleva",
-    "icon": "🌧",
-    "desc": "Neočekávaná obleva. Dřevo vydrží déle.",
-    "name_en": "Thaw",
-    "desc_en": "An unexpected thaw. The firewood lasts longer.",
-    "tempC": 7,
-    "windKmH": 24,
-    "rainMm": 0.1
+    "key": "winter_grey",
+    "name": "Šedá zima",
+    "icon": "☁️",
+    "desc": "Zataženo a ticho. Den plyne pomalu.",
+    "name_en": "Grey winter",
+    "desc_en": "Overcast and quiet. The day passes slowly.",
+    "tempC": 4,
+    "windKmH": 16,
+    "rainMm": 0
   },
   "virtue": {
     "value": 3,
@@ -70,8 +70,8 @@
       "label": "Vrchnost",
       "profession": "Pán panství",
       "core": true,
-      "wealth": 63.247253537536785,
-      "mood": 63.25832303190403,
+      "wealth": 64.20302354327053,
+      "mood": 65.28988589615754,
       "stores": 0,
       "storesMax": 100,
       "status": "stable",
@@ -99,8 +99,8 @@
       "label": "Mlynář",
       "profession": "Mlynář",
       "core": true,
-      "wealth": 99.37215264670637,
-      "mood": 69.59494900716881,
+      "wealth": 98.52783021702419,
+      "mood": 71.45165442901859,
       "stores": 3.2456328124999994,
       "storesMax": 90,
       "status": "stable",
@@ -128,8 +128,8 @@
       "label": "Kovář",
       "profession": "Kovář",
       "core": true,
-      "wealth": 94.84422449559074,
-      "mood": 78.48325028273081,
+      "wealth": 95.13143911340366,
+      "mood": 79.45295650102898,
       "stores": 3.6362925589441897,
       "storesMax": 80,
       "status": "prosperujici",
@@ -157,8 +157,8 @@
       "label": "Uhlíř",
       "profession": "Uhlíř",
       "core": true,
-      "wealth": 99.36109929431535,
-      "mood": 72.80727686353845,
+      "wealth": 99.5919647029571,
+      "mood": 72.99697005552825,
       "stores": 0.946995759095306,
       "storesMax": 70,
       "status": "stable",
@@ -186,8 +186,8 @@
       "label": "Vorař",
       "profession": "Vorař",
       "core": true,
-      "wealth": 95.43411128073453,
-      "mood": 69.20281285134865,
+      "wealth": 94.75342190295017,
+      "mood": 69.04033138360988,
       "stores": 0.4607933034106959,
       "storesMax": 50,
       "status": "stable",
@@ -215,8 +215,8 @@
       "label": "Rybníkář",
       "profession": "Rybníkář",
       "core": true,
-      "wealth": 98.51095589863571,
-      "mood": 76.41071717441105,
+      "wealth": 98.14039337518884,
+      "mood": 75.47905156822698,
       "stores": 2.9106736072057022,
       "storesMax": 70,
       "status": "stable",
@@ -244,8 +244,8 @@
       "label": "Převozník",
       "profession": "Mýtný",
       "core": true,
-      "wealth": 98.32539771830042,
-      "mood": 76.45669363816579,
+      "wealth": 97.72376543564894,
+      "mood": 74.8451261933507,
       "stores": 2.779819193145436,
       "storesMax": 60,
       "status": "stable",
@@ -273,8 +273,8 @@
       "label": "Valach",
       "profession": "Valach",
       "core": true,
-      "wealth": 99.3916415319354,
-      "mood": 68.6404060474603,
+      "wealth": 99.60434196649955,
+      "mood": 70.47011100403112,
       "stores": 0.28641655162704627,
       "storesMax": 70,
       "status": "stable",
@@ -302,8 +302,8 @@
       "label": "Opat",
       "profession": "Opat ve městě",
       "core": true,
-      "wealth": 99.25909236192531,
-      "mood": 79.06782539021249,
+      "wealth": 99.062101195854,
+      "mood": 79.91683653765678,
       "stores": 2.2526941852812152,
       "storesMax": 100,
       "status": "prosperujici",
@@ -331,8 +331,8 @@
       "label": "Včelař",
       "profession": "Včelař",
       "core": true,
-      "wealth": 97.04634423758792,
-      "mood": 77.63374259567559,
+      "wealth": 96.96437634831858,
+      "mood": 78.5098895340529,
       "stores": 0.993780707270072,
       "storesMax": 80,
       "status": "stable",
@@ -362,8 +362,8 @@
       "profession": "Sklář",
       "profession_en": "Glassmaker",
       "core": true,
-      "wealth": 97.60311135470135,
-      "mood": 78.65846339651638,
+      "wealth": 96.88611591759712,
+      "mood": 78.07466315727488,
       "stores": 1.2644875265321387,
       "storesMax": 75,
       "status": "stable",
@@ -399,8 +399,8 @@
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
       "core": true,
-      "wealth": 97.8145697433456,
-      "mood": 79.6885020131883,
+      "wealth": 98.09296647208694,
+      "mood": 77.18834792086166,
       "stores": 0.9632469386718752,
       "storesMax": 70,
       "literacy": 1,
@@ -486,6 +486,45 @@
     "guilds_noticed"
   ],
   "log": [
+    {
+      "text": "Z Prahy: V kostelích staroměstských se zvoní déle než obvykle, kněží lid k modlitbám za mír v zemi svolávajíce. Lidé chodí ochotně, neb úzkost z budoucnosti v srdcích nosí.",
+      "text_cs": "Z Prahy: V kostelích staroměstských se zvoní déle než obvykle, kněží lid k modlitbám za mír v zemi svolávajíce. Lidé chodí ochotně, neb úzkost z budoucnosti v srdcích nosí.",
+      "text_en": "From Prague: the bells of the Old Town churches ring longer than is custom, the priests calling the people to prayer for peace in the land. People come willingly, for they bear in their hearts an anxious dread of what is to come.",
+      "type": "A",
+      "icon": "🔔",
+      "source": "distant_events",
+      "tick": 463,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 11
+    },
+    {
+      "text": "Starý mlýn na okraji řeky nevydržel vibrace nového mohutného mlýnského kamene a jeho chatrná výdřeva se zřítila. Konstrukce pohřbila dva učedníky a samotného mlynáře, kteří zrovna opravovali převody. Mlýnské kolo se zastavilo a škody jsou ohromné.",
+      "text_cs": "Starý mlýn na okraji řeky nevydržel vibrace nového mohutného mlýnského kamene a jeho chatrná výdřeva se zřítila. Konstrukce pohřbila dva učedníky a samotného mlynáře, kteří zrovna opravovali převody. Mlýnské kolo se zastavilo a škody jsou ohromné.",
+      "text_en": "The old mill on the edge of the river could not withstand the vibrations of a new massive millstone, and its frail timbering collapsed. The structure buried two apprentices and the miller himself, who were just repairing the gears. The mill wheel has stopped, and the damages are enormous.",
+      "type": "D",
+      "icon": "🛖",
+      "source": "local_events",
+      "tick": 463,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 11
+    },
+    {
+      "text": "Bratr Metoděj si při zpěvu odkašlal a zcela vypadl z rytmu. Zbytek chóru ho z nějakého nepochopitelného důvodu následoval. Výsledek zněl jako hejno plašených hus. Varhaník se zlomyslně usmíval.",
+      "text_cs": "Bratr Metoděj si při zpěvu odkašlal a zcela vypadl z rytmu. Zbytek chóru ho z nějakého nepochopitelného důvodu následoval. Výsledek zněl jako hejno plašených hus. Varhaník se zlomyslně usmíval.",
+      "text_en": "Brother Metoděj cleared his throat while singing and fell completely out of rhythm. For some incomprehensible reason, the rest of the choir followed him. The result sounded like a flock of startled geese. The organist smiled maliciously.",
+      "type": "B",
+      "icon": "🎶",
+      "source": "monastery_internal",
+      "tick": 463,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 11
+    },
     {
       "text": "Z Prahy: Kazatel přespolní na trhu hlásal, že kdo krále poslouchá, sám kacířem se stává. Stráž jej odvedla, lid se však nerozešel hned, ale dlouho ještě o tom rokoval.",
       "text_cs": "Z Prahy: Kazatel přespolní na trhu hlásal, že kdo krále poslouchá, sám kacířem se stává. Stráž jej odvedla, lid se však nerozešel hned, ale dlouho ještě o tom rokoval.",
@@ -1424,42 +1463,6 @@
       "year": 1465,
       "season": "Podzim",
       "day": 85
-    },
-    {
-      "text": "Sledoval jsem bratra kuchaře, jak sype z okna drobky. Hned nato se objevil bratr sklepmistr a hledal ztracený bochník. Zapsal jsem si to do paměti. Vše souvisí se vším, jen to umět pozorovat.",
-      "text_cs": "Sledoval jsem bratra kuchaře, jak sype z okna drobky. Hned nato se objevil bratr sklepmistr a hledal ztracený bochník. Zapsal jsem si to do paměti. Vše souvisí se vším, jen to umět pozorovat.",
-      "text_en": "I watched the cook brother throwing crumbs out the window. Right after, the cellarer appeared looking for a lost loaf. I committed this to memory. Everything connects to everything else, one just has to know how to observe.",
-      "type": "A",
-      "icon": "👀",
-      "source": "monastery_internal",
-      "tick": 433,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 85
-    },
-    {
-      "text": "Ze správy usedlosti Il Palco přišlo upozornění: v listopadu je třeba zorganizovat setí a sběr oliv. Česáči musí pracovat pečlivě a nesmí zanedbat lisování oleje. Obilí i víno již byly svezeny do sýpek, takže domácnost prý přečká zimu v hojnosti.",
-      "text_cs": "Ze správy usedlosti Il Palco přišlo upozornění: v listopadu je třeba zorganizovat setí a sběr oliv. Česáči musí pracovat pečlivě a nesmí zanedbat lisování oleje. Obilí i víno již byly svezeny do sýpek, takže domácnost prý přečká zimu v hojnosti.",
-      "text_en": "A reminder came from the management of the Il Palco estate: in November the sowing and the olive picking must be organized. The pickers must work carefully and not neglect the pressing of the oil. The grain and wine have already been brought to the granaries, so the household is said to pass the winter in plenty.",
-      "type": "A",
-      "icon": "🫒",
-      "source": "distant_events",
-      "tick": 432,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 84
-    },
-    {
-      "text": "Potulný tiskařský pomocník zprostředkoval nákup kvalitního hrubého papíru pro několik městských i klášterních písařů. Papír má průsvitku býčí hlavy a jeho cena je tak nízká, že sráží zisky pergameníkům. Úřad začal zkoumat, zda tito noví obchodníci platí z dovozu mýto.",
-      "text_cs": "Potulný tiskařský pomocník zprostředkoval nákup kvalitního hrubého papíru pro několik městských i klášterních písařů. Papír má průsvitku býčí hlavy a jeho cena je tak nízká, že sráží zisky pergameníkům. Úřad začal zkoumat, zda tito noví obchodníci platí z dovozu mýto.",
-      "text_en": "A wandering printer's assistant brokered the purchase of high-quality coarse paper for several town and monastic scribes. The paper has a bull's head watermark and its price is so low that it cuts the profits of parchment makers. The office has begun investigating whether these new merchants pay import tolls.",
-      "type": "A",
-      "icon": "📜",
-      "source": "local_events",
-      "tick": 431,
-      "year": 1465,
-      "season": "Podzim",
-      "day": 84
     }
   ],
   "portaLetterHistory": [
@@ -5851,7 +5854,7 @@
       "text": "Léta MCCCCXXXIII u pondělí po sv. Bartoloměji páni pražští obojieho města, Starého i Nového, vyjeli sú ku Plzni dobývat města."
     },
     "mono_082": {
-      "tick": 390,
+      "tick": 463,
       "text": "Bratr Metoděj si při zpěvu odkašlal a zcela vypadl z rytmu. Zbytek chóru ho z nějakého nepochopitelného důvodu následoval. Výsledek zněl jako hejno plašených hus. Varhaník se zlomyslně usmíval."
     },
     "anales_sel_010": {
@@ -6015,7 +6018,7 @@
       "text": "V hlubinné štole za městem došlo k rozsáhlému závalu, který uvěznil skupinu stříbrných havířů. Záchranné práce komplikuje spodní voda a hrozba dalšího propadu horniny. Těžba byla dočasně pozastavena, což vyvolalo paniku mezi italskými nákupčími stříbra."
     },
     "praha_020": {
-      "tick": 276,
+      "tick": 463,
       "text": "Z Prahy: V kostelích staroměstských se zvoní déle než obvykle, kněží lid k modlitbám za mír v zemi svolávajíce. Lidé chodí ochotně, neb úzkost z budoucnosti v srdcích nosí."
     },
     "local_081": {
@@ -7161,6 +7164,10 @@
     "local_224": {
       "tick": 462,
       "text": "Dlouholetý spor o pozemky a mýto mezi dvěma vlivnými zemany byl konečně urovnán smírnou smlouvou. Obě strany si slíbily věrnost a na zpečetění dohody uspořádaly velkou pitku na bruntálském hradě. Cesty v kraji jsou opět bezpečné pro svobodný průjezd kupeckých vozů."
+    },
+    "local_259": {
+      "tick": 463,
+      "text": "Starý mlýn na okraji řeky nevydržel vibrace nového mohutného mlýnského kamene a jeho chatrná výdřeva se zřítila. Konstrukce pohřbila dva učedníky a samotného mlynáře, kteří zrovna opravovali převody. Mlýnské kolo se zastavilo a škody jsou ohromné."
     }
   },
   "_lastAbbotLetterKey": "msg_20260824_401",
