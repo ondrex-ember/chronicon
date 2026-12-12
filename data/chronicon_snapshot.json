@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-11T11:27:36.783Z",
-  "valid_until": "2026-12-18T11:27:36.783Z",
+  "generated": "2026-12-12T08:06:13.897Z",
+  "valid_until": "2026-12-19T08:06:13.897Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -16,11 +16,7 @@
     "guilds_noticed"
   ],
   "feast": null,
-  "fast": {
-    "active": true,
-    "name_cs": "Postní pátek",
-    "name_en": "Fasting Friday"
-  },
+  "fast": null,
   "guilds": {
     "mlynarsky": {
       "label": "Mlynářský cech",
@@ -73,8 +69,8 @@
     "desc": "Zataženo a ticho. Den plyne pomalu.",
     "name_en": "Grey winter",
     "desc_en": "Overcast and quiet. The day passes slowly.",
-    "tempC": 4,
-    "windKmH": 16,
+    "tempC": 2,
+    "windKmH": 9,
     "rainMm": 0,
     "season": 3,
     "modifier_grain": 1,
@@ -86,10 +82,10 @@
     "season_name": "Zima",
     "season_name_en": "Winter",
     "season_icon": "❄️",
-    "day": 11,
-    "total_tick": 463,
-    "date_string": "❄️ Zima, Léta Páně 1465, den 11",
-    "date_string_en": "❄️ Winter, Anno Domini 1465, day 11"
+    "day": 12,
+    "total_tick": 464,
+    "date_string": "❄️ Zima, Léta Páně 1465, den 12",
+    "date_string_en": "❄️ Winter, Anno Domini 1465, day 12"
   },
   "actors": [
     {
@@ -98,8 +94,8 @@
       "label_en": "The Lordship",
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
-      "wealth": 64,
-      "mood": 65,
+      "wealth": 65,
+      "mood": 67,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -146,8 +142,8 @@
       "label_en": "The Blacksmith",
       "profession": "Kovář",
       "profession_en": "Blacksmith",
-      "wealth": 95,
-      "mood": 79,
+      "wealth": 96,
+      "mood": 78,
       "stores": 4,
       "status": "prosperujici",
       "relations": {
@@ -170,8 +166,8 @@
       "label_en": "The Charcoal Burner",
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
-      "wealth": 100,
-      "mood": 73,
+      "wealth": 99,
+      "mood": 74,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -195,7 +191,7 @@
       "profession": "Vorař",
       "profession_en": "Raftsman",
       "wealth": 95,
-      "mood": 69,
+      "mood": 71,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -219,7 +215,7 @@
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
       "wealth": 98,
-      "mood": 75,
+      "mood": 76,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -242,8 +238,8 @@
       "label_en": "The Ferryman",
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
-      "wealth": 98,
-      "mood": 75,
+      "wealth": 97,
+      "mood": 76,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -267,7 +263,7 @@
       "profession": "Valach",
       "profession_en": "Shepherd",
       "wealth": 100,
-      "mood": 70,
+      "mood": 69,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -291,7 +287,7 @@
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
       "wealth": 99,
-      "mood": 80,
+      "mood": 78,
       "stores": 2,
       "status": "prosperujici",
       "relations": {
@@ -315,7 +311,7 @@
       "profession": "Včelař",
       "profession_en": "Beekeeper",
       "wealth": 97,
-      "mood": 79,
+      "mood": 77,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -338,8 +334,8 @@
       "label_en": "The Glassmaker",
       "profession": "Sklář",
       "profession_en": "Glassmaker",
-      "wealth": 97,
-      "mood": 78,
+      "wealth": 96,
+      "mood": 76,
       "stores": 1,
       "status": "stable",
       "itemStock": {
@@ -371,7 +367,7 @@
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
       "wealth": 98,
-      "mood": 77,
+      "mood": 76,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -1882,6 +1878,32 @@
   ],
   "chronicle": [
     {
+      "text": "Léta téhož zjednáni jsú mansionáři v Kostele pražském. Téhož léta biskup litomyský první potvrzen jest.",
+      "text_cs": "Léta téhož zjednáni jsú mansionáři v Kostele pražském. Téhož léta biskup litomyský první potvrzen jest.",
+      "text_en": "That year mansionaries were instituted at the Prague church; the first bishop of Litomyšl was confirmed.",
+      "type": "C",
+      "icon": "📜",
+      "source": "distant_events",
+      "tick": 464,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 12
+    },
+    {
+      "text": "Správce místního panství vyslal dráby, aby dopadli rodinu nevolníků, která v noci tajně uprchla i s krávou do sousedního panství. Zběhové doufají, že tam získají lepší podmínky nebo najdou azyl za městskými hradbami. Majitel půdy nabízí tučnou odměnu za jejich přivedení v řetězech.",
+      "text_cs": "Správce místního panství vyslal dráby, aby dopadli rodinu nevolníků, která v noci tajně uprchla i s krávou do sousedního panství. Zběhové doufají, že tam získají lepší podmínky nebo najdou azyl za městskými hradbami. Majitel půdy nabízí tučnou odměnu za jejich přivedení v řetězech.",
+      "text_en": "The steward of the local estate sent bailiffs to catch a serf family that secretly fled at night with their cow to a neighboring estate. The runaways hope to gain better conditions there or find asylum behind town walls. The landowner is offering a hefty reward for bringing them back in chains.",
+      "type": "A",
+      "icon": "⚖️",
+      "source": "local_events",
+      "tick": 464,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 12
+    },
+    {
       "text": "Z Prahy: V kostelích staroměstských se zvoní déle než obvykle, kněží lid k modlitbám za mír v zemi svolávajíce. Lidé chodí ochotně, neb úzkost z budoucnosti v srdcích nosí.",
       "text_cs": "Z Prahy: V kostelích staroměstských se zvoní déle než obvykle, kněží lid k modlitbám za mír v zemi svolávajíce. Lidé chodí ochotně, neb úzkost z budoucnosti v srdcích nosí.",
       "text_en": "From Prague: the bells of the Old Town churches ring longer than is custom, the priests calling the people to prayer for peace in the land. People come willingly, for they bear in their hearts an anxious dread of what is to come.",
@@ -2114,33 +2136,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 7
-    },
-    {
-      "text": "Ze staročeských letopisů: Z téhož tažení: Páni Zelenohorské ligy prý ztratili korouhev pana z Pernštejna i většinu urozených zbrojnošů z jihomoravských statků. Říká se, že velitel ligy uprchl na koni tak rychle, že zanechal stan i pokladnici. Takové zprávy potěší každého věrného poddaného krále Jiřího.",
-      "text_cs": "Ze staročeských letopisů: Z téhož tažení: Páni Zelenohorské ligy prý ztratili korouhev pana z Pernštejna i většinu urozených zbrojnošů z jihomoravských statků. Říká se, že velitel ligy uprchl na koni tak rychle, že zanechal stan i pokladnici. Takové zprávy potěší každého věrného poddaného krále Jiřího.",
-      "text_en": "From the Old Czech Chronicles: From the same campaign: The lords of the League of Zelená Hora reportedly lost the banner of Lord of Pernštejn and most of the noble squires from the south Moravian estates. It is said that the league's commander fled on horseback so swiftly that he left behind his tent and treasury. Such news will gladden every loyal subject of King George.",
-      "type": "D",
-      "icon": "🚩",
-      "source": "distant_events",
-      "tick": 456,
-      "year": 1465,
-      "season": "Zima",
-      "day": 6
-    },
-    {
-      "text": "Při stahování kůže z čerstvě poraženého vola v masných krámech uklouzl řeznický tovaryš na krvavé podlaze. Nešťastník padl přímo na ostrý stahovací nůž, který mu prorazil plíci. Přes rychlou pomoc umřel do několika minut a koroner nařídil podlahy posypat popelem a pilinami.",
-      "text_cs": "Při stahování kůže z čerstvě poraženého vola v masných krámech uklouzl řeznický tovaryš na krvavé podlaze. Nešťastník padl přímo na ostrý stahovací nůž, který mu prorazil plíci. Přes rychlou pomoc umřel do několika minut a koroner nařídil podlahy posypat popelem a pilinami.",
-      "text_en": "While skinning a freshly slaughtered ox in the meat stalls, a butcher's journeyman slipped on the bloody floor. The unfortunate man fell directly onto a sharp flaying knife, which pierced his lung. Despite quick help, he died within minutes, and the coroner ordered the floors sprinkled with ash and sawdust.",
-      "type": "A",
-      "icon": "🔪",
-      "source": "local_events",
-      "tick": 456,
-      "year": 1465,
-      "season": "Zima",
-      "day": 6
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Správce místního panství vyslal dráby, aby dopadli rodinu nevolníků, která v noci tajně uprchla i s krávou do sousedního panství. Zběhové doufají, že tam získají lepší podmínky nebo najdou azyl za městskými hradbami. Majitel půdy nabízí tučnou odměnu za jejich přivedení v řetězech.",
+      "text_cs": "Správce místního panství vyslal dráby, aby dopadli rodinu nevolníků, která v noci tajně uprchla i s krávou do sousedního panství. Zběhové doufají, že tam získají lepší podmínky nebo najdou azyl za městskými hradbami. Majitel půdy nabízí tučnou odměnu za jejich přivedení v řetězech.",
+      "text_en": "The steward of the local estate sent bailiffs to catch a serf family that secretly fled at night with their cow to a neighboring estate. The runaways hope to gain better conditions there or find asylum behind town walls. The landowner is offering a hefty reward for bringing them back in chains.",
+      "type": "A",
+      "icon": "⚖️",
+      "source": "local_events",
+      "tick": 464,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 12
+    },
     {
       "text": "Starý mlýn na okraji řeky nevydržel vibrace nového mohutného mlýnského kamene a jeho chatrná výdřeva se zřítila. Konstrukce pohřbila dva učedníky a samotného mlynáře, kteří zrovna opravovali převody. Mlýnské kolo se zastavilo a škody jsou ohromné.",
       "text_cs": "Starý mlýn na okraji řeky nevydržel vibrace nového mohutného mlýnského kamene a jeho chatrná výdřeva se zřítila. Konstrukce pohřbila dva učedníky a samotného mlynáře, kteří zrovna opravovali převody. Mlýnské kolo se zastavilo a škody jsou ohromné.",
@@ -2257,22 +2268,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 8
-    },
-    {
-      "text": "Norimberští kupci přivezli na slezský trh nové typy těžkých plátových zbrojí s leštěným povrchem. Cena těchto brnění je tak vysoká, že si je mohou dovolit jen nejbohatší knížata. Platnéři hlásí obrovské zisky a objednávky mají nasmlouvané na rok dopředu.",
-      "text_cs": "Norimberští kupci přivezli na slezský trh nové typy těžkých plátových zbrojí s leštěným povrchem. Cena těchto brnění je tak vysoká, že si je mohou dovolit jen nejbohatší knížata. Platnéři hlásí obrovské zisky a objednávky mají nasmlouvané na rok dopředu.",
-      "text_en": "Nuremberg merchants brought new types of heavy plate armor with polished surfaces to the Silesian market. The price of these armors is so high that only the richest dukes can afford them. Armorers report huge profits and have contracts for orders a year in advance.",
-      "type": "C",
-      "icon": "🛡️",
-      "source": "local_events",
-      "tick": 457,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 7
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Léta téhož zjednáni jsú mansionáři v Kostele pražském. Téhož léta biskup litomyský první potvrzen jest.",
+      "text_cs": "Léta téhož zjednáni jsú mansionáři v Kostele pražském. Téhož léta biskup litomyský první potvrzen jest.",
+      "text_en": "That year mansionaries were instituted at the Prague church; the first bishop of Litomyšl was confirmed.",
+      "type": "C",
+      "icon": "📜",
+      "source": "distant_events",
+      "tick": 464,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 12
+    },
     {
       "text": "Z Prahy: V kostelích staroměstských se zvoní déle než obvykle, kněží lid k modlitbám za mír v zemi svolávajíce. Lidé chodí ochotně, neb úzkost z budoucnosti v srdcích nosí.",
       "text_cs": "Z Prahy: V kostelích staroměstských se zvoní déle než obvykle, kněží lid k modlitbám za mír v zemi svolávajíce. Lidé chodí ochotně, neb úzkost z budoucnosti v srdcích nosí.",
@@ -2387,22 +2398,10 @@
       "year": 1465,
       "season": "Zima",
       "day": 6
-    },
-    {
-      "text": "Léta téhož táboři a sirotci v Slezí mnoho měst dobyli sú.",
-      "text_cs": "Léta téhož táboři a sirotci v Slezí mnoho měst dobyli sú.",
-      "text_en": "That year the Taborites and Orphans took many towns in Silesia.",
-      "type": "C",
-      "icon": "📜",
-      "source": "distant_events",
-      "tick": 454,
-      "year": 1465,
-      "season": "Zima",
-      "day": 5
     }
   ],
   "church_calendar": {
-    "day_of_year": 281,
+    "day_of_year": 282,
     "season": "Zima",
     "season_icon": "❄️",
     "year": 1465,
