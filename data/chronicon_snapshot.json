@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-13T01:54:32.775Z",
-  "valid_until": "2026-12-20T01:54:32.775Z",
+  "generated": "2026-12-13T18:55:53.846Z",
+  "valid_until": "2026-12-20T18:55:53.846Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -63,15 +63,15 @@
     "active": false
   },
   "weather": {
-    "key": "winter_grey",
-    "name": "Šedá zima",
-    "icon": "☁️",
-    "desc": "Zataženo a ticho. Den plyne pomalu.",
-    "name_en": "Grey winter",
-    "desc_en": "Overcast and quiet. The day passes slowly.",
-    "tempC": 3,
-    "windKmH": 18,
-    "rainMm": 0,
+    "key": "winter_thaw",
+    "name": "Obleva",
+    "icon": "🌧",
+    "desc": "Neočekávaná obleva. Dřevo vydrží déle.",
+    "name_en": "Thaw",
+    "desc_en": "An unexpected thaw. The firewood lasts longer.",
+    "tempC": 6,
+    "windKmH": 17,
+    "rainMm": 0.1,
     "season": 3,
     "modifier_grain": 1,
     "modifier_wood": 1
@@ -83,7 +83,7 @@
     "season_name_en": "Winter",
     "season_icon": "❄️",
     "day": 13,
-    "total_tick": 465,
+    "total_tick": 466,
     "date_string": "❄️ Zima, Léta Páně 1465, den 13",
     "date_string_en": "❄️ Winter, Anno Domini 1465, day 13"
   },
@@ -94,8 +94,8 @@
       "label_en": "The Lordship",
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
-      "wealth": 64,
-      "mood": 68,
+      "wealth": 65,
+      "mood": 67,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -119,7 +119,7 @@
       "profession": "Mlynář",
       "profession_en": "Miller",
       "wealth": 99,
-      "mood": 72,
+      "mood": 70,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -143,7 +143,7 @@
       "profession": "Kovář",
       "profession_en": "Blacksmith",
       "wealth": 97,
-      "mood": 79,
+      "mood": 77,
       "stores": 4,
       "status": "prosperujici",
       "relations": {
@@ -166,8 +166,8 @@
       "label_en": "The Charcoal Burner",
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
-      "wealth": 99,
-      "mood": 76,
+      "wealth": 98,
+      "mood": 77,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -191,7 +191,7 @@
       "profession": "Vorař",
       "profession_en": "Raftsman",
       "wealth": 96,
-      "mood": 70,
+      "mood": 72,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -214,8 +214,8 @@
       "label_en": "The Pondkeeper",
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
-      "wealth": 99,
-      "mood": 75,
+      "wealth": 100,
+      "mood": 74,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -238,8 +238,8 @@
       "label_en": "The Ferryman",
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
-      "wealth": 97,
-      "mood": 75,
+      "wealth": 98,
+      "mood": 74,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -287,7 +287,7 @@
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
       "wealth": 100,
-      "mood": 76,
+      "mood": 78,
       "stores": 2,
       "status": "prosperujici",
       "relations": {
@@ -311,7 +311,7 @@
       "profession": "Včelař",
       "profession_en": "Beekeeper",
       "wealth": 97,
-      "mood": 77,
+      "mood": 78,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -334,8 +334,8 @@
       "label_en": "The Glassmaker",
       "profession": "Sklář",
       "profession_en": "Glassmaker",
-      "wealth": 96,
-      "mood": 77,
+      "wealth": 97,
+      "mood": 75,
       "stores": 1,
       "status": "stable",
       "itemStock": {
@@ -366,7 +366,7 @@
       "label_en": "The Bellfounder",
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
-      "wealth": 98,
+      "wealth": 99,
       "mood": 74,
       "stores": 1,
       "status": "stable",
@@ -1878,6 +1878,45 @@
   ],
   "chronicle": [
     {
+      "text": "Zpráva z Porýní: Prý onen vynálezce z Mohuče zadlužil se těžce, neb stroj jeho zlato požírá jako pec dříví. Někteří kupci se domnívají, že brzy zkrachuje. Jiní praví, že vynález jeho zboháne potomky.",
+      "text_cs": "Zpráva z Porýní: Prý onen vynálezce z Mohuče zadlužil se těžce, neb stroj jeho zlato požírá jako pec dříví. Někteří kupci se domnívají, že brzy zkrachuje. Jiní praví, že vynález jeho zboháne potomky.",
+      "text_en": "News from the Rhineland: that inventor of Mainz, it is said, hath fallen heavily into debt, for his machine devoureth gold as a furnace devoureth wood. Some merchants suppose he shall soon fail. Others say his invention shall enrich his heirs.",
+      "type": "C",
+      "icon": "💰",
+      "source": "distant_events",
+      "tick": 466,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 13
+    },
+    {
+      "text": "Z Olomouce: Městská rada ohlásila vybírání mimořádné berně na opravu poničených hradeb a zbrojnic. Každý měšťan musí odevzdat dvacetinu svého majetku. Mnozí řemeslníci hlasitě protestují a hrozí stávkou.",
+      "text_cs": "Z Olomouce: Městská rada ohlásila vybírání mimořádné berně na opravu poničených hradeb a zbrojnic. Každý měšťan musí odevzdat dvacetinu svého majetku. Mnozí řemeslníci hlasitě protestují a hrozí stávkou.",
+      "text_en": "From Olomouc: The town council announced the collection of an extraordinary tax to repair damaged walls and armories. Every burgher must surrender a twentieth of their wealth. Many craftsmen are protesting loudly and threatening a strike.",
+      "type": "C",
+      "icon": "📜",
+      "source": "local_events",
+      "tick": 466,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 13
+    },
+    {
+      "text": "Anály: toho léta bylo v české zemi vedro tak veliké, že lidé mřeli při práci na poli. Bratr celerář od té doby v parných žních posílá žencům vodu a velí odpočívat v poledním stínu.",
+      "text_cs": "Anály: toho léta bylo v české zemi vedro tak veliké, že lidé mřeli při práci na poli. Bratr celerář od té doby v parných žních posílá žencům vodu a velí odpočívat v poledním stínu.",
+      "text_en": "The annals: that summer the heat in the Bohemian land was so great that people died working the fields. Ever since, in scorching harvests brother cellarer sends water to the reapers and orders rest in the noon shade.",
+      "type": "A",
+      "icon": "☀️",
+      "source": "monastery_internal",
+      "tick": 466,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 13
+    },
+    {
       "text": "Ze starých zápisků: Když páni umírnění s katolíky se spojili proti vojskům polním, mnozí to za zradu měli, jiní za rozum. Od bitvy té prý teprve začal v zemi pomalý návrat kupců a řemesel.",
       "text_cs": "Ze starých zápisků: Když páni umírnění s katolíky se spojili proti vojskům polním, mnozí to za zradu měli, jiní za rozum. Od bitvy té prý teprve začal v zemi pomalý návrat kupců a řemesel.",
       "text_en": "From old notes: when the moderate lords joined with the Catholics against the field armies, many called it betrayal, others called it reason. From that battle, it is said, began at last the slow return of merchants and craft to the land.",
@@ -2097,48 +2136,35 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 8
-    },
-    {
-      "text": "Dlouhý a vyčerpávající spor mezi dvěma statkáři o posunutý hraniční kámen vyvrcholil fyzickým napadením vidlemi. Purkmistr proto nechal měřiče, aby pozemek znovu vytyčil, a oba aktéry poslal na dva dny na pranýř. Odškodnění propadlo ve prospěch městské pokladny.",
-      "text_cs": "Dlouhý a vyčerpávající spor mezi dvěma statkáři o posunutý hraniční kámen vyvrcholil fyzickým napadením vidlemi. Purkmistr proto nechal měřiče, aby pozemek znovu vytyčil, a oba aktéry poslal na dva dny na pranýř. Odškodnění propadlo ve prospěch městské pokladny.",
-      "text_en": "A long and exhausting dispute between two landowners over a moved boundary stone culminated in a physical assault with pitchforks. The burgomaster therefore had surveyors remeasure the land and sent both actors to the pillory for two days. Compensation was forfeited to the town treasury.",
-      "type": "A",
-      "icon": "⚖️",
-      "source": "local_events",
-      "tick": 459,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 8
-    },
-    {
-      "text": "Ze zápisků zbraslavských: Klášter jeden na Moravě, an artikulové čtyři vyhlášeni byli, o veškeré pozemky přišel. Bratři se rozešli, kam koho cesta nesla. Dům stál léta pustý, než nový řád jej obsadil.",
-      "text_cs": "Ze zápisků zbraslavských: Klášter jeden na Moravě, an artikulové čtyři vyhlášeni byli, o veškeré pozemky přišel. Bratři se rozešli, kam koho cesta nesla. Dům stál léta pustý, než nový řád jej obsadil.",
-      "text_en": "From the Zbraslav notes: a certain monastery in Moravia, when the four articles were proclaimed, lost all its lands. The brothers scattered, whither each one's road led him. The house stood empty for years, ere a new order occupied it.",
-      "type": "D",
-      "icon": "🏚️",
-      "source": "distant_events",
-      "tick": 458,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 8
-    },
-    {
-      "text": "Navzdory sklepmistrově lakotě jsem stvořil hostinu z toho mála, co mi dal. Falešný bažant upečený z obyčejné slepice! Bratři chválili pokrm do nebes, zatímco sklepmistr žvýkal s nevěřícným výrazem.",
-      "text_cs": "Navzdory sklepmistrově lakotě jsem stvořil hostinu z toho mála, co mi dal. Falešný bažant upečený z obyčejné slepice! Bratři chválili pokrm do nebes, zatímco sklepmistr žvýkal s nevěřícným výrazem.",
-      "text_en": "Despite the cellarer's miserliness, I created a feast from the little he gave me. Mock pheasant roasted from an ordinary hen! The brothers praised the dish to the heavens while the cellarer chewed with an incredulous expression.",
-      "type": "E",
-      "icon": "🍗",
-      "source": "monastery_internal",
-      "tick": 458,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 8
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Z Olomouce: Městská rada ohlásila vybírání mimořádné berně na opravu poničených hradeb a zbrojnic. Každý měšťan musí odevzdat dvacetinu svého majetku. Mnozí řemeslníci hlasitě protestují a hrozí stávkou.",
+      "text_cs": "Z Olomouce: Městská rada ohlásila vybírání mimořádné berně na opravu poničených hradeb a zbrojnic. Každý měšťan musí odevzdat dvacetinu svého majetku. Mnozí řemeslníci hlasitě protestují a hrozí stávkou.",
+      "text_en": "From Olomouc: The town council announced the collection of an extraordinary tax to repair damaged walls and armories. Every burgher must surrender a twentieth of their wealth. Many craftsmen are protesting loudly and threatening a strike.",
+      "type": "C",
+      "icon": "📜",
+      "source": "local_events",
+      "tick": 466,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 13
+    },
+    {
+      "text": "Anály: toho léta bylo v české zemi vedro tak veliké, že lidé mřeli při práci na poli. Bratr celerář od té doby v parných žních posílá žencům vodu a velí odpočívat v poledním stínu.",
+      "text_cs": "Anály: toho léta bylo v české zemi vedro tak veliké, že lidé mřeli při práci na poli. Bratr celerář od té doby v parných žních posílá žencům vodu a velí odpočívat v poledním stínu.",
+      "text_en": "The annals: that summer the heat in the Bohemian land was so great that people died working the fields. Ever since, in scorching harvests brother cellarer sends water to the reapers and orders rest in the noon shade.",
+      "type": "A",
+      "icon": "☀️",
+      "source": "monastery_internal",
+      "tick": 466,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 13
+    },
     {
       "text": "Ze Zábřehu: Bohatý panský průvod slavnostně vjel do města. Šlechtic rozdával chudině drobné mince ze stříbra a nechal narazit dva sudy piva na náměstí na oslavu narození svého dědice.",
       "text_cs": "Ze Zábřehu: Bohatý panský průvod slavnostně vjel do města. Šlechtic rozdával chudině drobné mince ze stříbra a nechal narazit dva sudy piva na náměstí na oslavu narození svého dědice.",
@@ -2242,35 +2268,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 10
-    },
-    {
-      "text": "Kolem poledne přišla žena a žádala, abychom přijali jejího syna za novice. Chlapec se tvářil, jako by chtěl spíše do lesa. Slíbil jsem předat vzkaz opatovi, ale lístek se mi ztratil. Osud má své cesty.",
-      "text_cs": "Kolem poledne přišla žena a žádala, abychom přijali jejího syna za novice. Chlapec se tvářil, jako by chtěl spíše do lesa. Slíbil jsem předat vzkaz opatovi, ale lístek se mi ztratil. Osud má své cesty.",
-      "text_en": "Around noon, a woman came asking us to accept her son as a novice. The boy looked as if he'd rather go to the forest. I promised to pass the message to the abbot, but I lost the slip of paper. Fate has its ways.",
-      "type": "A",
-      "icon": "🗝️",
-      "source": "monastery_internal",
-      "tick": 461,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 10
-    },
-    {
-      "text": "Mistři z krejčovského cechu obvinili městské švadleny, že jim přebírají zakázky na šití plášťů, ačkoliv k tomu nemají cechovní právo. Došlo dokonce k potyčce na tržišti, při níž létaly jehly a nůžky. Spor musí nyní rozsoudit samotný purkmistr, aby se zabránilo dalším nepokojům.",
-      "text_cs": "Mistři z krejčovského cechu obvinili městské švadleny, že jim přebírají zakázky na šití plášťů, ačkoliv k tomu nemají cechovní právo. Došlo dokonce k potyčce na tržišti, při níž létaly jehly a nůžky. Spor musí nyní rozsoudit samotný purkmistr, aby se zabránilo dalším nepokojům.",
-      "text_en": "Masters from the tailors' guild accused the town seamstresses of taking their cloak-making commissions, even though they lack the guild right to do so. A scuffle even broke out in the marketplace, with needles and scissors flying. The burgomaster himself must now judge the dispute to prevent further unrest.",
-      "type": "A",
-      "icon": "✂️",
-      "source": "local_events",
-      "tick": 460,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 9
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Zpráva z Porýní: Prý onen vynálezce z Mohuče zadlužil se těžce, neb stroj jeho zlato požírá jako pec dříví. Někteří kupci se domnívají, že brzy zkrachuje. Jiní praví, že vynález jeho zboháne potomky.",
+      "text_cs": "Zpráva z Porýní: Prý onen vynálezce z Mohuče zadlužil se těžce, neb stroj jeho zlato požírá jako pec dříví. Někteří kupci se domnívají, že brzy zkrachuje. Jiní praví, že vynález jeho zboháne potomky.",
+      "text_en": "News from the Rhineland: that inventor of Mainz, it is said, hath fallen heavily into debt, for his machine devoureth gold as a furnace devoureth wood. Some merchants suppose he shall soon fail. Others say his invention shall enrich his heirs.",
+      "type": "C",
+      "icon": "💰",
+      "source": "distant_events",
+      "tick": 466,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 13
+    },
     {
       "text": "Ze starých zápisků: Když páni umírnění s katolíky se spojili proti vojskům polním, mnozí to za zradu měli, jiní za rozum. Od bitvy té prý teprve začal v zemi pomalý návrat kupců a řemesel.",
       "text_cs": "Ze starých zápisků: Když páni umírnění s katolíky se spojili proti vojskům polním, mnozí to za zradu měli, jiní za rozum. Od bitvy té prý teprve začal v zemi pomalý návrat kupců a řemesel.",
@@ -2387,18 +2400,6 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 7
-    },
-    {
-      "text": "Ze staročeských letopisů: Z téhož tažení: Páni Zelenohorské ligy prý ztratili korouhev pana z Pernštejna i většinu urozených zbrojnošů z jihomoravských statků. Říká se, že velitel ligy uprchl na koni tak rychle, že zanechal stan i pokladnici. Takové zprávy potěší každého věrného poddaného krále Jiřího.",
-      "text_cs": "Ze staročeských letopisů: Z téhož tažení: Páni Zelenohorské ligy prý ztratili korouhev pana z Pernštejna i většinu urozených zbrojnošů z jihomoravských statků. Říká se, že velitel ligy uprchl na koni tak rychle, že zanechal stan i pokladnici. Takové zprávy potěší každého věrného poddaného krále Jiřího.",
-      "text_en": "From the Old Czech Chronicles: From the same campaign: The lords of the League of Zelená Hora reportedly lost the banner of Lord of Pernštejn and most of the noble squires from the south Moravian estates. It is said that the league's commander fled on horseback so swiftly that he left behind his tent and treasury. Such news will gladden every loyal subject of King George.",
-      "type": "D",
-      "icon": "🚩",
-      "source": "distant_events",
-      "tick": 456,
-      "year": 1465,
-      "season": "Zima",
-      "day": 6
     }
   ],
   "church_calendar": {
