@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-13T18:55:53.846Z",
-  "valid_until": "2026-12-20T18:55:53.846Z",
+  "generated": "2026-12-14T09:54:53.387Z",
+  "valid_until": "2026-12-21T09:54:53.387Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -69,8 +69,8 @@
     "desc": "Neočekávaná obleva. Dřevo vydrží déle.",
     "name_en": "Thaw",
     "desc_en": "An unexpected thaw. The firewood lasts longer.",
-    "tempC": 6,
-    "windKmH": 17,
+    "tempC": 2,
+    "windKmH": 1,
     "rainMm": 0.1,
     "season": 3,
     "modifier_grain": 1,
@@ -82,10 +82,10 @@
     "season_name": "Zima",
     "season_name_en": "Winter",
     "season_icon": "❄️",
-    "day": 13,
-    "total_tick": 466,
-    "date_string": "❄️ Zima, Léta Páně 1465, den 13",
-    "date_string_en": "❄️ Winter, Anno Domini 1465, day 13"
+    "day": 14,
+    "total_tick": 467,
+    "date_string": "❄️ Zima, Léta Páně 1465, den 14",
+    "date_string_en": "❄️ Winter, Anno Domini 1465, day 14"
   },
   "actors": [
     {
@@ -118,8 +118,8 @@
       "label_en": "The Miller",
       "profession": "Mlynář",
       "profession_en": "Miller",
-      "wealth": 99,
-      "mood": 70,
+      "wealth": 100,
+      "mood": 72,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -142,7 +142,7 @@
       "label_en": "The Blacksmith",
       "profession": "Kovář",
       "profession_en": "Blacksmith",
-      "wealth": 97,
+      "wealth": 96,
       "mood": 77,
       "stores": 4,
       "status": "prosperujici",
@@ -167,7 +167,7 @@
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
       "wealth": 98,
-      "mood": 77,
+      "mood": 78,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -190,8 +190,8 @@
       "label_en": "The Raftsman",
       "profession": "Vorař",
       "profession_en": "Raftsman",
-      "wealth": 96,
-      "mood": 72,
+      "wealth": 95,
+      "mood": 74,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -215,7 +215,7 @@
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
       "wealth": 100,
-      "mood": 74,
+      "mood": 73,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -238,7 +238,7 @@
       "label_en": "The Ferryman",
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
-      "wealth": 98,
+      "wealth": 97,
       "mood": 74,
       "stores": 3,
       "status": "stable",
@@ -262,8 +262,8 @@
       "label_en": "The Shepherd",
       "profession": "Valach",
       "profession_en": "Shepherd",
-      "wealth": 99,
-      "mood": 70,
+      "wealth": 100,
+      "mood": 72,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -310,8 +310,8 @@
       "label_en": "The Beekeeper",
       "profession": "Včelař",
       "profession_en": "Beekeeper",
-      "wealth": 97,
-      "mood": 78,
+      "wealth": 98,
+      "mood": 76,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -335,7 +335,7 @@
       "profession": "Sklář",
       "profession_en": "Glassmaker",
       "wealth": 97,
-      "mood": 75,
+      "mood": 73,
       "stores": 1,
       "status": "stable",
       "itemStock": {
@@ -366,7 +366,7 @@
       "label_en": "The Bellfounder",
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
-      "wealth": 99,
+      "wealth": 98,
       "mood": 74,
       "stores": 1,
       "status": "stable",
@@ -1878,6 +1878,32 @@
   ],
   "chronicle": [
     {
+      "text": "Z českých zemí: Knihy psané proti králi po krajích kolují, opisované rukou v noci. Kdo je čte, mlčí, kdo je má, skrývá. Kněz jeden je v kostele veřejně spálil, lid mlčky přihlížel.",
+      "text_cs": "Z českých zemí: Knihy psané proti králi po krajích kolují, opisované rukou v noci. Kdo je čte, mlčí, kdo je má, skrývá. Kněz jeden je v kostele veřejně spálil, lid mlčky přihlížel.",
+      "text_en": "From the Bohemian lands: books written against the king circulate through the countryside, copied by hand in the night. Whoso readeth them holdeth his peace; whoso hath them, hideth them. One priest burned them openly in the church; the people watched in silence.",
+      "type": "A",
+      "icon": "📖",
+      "source": "distant_events",
+      "tick": 467,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 14
+    },
+    {
+      "text": "Bratr kazatel připomněl příběh jeptišky Beátky: krásná a nábožná, přece podlehla žáku a odešla s ním, klíče od kláštera svěřivši obrazu Panny Marie. Žák ji zradil a opustil. Vrátila se v pokání — a shledala, že po celý čas ji u brány nikdo nepohřešoval. Milost drží službu za ty, kdo padli.",
+      "text_cs": "Bratr kazatel připomněl příběh jeptišky Beátky: krásná a nábožná, přece podlehla žáku a odešla s ním, klíče od kláštera svěřivši obrazu Panny Marie. Žák ji zradil a opustil. Vrátila se v pokání — a shledala, že po celý čas ji u brány nikdo nepohřešoval. Milost drží službu za ty, kdo padli.",
+      "text_en": "Brother preacher recalled the tale of the nun Beatrice: fair and devout, yet she yielded to a cleric and left with him, entrusting the convent keys to the image of Our Lady. The cleric betrayed and abandoned her. She returned in penance — and found that all that while, no one at the gate had missed her. Grace keeps the watch for those who fall.",
+      "type": "B",
+      "icon": "⚖️",
+      "source": "monastery_internal",
+      "tick": 467,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 14
+    },
+    {
       "text": "Zpráva z Porýní: Prý onen vynálezce z Mohuče zadlužil se těžce, neb stroj jeho zlato požírá jako pec dříví. Někteří kupci se domnívají, že brzy zkrachuje. Jiní praví, že vynález jeho zboháne potomky.",
       "text_cs": "Zpráva z Porýní: Prý onen vynálezce z Mohuče zadlužil se těžce, neb stroj jeho zlato požírá jako pec dříví. Někteří kupci se domnívají, že brzy zkrachuje. Jiní praví, že vynález jeho zboháne potomky.",
       "text_en": "News from the Rhineland: that inventor of Mainz, it is said, hath fallen heavily into debt, for his machine devoureth gold as a furnace devoureth wood. Some merchants suppose he shall soon fail. Others say his invention shall enrich his heirs.",
@@ -2110,35 +2136,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 9
-    },
-    {
-      "text": "Mistři z krejčovského cechu obvinili městské švadleny, že jim přebírají zakázky na šití plášťů, ačkoliv k tomu nemají cechovní právo. Došlo dokonce k potyčce na tržišti, při níž létaly jehly a nůžky. Spor musí nyní rozsoudit samotný purkmistr, aby se zabránilo dalším nepokojům.",
-      "text_cs": "Mistři z krejčovského cechu obvinili městské švadleny, že jim přebírají zakázky na šití plášťů, ačkoliv k tomu nemají cechovní právo. Došlo dokonce k potyčce na tržišti, při níž létaly jehly a nůžky. Spor musí nyní rozsoudit samotný purkmistr, aby se zabránilo dalším nepokojům.",
-      "text_en": "Masters from the tailors' guild accused the town seamstresses of taking their cloak-making commissions, even though they lack the guild right to do so. A scuffle even broke out in the marketplace, with needles and scissors flying. The burgomaster himself must now judge the dispute to prevent further unrest.",
-      "type": "A",
-      "icon": "✂️",
-      "source": "local_events",
-      "tick": 460,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 9
-    },
-    {
-      "text": "Léta tisíc CCCXLIII založena jest kapla Všech svatých na Hradě pražském.",
-      "text_cs": "Léta tisíc CCCXLIII založena jest kapla Všech svatých na Hradě pražském.",
-      "text_en": "In 1343 the chapel of All Saints was founded at Prague Castle.",
-      "type": "C",
-      "icon": "📜",
-      "source": "distant_events",
-      "tick": 459,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 8
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Bratr kazatel připomněl příběh jeptišky Beátky: krásná a nábožná, přece podlehla žáku a odešla s ním, klíče od kláštera svěřivši obrazu Panny Marie. Žák ji zradil a opustil. Vrátila se v pokání — a shledala, že po celý čas ji u brány nikdo nepohřešoval. Milost drží službu za ty, kdo padli.",
+      "text_cs": "Bratr kazatel připomněl příběh jeptišky Beátky: krásná a nábožná, přece podlehla žáku a odešla s ním, klíče od kláštera svěřivši obrazu Panny Marie. Žák ji zradil a opustil. Vrátila se v pokání — a shledala, že po celý čas ji u brány nikdo nepohřešoval. Milost drží službu za ty, kdo padli.",
+      "text_en": "Brother preacher recalled the tale of the nun Beatrice: fair and devout, yet she yielded to a cleric and left with him, entrusting the convent keys to the image of Our Lady. The cleric betrayed and abandoned her. She returned in penance — and found that all that while, no one at the gate had missed her. Grace keeps the watch for those who fall.",
+      "type": "B",
+      "icon": "⚖️",
+      "source": "monastery_internal",
+      "tick": 467,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 14
+    },
     {
       "text": "Z Olomouce: Městská rada ohlásila vybírání mimořádné berně na opravu poničených hradeb a zbrojnic. Každý měšťan musí odevzdat dvacetinu svého majetku. Mnozí řemeslníci hlasitě protestují a hrozí stávkou.",
       "text_cs": "Z Olomouce: Městská rada ohlásila vybírání mimořádné berně na opravu poničených hradeb a zbrojnic. Každý měšťan musí odevzdat dvacetinu svého majetku. Mnozí řemeslníci hlasitě protestují a hrozí stávkou.",
@@ -2255,22 +2268,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 10
-    },
-    {
-      "text": "Kvůli zvěstem o pohybu nepřátelských vojsk purkmistr najal skupinu italských kameníků. Ti mají za úkol urychleně zpevnit chátrající severní věž a vybudovat nový příkop. Místní dělníci žárlí na jejich vysoké mzdy a v krčmách dochází ke slovním potyčkám.",
-      "text_cs": "Kvůli zvěstem o pohybu nepřátelských vojsk purkmistr najal skupinu italských kameníků. Ti mají za úkol urychleně zpevnit chátrající severní věž a vybudovat nový příkop. Místní dělníci žárlí na jejich vysoké mzdy a v krčmách dochází ke slovním potyčkám.",
-      "text_en": "Due to rumors about the movement of enemy troops, the burgomaster hired a group of Italian stonemasons. Their task is to quickly reinforce the decaying northern tower and build a new moat. Local laborers are jealous of their high wages, and verbal altercations occur in taverns.",
-      "type": "A",
-      "icon": "🧱",
-      "source": "local_events",
-      "tick": 461,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 10
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Z českých zemí: Knihy psané proti králi po krajích kolují, opisované rukou v noci. Kdo je čte, mlčí, kdo je má, skrývá. Kněz jeden je v kostele veřejně spálil, lid mlčky přihlížel.",
+      "text_cs": "Z českých zemí: Knihy psané proti králi po krajích kolují, opisované rukou v noci. Kdo je čte, mlčí, kdo je má, skrývá. Kněz jeden je v kostele veřejně spálil, lid mlčky přihlížel.",
+      "text_en": "From the Bohemian lands: books written against the king circulate through the countryside, copied by hand in the night. Whoso readeth them holdeth his peace; whoso hath them, hideth them. One priest burned them openly in the church; the people watched in silence.",
+      "type": "A",
+      "icon": "📖",
+      "source": "distant_events",
+      "tick": 467,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 14
+    },
     {
       "text": "Zpráva z Porýní: Prý onen vynálezce z Mohuče zadlužil se těžce, neb stroj jeho zlato požírá jako pec dříví. Někteří kupci se domnívají, že brzy zkrachuje. Jiní praví, že vynález jeho zboháne potomky.",
       "text_cs": "Zpráva z Porýní: Prý onen vynálezce z Mohuče zadlužil se těžce, neb stroj jeho zlato požírá jako pec dříví. Někteří kupci se domnívají, že brzy zkrachuje. Jiní praví, že vynález jeho zboháne potomky.",
@@ -2387,23 +2400,10 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 8
-    },
-    {
-      "text": "Londýnský koronerský záznam: Petr Provazník se pokusil přejít Temží po ledu v noci. Led praskl. Tělo bylo nalezeno o tři dny později u mostu. Byl dlužen dvěma sousedům. Ti své peníze nedostanou.",
-      "text_cs": "Londýnský koronerský záznam: Petr Provazník se pokusil přejít Temží po ledu v noci. Led praskl. Tělo bylo nalezeno o tři dny později u mostu. Byl dlužen dvěma sousedům. Ti své peníze nedostanou.",
-      "text_en": "London coroner's record: Peter Ropemaker attempted to cross the Thames on ice at night. The ice broke. The body was found three days later near the bridge. He owed money to two neighbors. They will not get their money.",
-      "type": "A",
-      "icon": "📋",
-      "source": "distant_events",
-      "tick": 457,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 7
     }
   ],
   "church_calendar": {
-    "day_of_year": 283,
+    "day_of_year": 284,
     "season": "Zima",
     "season_icon": "❄️",
     "year": 1465,
