@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-14T09:54:53.387Z",
-  "valid_until": "2026-12-21T09:54:53.387Z",
+  "generated": "2026-12-15T07:27:53.993Z",
+  "valid_until": "2026-12-22T07:27:53.993Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -69,9 +69,9 @@
     "desc": "Neočekávaná obleva. Dřevo vydrží déle.",
     "name_en": "Thaw",
     "desc_en": "An unexpected thaw. The firewood lasts longer.",
-    "tempC": 2,
-    "windKmH": 1,
-    "rainMm": 0.1,
+    "tempC": 7,
+    "windKmH": 18,
+    "rainMm": 0,
     "season": 3,
     "modifier_grain": 1,
     "modifier_wood": 1
@@ -82,10 +82,10 @@
     "season_name": "Zima",
     "season_name_en": "Winter",
     "season_icon": "❄️",
-    "day": 14,
-    "total_tick": 467,
-    "date_string": "❄️ Zima, Léta Páně 1465, den 14",
-    "date_string_en": "❄️ Winter, Anno Domini 1465, day 14"
+    "day": 15,
+    "total_tick": 468,
+    "date_string": "❄️ Zima, Léta Páně 1465, den 15",
+    "date_string_en": "❄️ Winter, Anno Domini 1465, day 15"
   },
   "actors": [
     {
@@ -94,7 +94,7 @@
       "label_en": "The Lordship",
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
-      "wealth": 65,
+      "wealth": 64,
       "mood": 67,
       "stores": 0,
       "status": "stable",
@@ -142,7 +142,7 @@
       "label_en": "The Blacksmith",
       "profession": "Kovář",
       "profession_en": "Blacksmith",
-      "wealth": 96,
+      "wealth": 95,
       "mood": 77,
       "stores": 4,
       "status": "prosperujici",
@@ -190,8 +190,8 @@
       "label_en": "The Raftsman",
       "profession": "Vorař",
       "profession_en": "Raftsman",
-      "wealth": 95,
-      "mood": 74,
+      "wealth": 94,
+      "mood": 72,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -214,8 +214,8 @@
       "label_en": "The Pondkeeper",
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
-      "wealth": 100,
-      "mood": 73,
+      "wealth": 99,
+      "mood": 74,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -239,7 +239,7 @@
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
       "wealth": 97,
-      "mood": 74,
+      "mood": 75,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -286,7 +286,7 @@
       "label_en": "The Abbot",
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
-      "wealth": 100,
+      "wealth": 99,
       "mood": 78,
       "stores": 2,
       "status": "prosperujici",
@@ -311,7 +311,7 @@
       "profession": "Včelař",
       "profession_en": "Beekeeper",
       "wealth": 98,
-      "mood": 76,
+      "mood": 78,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -335,7 +335,7 @@
       "profession": "Sklář",
       "profession_en": "Glassmaker",
       "wealth": 97,
-      "mood": 73,
+      "mood": 74,
       "stores": 1,
       "status": "stable",
       "itemStock": {
@@ -1878,6 +1878,45 @@
   ],
   "chronicle": [
     {
+      "text": "Ze starých zápisků pražských: Kazatel onen, jenž dav k radnici vedl, sám zahynul později ohněm a zradou. Jméno jeho se ještě připomíná, ale šeptem, neb se neví, zda kletbou či chválou jest.",
+      "text_cs": "Ze starých zápisků pražských: Kazatel onen, jenž dav k radnici vedl, sám zahynul později ohněm a zradou. Jméno jeho se ještě připomíná, ale šeptem, neb se neví, zda kletbou či chválou jest.",
+      "text_en": "From old Prague notes: that preacher who led the mob to the town hall later perished himself by fire and betrayal. His name is still recalled, but in whispers, for none knoweth whether it be curse or praise.",
+      "type": "B",
+      "icon": "🔥",
+      "source": "distant_events",
+      "tick": 468,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 15
+    },
+    {
+      "text": "Posel z Uničova varuje: Na cestě mezi Uničovem a Šternberkem přepadla banda bez znaků kupecký vůz. Vzali koně a zboží, posádce nechali život. Kupci žádají o doprovod ozbrojených jezdců.",
+      "text_cs": "Posel z Uničova varuje: Na cestě mezi Uničovem a Šternberkem přepadla banda bez znaků kupecký vůz. Vzali koně a zboží, posádce nechali život. Kupci žádají o doprovod ozbrojených jezdců.",
+      "text_en": "A messenger from Uničov warns: On the road between Uničov and Šternberk, an unmarked band attacked a merchant wagon. They took the horses and goods, left the crew their lives. Merchants are requesting an armed escort.",
+      "type": "B",
+      "icon": "⚔️",
+      "source": "local_events",
+      "tick": 468,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 15
+    },
+    {
+      "text": "Z análů: v neděli před svatým Vítem strhla se u Kouřimi potopa z náhlého deště, jaký nebyl vídán ani slýchán sto let. Vzala špitál i s nemocnými, sladovny i domy. Bratr infirmarius od té doby nedá dopustit na špitály stavěné u vody.",
+      "text_cs": "Z análů: v neděli před svatým Vítem strhla se u Kouřimi potopa z náhlého deště, jaký nebyl vídán ani slýchán sto let. Vzala špitál i s nemocnými, sladovny i domy. Bratr infirmarius od té doby nedá dopustit na špitály stavěné u vody.",
+      "text_en": "From the annals: on the Sunday before St Vitus a flood burst upon Kouřim from a sudden rain such as had not been seen nor heard of in a hundred years. It took the hospital with its sick, the malthouses and homes. Brother infirmarius has mistrusted hospitals built by water ever since.",
+      "type": "A",
+      "icon": "🌊",
+      "source": "monastery_internal",
+      "tick": 468,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 15
+    },
+    {
       "text": "Z českých zemí: Knihy psané proti králi po krajích kolují, opisované rukou v noci. Kdo je čte, mlčí, kdo je má, skrývá. Kněz jeden je v kostele veřejně spálil, lid mlčky přihlížel.",
       "text_cs": "Z českých zemí: Knihy psané proti králi po krajích kolují, opisované rukou v noci. Kdo je čte, mlčí, kdo je má, skrývá. Kněz jeden je v kostele veřejně spálil, lid mlčky přihlížel.",
       "text_en": "From the Bohemian lands: books written against the king circulate through the countryside, copied by hand in the night. Whoso readeth them holdeth his peace; whoso hath them, hideth them. One priest burned them openly in the church; the people watched in silence.",
@@ -2097,48 +2136,35 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 10
-    },
-    {
-      "text": "Kvůli zvěstem o pohybu nepřátelských vojsk purkmistr najal skupinu italských kameníků. Ti mají za úkol urychleně zpevnit chátrající severní věž a vybudovat nový příkop. Místní dělníci žárlí na jejich vysoké mzdy a v krčmách dochází ke slovním potyčkám.",
-      "text_cs": "Kvůli zvěstem o pohybu nepřátelských vojsk purkmistr najal skupinu italských kameníků. Ti mají za úkol urychleně zpevnit chátrající severní věž a vybudovat nový příkop. Místní dělníci žárlí na jejich vysoké mzdy a v krčmách dochází ke slovním potyčkám.",
-      "text_en": "Due to rumors about the movement of enemy troops, the burgomaster hired a group of Italian stonemasons. Their task is to quickly reinforce the decaying northern tower and build a new moat. Local laborers are jealous of their high wages, and verbal altercations occur in taverns.",
-      "type": "A",
-      "icon": "🧱",
-      "source": "local_events",
-      "tick": 461,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 10
-    },
-    {
-      "text": "Kolem poledne přišla žena a žádala, abychom přijali jejího syna za novice. Chlapec se tvářil, jako by chtěl spíše do lesa. Slíbil jsem předat vzkaz opatovi, ale lístek se mi ztratil. Osud má své cesty.",
-      "text_cs": "Kolem poledne přišla žena a žádala, abychom přijali jejího syna za novice. Chlapec se tvářil, jako by chtěl spíše do lesa. Slíbil jsem předat vzkaz opatovi, ale lístek se mi ztratil. Osud má své cesty.",
-      "text_en": "Around noon, a woman came asking us to accept her son as a novice. The boy looked as if he'd rather go to the forest. I promised to pass the message to the abbot, but I lost the slip of paper. Fate has its ways.",
-      "type": "A",
-      "icon": "🗝️",
-      "source": "monastery_internal",
-      "tick": 461,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 10
-    },
-    {
-      "text": "Zpráva z Prahy: Král obeslal před soud zemský pány, kteří proti němu řeči vedli. Tři z nich se nedostavili, výmluvu posílajíce psanou. Soud odložen, hněv královský prý roste.",
-      "text_cs": "Zpráva z Prahy: Král obeslal před soud zemský pány, kteří proti němu řeči vedli. Tři z nich se nedostavili, výmluvu posílajíce psanou. Soud odložen, hněv královský prý roste.",
-      "text_en": "News from Prague: the king hath summoned before the land's court those lords who spoke against him. Three came not, sending instead a written excuse. The court is delayed, and the king's wrath, it is said, doth grow.",
-      "type": "C",
-      "icon": "⚖️",
-      "source": "distant_events",
-      "tick": 460,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 9
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Posel z Uničova varuje: Na cestě mezi Uničovem a Šternberkem přepadla banda bez znaků kupecký vůz. Vzali koně a zboží, posádce nechali život. Kupci žádají o doprovod ozbrojených jezdců.",
+      "text_cs": "Posel z Uničova varuje: Na cestě mezi Uničovem a Šternberkem přepadla banda bez znaků kupecký vůz. Vzali koně a zboží, posádce nechali život. Kupci žádají o doprovod ozbrojených jezdců.",
+      "text_en": "A messenger from Uničov warns: On the road between Uničov and Šternberk, an unmarked band attacked a merchant wagon. They took the horses and goods, left the crew their lives. Merchants are requesting an armed escort.",
+      "type": "B",
+      "icon": "⚔️",
+      "source": "local_events",
+      "tick": 468,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 15
+    },
+    {
+      "text": "Z análů: v neděli před svatým Vítem strhla se u Kouřimi potopa z náhlého deště, jaký nebyl vídán ani slýchán sto let. Vzala špitál i s nemocnými, sladovny i domy. Bratr infirmarius od té doby nedá dopustit na špitály stavěné u vody.",
+      "text_cs": "Z análů: v neděli před svatým Vítem strhla se u Kouřimi potopa z náhlého deště, jaký nebyl vídán ani slýchán sto let. Vzala špitál i s nemocnými, sladovny i domy. Bratr infirmarius od té doby nedá dopustit na špitály stavěné u vody.",
+      "text_en": "From the annals: on the Sunday before St Vitus a flood burst upon Kouřim from a sudden rain such as had not been seen nor heard of in a hundred years. It took the hospital with its sick, the malthouses and homes. Brother infirmarius has mistrusted hospitals built by water ever since.",
+      "type": "A",
+      "icon": "🌊",
+      "source": "monastery_internal",
+      "tick": 468,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 15
+    },
     {
       "text": "Bratr kazatel připomněl příběh jeptišky Beátky: krásná a nábožná, přece podlehla žáku a odešla s ním, klíče od kláštera svěřivši obrazu Panny Marie. Žák ji zradil a opustil. Vrátila se v pokání — a shledala, že po celý čas ji u brány nikdo nepohřešoval. Milost drží službu za ty, kdo padli.",
       "text_cs": "Bratr kazatel připomněl příběh jeptišky Beátky: krásná a nábožná, přece podlehla žáku a odešla s ním, klíče od kláštera svěřivši obrazu Panny Marie. Žák ji zradil a opustil. Vrátila se v pokání — a shledala, že po celý čas ji u brány nikdo nepohřešoval. Milost drží službu za ty, kdo padli.",
@@ -2242,35 +2268,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 11
-    },
-    {
-      "text": "Dlouholetý spor o pozemky a mýto mezi dvěma vlivnými zemany byl konečně urovnán smírnou smlouvou. Obě strany si slíbily věrnost a na zpečetění dohody uspořádaly velkou pitku na bruntálském hradě. Cesty v kraji jsou opět bezpečné pro svobodný průjezd kupeckých vozů.",
-      "text_cs": "Dlouholetý spor o pozemky a mýto mezi dvěma vlivnými zemany byl konečně urovnán smírnou smlouvou. Obě strany si slíbily věrnost a na zpečetění dohody uspořádaly velkou pitku na bruntálském hradě. Cesty v kraji jsou opět bezpečné pro svobodný průjezd kupeckých vozů.",
-      "text_en": "A long-standing dispute over land and tolls between two influential squires was finally settled by an amicable treaty. Both sides pledged loyalty and hosted a great drinking bout at Bruntál Castle to seal the agreement. Roads in the region are once again safe for the free passage of merchant wagons.",
-      "type": "E",
-      "icon": "🤝",
-      "source": "local_events",
-      "tick": 462,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 10
-    },
-    {
-      "text": "Z knihy exempel: žena, jíž muž lásku vrátit neuměl kouzly, ukradla v kostele tělo Páně a rok je věznila v truhle. Když je v hněvu vhodila do ohně, vyskočilo z plamenů bez úhony. Bratr sakristán dodává: co je svaté, hoří jen tomu, kdo to ctí.",
-      "text_cs": "Z knihy exempel: žena, jíž muž lásku vrátit neuměl kouzly, ukradla v kostele tělo Páně a rok je věznila v truhle. Když je v hněvu vhodila do ohně, vyskočilo z plamenů bez úhony. Bratr sakristán dodává: co je svaté, hoří jen tomu, kdo to ctí.",
-      "text_en": "From the book of exempla: a woman whose husband's love no charm could win stole the Lord's Body from church and kept it locked a year in a chest. When in anger she cast it into the fire, it leapt from the flames unharmed. Brother sacristan adds: what is holy burns only for those who honour it.",
-      "type": "B",
-      "icon": "🔥",
-      "source": "monastery_internal",
-      "tick": 462,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 10
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Ze starých zápisků pražských: Kazatel onen, jenž dav k radnici vedl, sám zahynul později ohněm a zradou. Jméno jeho se ještě připomíná, ale šeptem, neb se neví, zda kletbou či chválou jest.",
+      "text_cs": "Ze starých zápisků pražských: Kazatel onen, jenž dav k radnici vedl, sám zahynul později ohněm a zradou. Jméno jeho se ještě připomíná, ale šeptem, neb se neví, zda kletbou či chválou jest.",
+      "text_en": "From old Prague notes: that preacher who led the mob to the town hall later perished himself by fire and betrayal. His name is still recalled, but in whispers, for none knoweth whether it be curse or praise.",
+      "type": "B",
+      "icon": "🔥",
+      "source": "distant_events",
+      "tick": 468,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 15
+    },
     {
       "text": "Z českých zemí: Knihy psané proti králi po krajích kolují, opisované rukou v noci. Kdo je čte, mlčí, kdo je má, skrývá. Kněz jeden je v kostele veřejně spálil, lid mlčky přihlížel.",
       "text_cs": "Z českých zemí: Knihy psané proti králi po krajích kolují, opisované rukou v noci. Kdo je čte, mlčí, kdo je má, skrývá. Kněz jeden je v kostele veřejně spálil, lid mlčky přihlížel.",
@@ -2387,23 +2400,10 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 8
-    },
-    {
-      "text": "Ze zápisků zbraslavských: Klášter jeden na Moravě, an artikulové čtyři vyhlášeni byli, o veškeré pozemky přišel. Bratři se rozešli, kam koho cesta nesla. Dům stál léta pustý, než nový řád jej obsadil.",
-      "text_cs": "Ze zápisků zbraslavských: Klášter jeden na Moravě, an artikulové čtyři vyhlášeni byli, o veškeré pozemky přišel. Bratři se rozešli, kam koho cesta nesla. Dům stál léta pustý, než nový řád jej obsadil.",
-      "text_en": "From the Zbraslav notes: a certain monastery in Moravia, when the four articles were proclaimed, lost all its lands. The brothers scattered, whither each one's road led him. The house stood empty for years, ere a new order occupied it.",
-      "type": "D",
-      "icon": "🏚️",
-      "source": "distant_events",
-      "tick": 458,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 8
     }
   ],
   "church_calendar": {
-    "day_of_year": 284,
+    "day_of_year": 285,
     "season": "Zima",
     "season_icon": "❄️",
     "year": 1465,
