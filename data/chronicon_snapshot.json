@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-15T07:27:53.993Z",
-  "valid_until": "2026-12-22T07:27:53.993Z",
+  "generated": "2026-12-16T04:41:35.311Z",
+  "valid_until": "2026-12-23T04:41:35.311Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -16,7 +16,11 @@
     "guilds_noticed"
   ],
   "feast": null,
-  "fast": null,
+  "fast": {
+    "active": true,
+    "name_cs": "Postní středa",
+    "name_en": "Fasting Wednesday"
+  },
   "guilds": {
     "mlynarsky": {
       "label": "Mlynářský cech",
@@ -69,8 +73,8 @@
     "desc": "Neočekávaná obleva. Dřevo vydrží déle.",
     "name_en": "Thaw",
     "desc_en": "An unexpected thaw. The firewood lasts longer.",
-    "tempC": 7,
-    "windKmH": 18,
+    "tempC": 8,
+    "windKmH": 7,
     "rainMm": 0,
     "season": 3,
     "modifier_grain": 1,
@@ -82,10 +86,10 @@
     "season_name": "Zima",
     "season_name_en": "Winter",
     "season_icon": "❄️",
-    "day": 15,
-    "total_tick": 468,
-    "date_string": "❄️ Zima, Léta Páně 1465, den 15",
-    "date_string_en": "❄️ Winter, Anno Domini 1465, day 15"
+    "day": 16,
+    "total_tick": 469,
+    "date_string": "❄️ Zima, Léta Páně 1465, den 16",
+    "date_string_en": "❄️ Winter, Anno Domini 1465, day 16"
   },
   "actors": [
     {
@@ -95,7 +99,7 @@
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
       "wealth": 64,
-      "mood": 67,
+      "mood": 69,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -119,7 +123,7 @@
       "profession": "Mlynář",
       "profession_en": "Miller",
       "wealth": 100,
-      "mood": 72,
+      "mood": 74,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -143,7 +147,7 @@
       "profession": "Kovář",
       "profession_en": "Blacksmith",
       "wealth": 95,
-      "mood": 77,
+      "mood": 75,
       "stores": 4,
       "status": "prosperujici",
       "relations": {
@@ -167,7 +171,7 @@
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
       "wealth": 98,
-      "mood": 78,
+      "mood": 77,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -190,7 +194,7 @@
       "label_en": "The Raftsman",
       "profession": "Vorař",
       "profession_en": "Raftsman",
-      "wealth": 94,
+      "wealth": 95,
       "mood": 72,
       "stores": 0,
       "status": "stable",
@@ -214,8 +218,8 @@
       "label_en": "The Pondkeeper",
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
-      "wealth": 99,
-      "mood": 74,
+      "wealth": 100,
+      "mood": 75,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -263,7 +267,7 @@
       "profession": "Valach",
       "profession_en": "Shepherd",
       "wealth": 100,
-      "mood": 72,
+      "mood": 71,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -310,7 +314,7 @@
       "label_en": "The Beekeeper",
       "profession": "Včelař",
       "profession_en": "Beekeeper",
-      "wealth": 98,
+      "wealth": 97,
       "mood": 78,
       "stores": 1,
       "status": "stable",
@@ -334,8 +338,8 @@
       "label_en": "The Glassmaker",
       "profession": "Sklář",
       "profession_en": "Glassmaker",
-      "wealth": 97,
-      "mood": 74,
+      "wealth": 98,
+      "mood": 75,
       "stores": 1,
       "status": "stable",
       "itemStock": {
@@ -366,8 +370,8 @@
       "label_en": "The Bellfounder",
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
-      "wealth": 98,
-      "mood": 74,
+      "wealth": 99,
+      "mood": 75,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -1878,6 +1882,45 @@
   ],
   "chronicle": [
     {
+      "text": "Léta téhož v sobotu na svatého Mikuláše páni pražené vyslali sú posly své a mistra Jana Rokycanu do Bazilee na sněm křesťanský obecní o ty čtyři kusy, o kteréž jsú se zasadili. A s ním také jel jest kněz Prokop Holý, vódce táborský.",
+      "text_cs": "Léta téhož v sobotu na svatého Mikuláše páni pražené vyslali sú posly své a mistra Jana Rokycanu do Bazilee na sněm křesťanský obecní o ty čtyři kusy, o kteréž jsú se zasadili. A s ním také jel jest kněz Prokop Holý, vódce táborský.",
+      "text_en": "That year, on St Nicholas's day, the lords of Prague sent their envoys with Master Jan Rokycana to the general Christian council at Basel, concerning the Four Articles.",
+      "type": "C",
+      "icon": "📜",
+      "source": "distant_events",
+      "tick": 469,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 16
+    },
+    {
+      "text": "Z radnice: Dva šlechtici z okolí Olomouce se přou o hranici pozemků u Topolan. Jeden přijel s deseti jezdci, druhý s dvanácti. Purkmistr oběma vzkázal, ať nechají koně za hradbami.",
+      "text_cs": "Z radnice: Dva šlechtici z okolí Olomouce se přou o hranici pozemků u Topolan. Jeden přijel s deseti jezdci, druhý s dvanácti. Purkmistr oběma vzkázal, ať nechají koně za hradbami.",
+      "text_en": "From the town hall: Two noblemen from the Olomouc area are disputing the boundary of lands near Topolany. One arrived with ten riders, the other with twelve. The burgomaster sent word to both to leave their horses outside the walls.",
+      "type": "B",
+      "icon": "⚔️",
+      "source": "local_events",
+      "tick": 469,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 16
+    },
+    {
+      "text": "Našel jsem kočku Metoděje, jak si hraje se stuhou od spisu od svatého Řehoře. Pokusil jsem se jí to vzít, ale poškrábala mě. Svatý Řehoř by jistě obdivoval její vytrvalost.",
+      "text_cs": "Našel jsem kočku Metoděje, jak si hraje se stuhou od spisu od svatého Řehoře. Pokusil jsem se jí to vzít, ale poškrábala mě. Svatý Řehoř by jistě obdivoval její vytrvalost.",
+      "text_en": "I found the cat Metoděj playing with a ribbon from a tract by Saint Gregory. I tried to take it from her, but she scratched me. Saint Gregory would surely have admired her perseverance.",
+      "type": "C",
+      "icon": "📚",
+      "source": "monastery_internal",
+      "tick": 469,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 16
+    },
+    {
       "text": "Ze starých zápisků pražských: Kazatel onen, jenž dav k radnici vedl, sám zahynul později ohněm a zradou. Jméno jeho se ještě připomíná, ale šeptem, neb se neví, zda kletbou či chválou jest.",
       "text_cs": "Ze starých zápisků pražských: Kazatel onen, jenž dav k radnici vedl, sám zahynul později ohněm a zradou. Jméno jeho se ještě připomíná, ale šeptem, neb se neví, zda kletbou či chválou jest.",
       "text_en": "From old Prague notes: that preacher who led the mob to the town hall later perished himself by fire and betrayal. His name is still recalled, but in whispers, for none knoweth whether it be curse or praise.",
@@ -2097,48 +2140,35 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 10
-    },
-    {
-      "text": "Dlouholetý spor o pozemky a mýto mezi dvěma vlivnými zemany byl konečně urovnán smírnou smlouvou. Obě strany si slíbily věrnost a na zpečetění dohody uspořádaly velkou pitku na bruntálském hradě. Cesty v kraji jsou opět bezpečné pro svobodný průjezd kupeckých vozů.",
-      "text_cs": "Dlouholetý spor o pozemky a mýto mezi dvěma vlivnými zemany byl konečně urovnán smírnou smlouvou. Obě strany si slíbily věrnost a na zpečetění dohody uspořádaly velkou pitku na bruntálském hradě. Cesty v kraji jsou opět bezpečné pro svobodný průjezd kupeckých vozů.",
-      "text_en": "A long-standing dispute over land and tolls between two influential squires was finally settled by an amicable treaty. Both sides pledged loyalty and hosted a great drinking bout at Bruntál Castle to seal the agreement. Roads in the region are once again safe for the free passage of merchant wagons.",
-      "type": "E",
-      "icon": "🤝",
-      "source": "local_events",
-      "tick": 462,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 10
-    },
-    {
-      "text": "Z knihy exempel: žena, jíž muž lásku vrátit neuměl kouzly, ukradla v kostele tělo Páně a rok je věznila v truhle. Když je v hněvu vhodila do ohně, vyskočilo z plamenů bez úhony. Bratr sakristán dodává: co je svaté, hoří jen tomu, kdo to ctí.",
-      "text_cs": "Z knihy exempel: žena, jíž muž lásku vrátit neuměl kouzly, ukradla v kostele tělo Páně a rok je věznila v truhle. Když je v hněvu vhodila do ohně, vyskočilo z plamenů bez úhony. Bratr sakristán dodává: co je svaté, hoří jen tomu, kdo to ctí.",
-      "text_en": "From the book of exempla: a woman whose husband's love no charm could win stole the Lord's Body from church and kept it locked a year in a chest. When in anger she cast it into the fire, it leapt from the flames unharmed. Brother sacristan adds: what is holy burns only for those who honour it.",
-      "type": "B",
-      "icon": "🔥",
-      "source": "monastery_internal",
-      "tick": 462,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 10
-    },
-    {
-      "text": "Zpráva z Prahy: Vyslanec z Říma na hrad přijel, řeč o víře krále vedl za zavřenými dveřmi. Po odjezdu jeho tvář králova prý ztemněla. Co praveno bylo, dvořané netuší, leč obávají se nejhoršího.",
-      "text_cs": "Zpráva z Prahy: Vyslanec z Říma na hrad přijel, řeč o víře krále vedl za zavřenými dveřmi. Po odjezdu jeho tvář králova prý ztemněla. Co praveno bylo, dvořané netuší, leč obávají se nejhoršího.",
-      "text_en": "News from Prague: an envoy from Rome came to the castle, speaking of the king's faith behind closed doors. After his departure the king's countenance, it is said, grew dark. What was spoken the courtiers know not, yet they fear the worst.",
-      "type": "C",
-      "icon": "✝️",
-      "source": "distant_events",
-      "tick": 461,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 10
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Z radnice: Dva šlechtici z okolí Olomouce se přou o hranici pozemků u Topolan. Jeden přijel s deseti jezdci, druhý s dvanácti. Purkmistr oběma vzkázal, ať nechají koně za hradbami.",
+      "text_cs": "Z radnice: Dva šlechtici z okolí Olomouce se přou o hranici pozemků u Topolan. Jeden přijel s deseti jezdci, druhý s dvanácti. Purkmistr oběma vzkázal, ať nechají koně za hradbami.",
+      "text_en": "From the town hall: Two noblemen from the Olomouc area are disputing the boundary of lands near Topolany. One arrived with ten riders, the other with twelve. The burgomaster sent word to both to leave their horses outside the walls.",
+      "type": "B",
+      "icon": "⚔️",
+      "source": "local_events",
+      "tick": 469,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 16
+    },
+    {
+      "text": "Našel jsem kočku Metoděje, jak si hraje se stuhou od spisu od svatého Řehoře. Pokusil jsem se jí to vzít, ale poškrábala mě. Svatý Řehoř by jistě obdivoval její vytrvalost.",
+      "text_cs": "Našel jsem kočku Metoděje, jak si hraje se stuhou od spisu od svatého Řehoře. Pokusil jsem se jí to vzít, ale poškrábala mě. Svatý Řehoř by jistě obdivoval její vytrvalost.",
+      "text_en": "I found the cat Metoděj playing with a ribbon from a tract by Saint Gregory. I tried to take it from her, but she scratched me. Saint Gregory would surely have admired her perseverance.",
+      "type": "C",
+      "icon": "📚",
+      "source": "monastery_internal",
+      "tick": 469,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 16
+    },
     {
       "text": "Posel z Uničova varuje: Na cestě mezi Uničovem a Šternberkem přepadla banda bez znaků kupecký vůz. Vzali koně a zboží, posádce nechali život. Kupci žádají o doprovod ozbrojených jezdců.",
       "text_cs": "Posel z Uničova varuje: Na cestě mezi Uničovem a Šternberkem přepadla banda bez znaků kupecký vůz. Vzali koně a zboží, posádce nechali život. Kupci žádají o doprovod ozbrojených jezdců.",
@@ -2242,35 +2272,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 12
-    },
-    {
-      "text": "Starý mlýn na okraji řeky nevydržel vibrace nového mohutného mlýnského kamene a jeho chatrná výdřeva se zřítila. Konstrukce pohřbila dva učedníky a samotného mlynáře, kteří zrovna opravovali převody. Mlýnské kolo se zastavilo a škody jsou ohromné.",
-      "text_cs": "Starý mlýn na okraji řeky nevydržel vibrace nového mohutného mlýnského kamene a jeho chatrná výdřeva se zřítila. Konstrukce pohřbila dva učedníky a samotného mlynáře, kteří zrovna opravovali převody. Mlýnské kolo se zastavilo a škody jsou ohromné.",
-      "text_en": "The old mill on the edge of the river could not withstand the vibrations of a new massive millstone, and its frail timbering collapsed. The structure buried two apprentices and the miller himself, who were just repairing the gears. The mill wheel has stopped, and the damages are enormous.",
-      "type": "D",
-      "icon": "🛖",
-      "source": "local_events",
-      "tick": 463,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 11
-    },
-    {
-      "text": "Bratr Metoděj si při zpěvu odkašlal a zcela vypadl z rytmu. Zbytek chóru ho z nějakého nepochopitelného důvodu následoval. Výsledek zněl jako hejno plašených hus. Varhaník se zlomyslně usmíval.",
-      "text_cs": "Bratr Metoděj si při zpěvu odkašlal a zcela vypadl z rytmu. Zbytek chóru ho z nějakého nepochopitelného důvodu následoval. Výsledek zněl jako hejno plašených hus. Varhaník se zlomyslně usmíval.",
-      "text_en": "Brother Metoděj cleared his throat while singing and fell completely out of rhythm. For some incomprehensible reason, the rest of the choir followed him. The result sounded like a flock of startled geese. The organist smiled maliciously.",
-      "type": "B",
-      "icon": "🎶",
-      "source": "monastery_internal",
-      "tick": 463,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 11
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Léta téhož v sobotu na svatého Mikuláše páni pražené vyslali sú posly své a mistra Jana Rokycanu do Bazilee na sněm křesťanský obecní o ty čtyři kusy, o kteréž jsú se zasadili. A s ním také jel jest kněz Prokop Holý, vódce táborský.",
+      "text_cs": "Léta téhož v sobotu na svatého Mikuláše páni pražené vyslali sú posly své a mistra Jana Rokycanu do Bazilee na sněm křesťanský obecní o ty čtyři kusy, o kteréž jsú se zasadili. A s ním také jel jest kněz Prokop Holý, vódce táborský.",
+      "text_en": "That year, on St Nicholas's day, the lords of Prague sent their envoys with Master Jan Rokycana to the general Christian council at Basel, concerning the Four Articles.",
+      "type": "C",
+      "icon": "📜",
+      "source": "distant_events",
+      "tick": 469,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 16
+    },
     {
       "text": "Ze starých zápisků pražských: Kazatel onen, jenž dav k radnici vedl, sám zahynul později ohněm a zradou. Jméno jeho se ještě připomíná, ale šeptem, neb se neví, zda kletbou či chválou jest.",
       "text_cs": "Ze starých zápisků pražských: Kazatel onen, jenž dav k radnici vedl, sám zahynul později ohněm a zradou. Jméno jeho se ještě připomíná, ale šeptem, neb se neví, zda kletbou či chválou jest.",
@@ -2387,23 +2404,10 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 9
-    },
-    {
-      "text": "Léta tisíc CCCXLIII založena jest kapla Všech svatých na Hradě pražském.",
-      "text_cs": "Léta tisíc CCCXLIII založena jest kapla Všech svatých na Hradě pražském.",
-      "text_en": "In 1343 the chapel of All Saints was founded at Prague Castle.",
-      "type": "C",
-      "icon": "📜",
-      "source": "distant_events",
-      "tick": 459,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 8
     }
   ],
   "church_calendar": {
-    "day_of_year": 285,
+    "day_of_year": 286,
     "season": "Zima",
     "season_icon": "❄️",
     "year": 1465,
