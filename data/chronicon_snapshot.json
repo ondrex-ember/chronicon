@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-16T04:41:35.311Z",
-  "valid_until": "2026-12-23T04:41:35.311Z",
+  "generated": "2026-12-16T19:50:02.906Z",
+  "valid_until": "2026-12-23T19:50:02.906Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -73,8 +73,8 @@
     "desc": "Neočekávaná obleva. Dřevo vydrží déle.",
     "name_en": "Thaw",
     "desc_en": "An unexpected thaw. The firewood lasts longer.",
-    "tempC": 8,
-    "windKmH": 7,
+    "tempC": 5,
+    "windKmH": 6,
     "rainMm": 0,
     "season": 3,
     "modifier_grain": 1,
@@ -87,7 +87,7 @@
     "season_name_en": "Winter",
     "season_icon": "❄️",
     "day": 16,
-    "total_tick": 469,
+    "total_tick": 470,
     "date_string": "❄️ Zima, Léta Páně 1465, den 16",
     "date_string_en": "❄️ Winter, Anno Domini 1465, day 16"
   },
@@ -98,7 +98,7 @@
       "label_en": "The Lordship",
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
-      "wealth": 64,
+      "wealth": 63,
       "mood": 69,
       "stores": 0,
       "status": "stable",
@@ -123,7 +123,7 @@
       "profession": "Mlynář",
       "profession_en": "Miller",
       "wealth": 100,
-      "mood": 74,
+      "mood": 72,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -146,8 +146,8 @@
       "label_en": "The Blacksmith",
       "profession": "Kovář",
       "profession_en": "Blacksmith",
-      "wealth": 95,
-      "mood": 75,
+      "wealth": 94,
+      "mood": 77,
       "stores": 4,
       "status": "prosperujici",
       "relations": {
@@ -171,7 +171,7 @@
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
       "wealth": 98,
-      "mood": 77,
+      "mood": 75,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -218,8 +218,8 @@
       "label_en": "The Pondkeeper",
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
-      "wealth": 100,
-      "mood": 75,
+      "wealth": 99,
+      "mood": 76,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -242,7 +242,7 @@
       "label_en": "The Ferryman",
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
-      "wealth": 97,
+      "wealth": 98,
       "mood": 75,
       "stores": 3,
       "status": "stable",
@@ -267,7 +267,7 @@
       "profession": "Valach",
       "profession_en": "Shepherd",
       "wealth": 100,
-      "mood": 71,
+      "mood": 72,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -291,7 +291,7 @@
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
       "wealth": 99,
-      "mood": 78,
+      "mood": 76,
       "stores": 2,
       "status": "prosperujici",
       "relations": {
@@ -314,8 +314,8 @@
       "label_en": "The Beekeeper",
       "profession": "Včelař",
       "profession_en": "Beekeeper",
-      "wealth": 97,
-      "mood": 78,
+      "wealth": 98,
+      "mood": 76,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -338,8 +338,8 @@
       "label_en": "The Glassmaker",
       "profession": "Sklář",
       "profession_en": "Glassmaker",
-      "wealth": 98,
-      "mood": 75,
+      "wealth": 97,
+      "mood": 76,
       "stores": 1,
       "status": "stable",
       "itemStock": {
@@ -370,7 +370,7 @@
       "label_en": "The Bellfounder",
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
-      "wealth": 99,
+      "wealth": 100,
       "mood": 75,
       "stores": 1,
       "status": "stable",
@@ -1882,6 +1882,45 @@
   ],
   "chronicle": [
     {
+      "text": "Ze zápisků zbraslavských: V mnohých klášterech zemských se nyní zvláštní modlitby konají za mír mezi králem a pány. Opati si dopisují mezi sebou, jak dlouho to ještě potrvá, nikdo z nich neví.",
+      "text_cs": "Ze zápisků zbraslavských: V mnohých klášterech zemských se nyní zvláštní modlitby konají za mír mezi králem a pány. Opati si dopisují mezi sebou, jak dlouho to ještě potrvá, nikdo z nich neví.",
+      "text_en": "From the Zbraslav notes: in many monasteries of the land special prayers are now said for peace between the king and the lords. The abbots write to one another asking how long this shall yet endure, and none of them knoweth.",
+      "type": "C",
+      "icon": "🕯️",
+      "source": "distant_events",
+      "tick": 470,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 16
+    },
+    {
+      "text": "Z Krnova: Neodpovědný pasák nechal bránu ohrady otevřenou a stádo padesáti prasat vběhlo do měšťanských zelných zahrad. Prasata úrodu zcela zdevastovala, než je strážní zahnali zpět klacky.",
+      "text_cs": "Z Krnova: Neodpovědný pasák nechal bránu ohrady otevřenou a stádo padesáti prasat vběhlo do měšťanských zelných zahrad. Prasata úrodu zcela zdevastovala, než je strážní zahnali zpět klacky.",
+      "text_en": "From Krnov: An irresponsible herdsman left the pen gate open, and a herd of fifty pigs ran into the burghers' cabbage gardens. The pigs completely devastated the crop before guards drove them back with sticks.",
+      "type": "A",
+      "icon": "🐖",
+      "source": "local_events",
+      "tick": 470,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 16
+    },
+    {
+      "text": "Ztratil se klíč od spíže. Po třech dnech pátrání byl nalezen v kapse bratra spíže. Bratr spíže si nevzpomíná, jak se tam dostal. Opat mu přidělil klíč na těžkém železném řetězu kolem krku.",
+      "text_cs": "Ztratil se klíč od spíže. Po třech dnech pátrání byl nalezen v kapse bratra spíže. Bratr spíže si nevzpomíná, jak se tam dostal. Opat mu přidělil klíč na těžkém železném řetězu kolem krku.",
+      "text_en": "The pantry key went missing. After three days of searching, it was found in the pocket of the pantry brother. The pantry brother does not remember how it got there. The abbot assigned him a key on a heavy iron chain around his neck.",
+      "type": "A",
+      "icon": "🗝️",
+      "source": "monastery_internal",
+      "tick": 470,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 16
+    },
+    {
       "text": "Léta téhož v sobotu na svatého Mikuláše páni pražené vyslali sú posly své a mistra Jana Rokycanu do Bazilee na sněm křesťanský obecní o ty čtyři kusy, o kteréž jsú se zasadili. A s ním také jel jest kněz Prokop Holý, vódce táborský.",
       "text_cs": "Léta téhož v sobotu na svatého Mikuláše páni pražené vyslali sú posly své a mistra Jana Rokycanu do Bazilee na sněm křesťanský obecní o ty čtyři kusy, o kteréž jsú se zasadili. A s ním také jel jest kněz Prokop Holý, vódce táborský.",
       "text_en": "That year, on St Nicholas's day, the lords of Prague sent their envoys with Master Jan Rokycana to the general Christian council at Basel, concerning the Four Articles.",
@@ -2101,48 +2140,35 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 11
-    },
-    {
-      "text": "Starý mlýn na okraji řeky nevydržel vibrace nového mohutného mlýnského kamene a jeho chatrná výdřeva se zřítila. Konstrukce pohřbila dva učedníky a samotného mlynáře, kteří zrovna opravovali převody. Mlýnské kolo se zastavilo a škody jsou ohromné.",
-      "text_cs": "Starý mlýn na okraji řeky nevydržel vibrace nového mohutného mlýnského kamene a jeho chatrná výdřeva se zřítila. Konstrukce pohřbila dva učedníky a samotného mlynáře, kteří zrovna opravovali převody. Mlýnské kolo se zastavilo a škody jsou ohromné.",
-      "text_en": "The old mill on the edge of the river could not withstand the vibrations of a new massive millstone, and its frail timbering collapsed. The structure buried two apprentices and the miller himself, who were just repairing the gears. The mill wheel has stopped, and the damages are enormous.",
-      "type": "D",
-      "icon": "🛖",
-      "source": "local_events",
-      "tick": 463,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 11
-    },
-    {
-      "text": "Bratr Metoděj si při zpěvu odkašlal a zcela vypadl z rytmu. Zbytek chóru ho z nějakého nepochopitelného důvodu následoval. Výsledek zněl jako hejno plašených hus. Varhaník se zlomyslně usmíval.",
-      "text_cs": "Bratr Metoděj si při zpěvu odkašlal a zcela vypadl z rytmu. Zbytek chóru ho z nějakého nepochopitelného důvodu následoval. Výsledek zněl jako hejno plašených hus. Varhaník se zlomyslně usmíval.",
-      "text_en": "Brother Metoděj cleared his throat while singing and fell completely out of rhythm. For some incomprehensible reason, the rest of the choir followed him. The result sounded like a flock of startled geese. The organist smiled maliciously.",
-      "type": "B",
-      "icon": "🎶",
-      "source": "monastery_internal",
-      "tick": 463,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 11
-    },
-    {
-      "text": "Z Prahy: Kazatel přespolní na trhu hlásal, že kdo krále poslouchá, sám kacířem se stává. Stráž jej odvedla, lid se však nerozešel hned, ale dlouho ještě o tom rokoval.",
-      "text_cs": "Z Prahy: Kazatel přespolní na trhu hlásal, že kdo krále poslouchá, sám kacířem se stává. Stráž jej odvedla, lid se však nerozešel hned, ale dlouho ještě o tom rokoval.",
-      "text_en": "From Prague: a wandering preacher proclaimed in the marketplace that whoso obeyeth the king becometh himself a heretic. The watch led him away, yet the people did not disperse at once, but long debated the matter still.",
-      "type": "B",
-      "icon": "⛪",
-      "source": "distant_events",
-      "tick": 462,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 10
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Z Krnova: Neodpovědný pasák nechal bránu ohrady otevřenou a stádo padesáti prasat vběhlo do měšťanských zelných zahrad. Prasata úrodu zcela zdevastovala, než je strážní zahnali zpět klacky.",
+      "text_cs": "Z Krnova: Neodpovědný pasák nechal bránu ohrady otevřenou a stádo padesáti prasat vběhlo do měšťanských zelných zahrad. Prasata úrodu zcela zdevastovala, než je strážní zahnali zpět klacky.",
+      "text_en": "From Krnov: An irresponsible herdsman left the pen gate open, and a herd of fifty pigs ran into the burghers' cabbage gardens. The pigs completely devastated the crop before guards drove them back with sticks.",
+      "type": "A",
+      "icon": "🐖",
+      "source": "local_events",
+      "tick": 470,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 16
+    },
+    {
+      "text": "Ztratil se klíč od spíže. Po třech dnech pátrání byl nalezen v kapse bratra spíže. Bratr spíže si nevzpomíná, jak se tam dostal. Opat mu přidělil klíč na těžkém železném řetězu kolem krku.",
+      "text_cs": "Ztratil se klíč od spíže. Po třech dnech pátrání byl nalezen v kapse bratra spíže. Bratr spíže si nevzpomíná, jak se tam dostal. Opat mu přidělil klíč na těžkém železném řetězu kolem krku.",
+      "text_en": "The pantry key went missing. After three days of searching, it was found in the pocket of the pantry brother. The pantry brother does not remember how it got there. The abbot assigned him a key on a heavy iron chain around his neck.",
+      "type": "A",
+      "icon": "🗝️",
+      "source": "monastery_internal",
+      "tick": 470,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 16
+    },
     {
       "text": "Z radnice: Dva šlechtici z okolí Olomouce se přou o hranici pozemků u Topolan. Jeden přijel s deseti jezdci, druhý s dvanácti. Purkmistr oběma vzkázal, ať nechají koně za hradbami.",
       "text_cs": "Z radnice: Dva šlechtici z okolí Olomouce se přou o hranici pozemků u Topolan. Jeden přijel s deseti jezdci, druhý s dvanácti. Purkmistr oběma vzkázal, ať nechají koně za hradbami.",
@@ -2246,35 +2272,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 13
-    },
-    {
-      "text": "Počítal jsem prázdné sudy a jeden přebývá. Třikrát jsem prošel celý sklep, a stále jich je 43 místo 42. Někdo musel tajně přinést sud do sklepa. Svět se zbláznil, nebo já ztrácím rozum z kuchmistrova jídla.",
-      "text_cs": "Počítal jsem prázdné sudy a jeden přebývá. Třikrát jsem prošel celý sklep, a stále jich je 43 místo 42. Někdo musel tajně přinést sud do sklepa. Svět se zbláznil, nebo já ztrácím rozum z kuchmistrova jídla.",
-      "text_en": "I counted the empty barrels and there is one extra. I walked through the whole cellar three times, and there are still 43 instead of 42. Someone must have secretly brought a barrel into the cellar. The world has gone mad, or I am losing my mind from the cook's food.",
-      "type": "A",
-      "icon": "🛢️",
-      "source": "monastery_internal",
-      "tick": 465,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 13
-    },
-    {
-      "text": "Správce místního panství vyslal dráby, aby dopadli rodinu nevolníků, která v noci tajně uprchla i s krávou do sousedního panství. Zběhové doufají, že tam získají lepší podmínky nebo najdou azyl za městskými hradbami. Majitel půdy nabízí tučnou odměnu za jejich přivedení v řetězech.",
-      "text_cs": "Správce místního panství vyslal dráby, aby dopadli rodinu nevolníků, která v noci tajně uprchla i s krávou do sousedního panství. Zběhové doufají, že tam získají lepší podmínky nebo najdou azyl za městskými hradbami. Majitel půdy nabízí tučnou odměnu za jejich přivedení v řetězech.",
-      "text_en": "The steward of the local estate sent bailiffs to catch a serf family that secretly fled at night with their cow to a neighboring estate. The runaways hope to gain better conditions there or find asylum behind town walls. The landowner is offering a hefty reward for bringing them back in chains.",
-      "type": "A",
-      "icon": "⚖️",
-      "source": "local_events",
-      "tick": 464,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 12
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Ze zápisků zbraslavských: V mnohých klášterech zemských se nyní zvláštní modlitby konají za mír mezi králem a pány. Opati si dopisují mezi sebou, jak dlouho to ještě potrvá, nikdo z nich neví.",
+      "text_cs": "Ze zápisků zbraslavských: V mnohých klášterech zemských se nyní zvláštní modlitby konají za mír mezi králem a pány. Opati si dopisují mezi sebou, jak dlouho to ještě potrvá, nikdo z nich neví.",
+      "text_en": "From the Zbraslav notes: in many monasteries of the land special prayers are now said for peace between the king and the lords. The abbots write to one another asking how long this shall yet endure, and none of them knoweth.",
+      "type": "C",
+      "icon": "🕯️",
+      "source": "distant_events",
+      "tick": 470,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 16
+    },
     {
       "text": "Léta téhož v sobotu na svatého Mikuláše páni pražené vyslali sú posly své a mistra Jana Rokycanu do Bazilee na sněm křesťanský obecní o ty čtyři kusy, o kteréž jsú se zasadili. A s ním také jel jest kněz Prokop Holý, vódce táborský.",
       "text_cs": "Léta téhož v sobotu na svatého Mikuláše páni pražené vyslali sú posly své a mistra Jana Rokycanu do Bazilee na sněm křesťanský obecní o ty čtyři kusy, o kteréž jsú se zasadili. A s ním také jel jest kněz Prokop Holý, vódce táborský.",
@@ -2391,19 +2404,6 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 10
-    },
-    {
-      "text": "Zpráva z Prahy: Král obeslal před soud zemský pány, kteří proti němu řeči vedli. Tři z nich se nedostavili, výmluvu posílajíce psanou. Soud odložen, hněv královský prý roste.",
-      "text_cs": "Zpráva z Prahy: Král obeslal před soud zemský pány, kteří proti němu řeči vedli. Tři z nich se nedostavili, výmluvu posílajíce psanou. Soud odložen, hněv královský prý roste.",
-      "text_en": "News from Prague: the king hath summoned before the land's court those lords who spoke against him. Three came not, sending instead a written excuse. The court is delayed, and the king's wrath, it is said, doth grow.",
-      "type": "C",
-      "icon": "⚖️",
-      "source": "distant_events",
-      "tick": 460,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 9
     }
   ],
   "church_calendar": {
