@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-17T20:24:40.480Z",
-  "valid_until": "2026-12-24T20:24:40.480Z",
+  "generated": "2026-12-18T01:18:09.248Z",
+  "valid_until": "2026-12-25T01:18:09.248Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -16,7 +16,11 @@
     "guilds_noticed"
   ],
   "feast": null,
-  "fast": null,
+  "fast": {
+    "active": true,
+    "name_cs": "Postní pátek",
+    "name_en": "Fasting Friday"
+  },
   "guilds": {
     "mlynarsky": {
       "label": "Mlynářský cech",
@@ -69,7 +73,7 @@
     "desc": "Zataženo a ticho. Den plyne pomalu.",
     "name_en": "Grey winter",
     "desc_en": "Overcast and quiet. The day passes slowly.",
-    "tempC": 2,
+    "tempC": 1,
     "windKmH": 5,
     "rainMm": 0,
     "season": 3,
@@ -82,10 +86,10 @@
     "season_name": "Zima",
     "season_name_en": "Winter",
     "season_icon": "❄️",
-    "day": 17,
-    "total_tick": 473,
-    "date_string": "❄️ Zima, Léta Páně 1465, den 17",
-    "date_string_en": "❄️ Winter, Anno Domini 1465, day 17"
+    "day": 18,
+    "total_tick": 474,
+    "date_string": "❄️ Zima, Léta Páně 1465, den 18",
+    "date_string_en": "❄️ Winter, Anno Domini 1465, day 18"
   },
   "actors": [
     {
@@ -94,8 +98,8 @@
       "label_en": "The Lordship",
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
-      "wealth": 62,
-      "mood": 71,
+      "wealth": 63,
+      "mood": 73,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -119,7 +123,7 @@
       "profession": "Mlynář",
       "profession_en": "Miller",
       "wealth": 98,
-      "mood": 72,
+      "mood": 73,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -142,7 +146,7 @@
       "label_en": "The Blacksmith",
       "profession": "Kovář",
       "profession_en": "Blacksmith",
-      "wealth": 93,
+      "wealth": 94,
       "mood": 75,
       "stores": 4,
       "status": "prosperujici",
@@ -167,7 +171,7 @@
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
       "wealth": 100,
-      "mood": 71,
+      "mood": 70,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -190,8 +194,8 @@
       "label_en": "The Raftsman",
       "profession": "Vorař",
       "profession_en": "Raftsman",
-      "wealth": 95,
-      "mood": 73,
+      "wealth": 94,
+      "mood": 74,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -238,8 +242,8 @@
       "label_en": "The Ferryman",
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
-      "wealth": 98,
-      "mood": 74,
+      "wealth": 99,
+      "mood": 73,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -310,8 +314,8 @@
       "label_en": "The Beekeeper",
       "profession": "Včelař",
       "profession_en": "Beekeeper",
-      "wealth": 98,
-      "mood": 76,
+      "wealth": 97,
+      "mood": 75,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -334,8 +338,8 @@
       "label_en": "The Glassmaker",
       "profession": "Sklář",
       "profession_en": "Glassmaker",
-      "wealth": 97,
-      "mood": 74,
+      "wealth": 96,
+      "mood": 75,
       "stores": 1,
       "status": "stable",
       "itemStock": {
@@ -367,7 +371,7 @@
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
       "wealth": 100,
-      "mood": 74,
+      "mood": 73,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -1878,6 +1882,45 @@
   ],
   "chronicle": [
     {
+      "text": "Léta téhož zjednáni jsú mansionáři v Kostele pražském. Téhož léta biskup litomyský první potvrzen jest.",
+      "text_cs": "Léta téhož zjednáni jsú mansionáři v Kostele pražském. Téhož léta biskup litomyský první potvrzen jest.",
+      "text_en": "That year mansionaries were instituted at the Prague church; the first bishop of Litomyšl was confirmed.",
+      "type": "C",
+      "icon": "📜",
+      "source": "distant_events",
+      "tick": 474,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 18
+    },
+    {
+      "text": "Bohatý donátor, jenž zbohatl na obchodu s dřevem, odkázal tamnímu chrámu nádherně vázaný misál dovezený z Itálie. Stránky jsou z nejčistšího pergamenu a iniciály září plátkovým zlatem. Kniha byla okamžitě připoutána železným řetězem k pultu, aby se zabránilo krádeži.",
+      "text_cs": "Bohatý donátor, jenž zbohatl na obchodu s dřevem, odkázal tamnímu chrámu nádherně vázaný misál dovezený z Itálie. Stránky jsou z nejčistšího pergamenu a iniciály září plátkovým zlatem. Kniha byla okamžitě připoutána železným řetězem k pultu, aby se zabránilo krádeži.",
+      "text_en": "A wealthy donor, who grew rich from the timber trade, bequeathed to the local church a beautifully bound missal imported from Italy. The pages are of the purest parchment, and the initials shine with gold leaf. The book was immediately shackled to the lectern with an iron chain to prevent theft.",
+      "type": "A",
+      "icon": "📖",
+      "source": "local_events",
+      "tick": 474,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 18
+    },
+    {
+      "text": "Převor zapsal: Klášterní kočka Agáta přinesla tento týden čtyři myši a položila je před oltář jako obětní dar. Bratři nevědí, zda se mají modlit za duše myší. Opat rozhodl, že ne.",
+      "text_cs": "Převor zapsal: Klášterní kočka Agáta přinesla tento týden čtyři myši a položila je před oltář jako obětní dar. Bratři nevědí, zda se mají modlit za duše myší. Opat rozhodl, že ne.",
+      "text_en": "The prior wrote: The monastery cat Agáta brought four mice this week and laid them before the altar as a votive offering. The brothers do not know whether to pray for the souls of the mice. The abbot decided: no.",
+      "type": "A",
+      "icon": "🐈",
+      "source": "monastery_internal",
+      "tick": 474,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 18
+    },
+    {
       "text": "Ze staročeských letopisů: Z téhož tažení: Páni Zelenohorské ligy prý ztratili korouhev pana z Pernštejna i většinu urozených zbrojnošů z jihomoravských statků. Říká se, že velitel ligy uprchl na koni tak rychle, že zanechal stan i pokladnici. Takové zprávy potěší každého věrného poddaného krále Jiřího.",
       "text_cs": "Ze staročeských letopisů: Z téhož tažení: Páni Zelenohorské ligy prý ztratili korouhev pana z Pernštejna i většinu urozených zbrojnošů z jihomoravských statků. Říká se, že velitel ligy uprchl na koni tak rychle, že zanechal stan i pokladnici. Takové zprávy potěší každého věrného poddaného krále Jiřího.",
       "text_en": "From the Old Czech Chronicles: From the same campaign: The lords of the League of Zelená Hora reportedly lost the banner of Lord of Pernštejn and most of the noble squires from the south Moravian estates. It is said that the league's commander fled on horseback so swiftly that he left behind his tent and treasury. Such news will gladden every loyal subject of King George.",
@@ -2097,48 +2140,35 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 14
-    },
-    {
-      "text": "Bratr kazatel připomněl příběh jeptišky Beátky: krásná a nábožná, přece podlehla žáku a odešla s ním, klíče od kláštera svěřivši obrazu Panny Marie. Žák ji zradil a opustil. Vrátila se v pokání — a shledala, že po celý čas ji u brány nikdo nepohřešoval. Milost drží službu za ty, kdo padli.",
-      "text_cs": "Bratr kazatel připomněl příběh jeptišky Beátky: krásná a nábožná, přece podlehla žáku a odešla s ním, klíče od kláštera svěřivši obrazu Panny Marie. Žák ji zradil a opustil. Vrátila se v pokání — a shledala, že po celý čas ji u brány nikdo nepohřešoval. Milost drží službu za ty, kdo padli.",
-      "text_en": "Brother preacher recalled the tale of the nun Beatrice: fair and devout, yet she yielded to a cleric and left with him, entrusting the convent keys to the image of Our Lady. The cleric betrayed and abandoned her. She returned in penance — and found that all that while, no one at the gate had missed her. Grace keeps the watch for those who fall.",
-      "type": "B",
-      "icon": "⚖️",
-      "source": "monastery_internal",
-      "tick": 467,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 14
-    },
-    {
-      "text": "Zpráva z Porýní: Prý onen vynálezce z Mohuče zadlužil se těžce, neb stroj jeho zlato požírá jako pec dříví. Někteří kupci se domnívají, že brzy zkrachuje. Jiní praví, že vynález jeho zboháne potomky.",
-      "text_cs": "Zpráva z Porýní: Prý onen vynálezce z Mohuče zadlužil se těžce, neb stroj jeho zlato požírá jako pec dříví. Někteří kupci se domnívají, že brzy zkrachuje. Jiní praví, že vynález jeho zboháne potomky.",
-      "text_en": "News from the Rhineland: that inventor of Mainz, it is said, hath fallen heavily into debt, for his machine devoureth gold as a furnace devoureth wood. Some merchants suppose he shall soon fail. Others say his invention shall enrich his heirs.",
-      "type": "C",
-      "icon": "💰",
-      "source": "distant_events",
-      "tick": 466,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 13
-    },
-    {
-      "text": "Z Olomouce: Městská rada ohlásila vybírání mimořádné berně na opravu poničených hradeb a zbrojnic. Každý měšťan musí odevzdat dvacetinu svého majetku. Mnozí řemeslníci hlasitě protestují a hrozí stávkou.",
-      "text_cs": "Z Olomouce: Městská rada ohlásila vybírání mimořádné berně na opravu poničených hradeb a zbrojnic. Každý měšťan musí odevzdat dvacetinu svého majetku. Mnozí řemeslníci hlasitě protestují a hrozí stávkou.",
-      "text_en": "From Olomouc: The town council announced the collection of an extraordinary tax to repair damaged walls and armories. Every burgher must surrender a twentieth of their wealth. Many craftsmen are protesting loudly and threatening a strike.",
-      "type": "C",
-      "icon": "📜",
-      "source": "local_events",
-      "tick": 466,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 13
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Bohatý donátor, jenž zbohatl na obchodu s dřevem, odkázal tamnímu chrámu nádherně vázaný misál dovezený z Itálie. Stránky jsou z nejčistšího pergamenu a iniciály září plátkovým zlatem. Kniha byla okamžitě připoutána železným řetězem k pultu, aby se zabránilo krádeži.",
+      "text_cs": "Bohatý donátor, jenž zbohatl na obchodu s dřevem, odkázal tamnímu chrámu nádherně vázaný misál dovezený z Itálie. Stránky jsou z nejčistšího pergamenu a iniciály září plátkovým zlatem. Kniha byla okamžitě připoutána železným řetězem k pultu, aby se zabránilo krádeži.",
+      "text_en": "A wealthy donor, who grew rich from the timber trade, bequeathed to the local church a beautifully bound missal imported from Italy. The pages are of the purest parchment, and the initials shine with gold leaf. The book was immediately shackled to the lectern with an iron chain to prevent theft.",
+      "type": "A",
+      "icon": "📖",
+      "source": "local_events",
+      "tick": 474,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 18
+    },
+    {
+      "text": "Převor zapsal: Klášterní kočka Agáta přinesla tento týden čtyři myši a položila je před oltář jako obětní dar. Bratři nevědí, zda se mají modlit za duše myší. Opat rozhodl, že ne.",
+      "text_cs": "Převor zapsal: Klášterní kočka Agáta přinesla tento týden čtyři myši a položila je před oltář jako obětní dar. Bratři nevědí, zda se mají modlit za duše myší. Opat rozhodl, že ne.",
+      "text_en": "The prior wrote: The monastery cat Agáta brought four mice this week and laid them before the altar as a votive offering. The brothers do not know whether to pray for the souls of the mice. The abbot decided: no.",
+      "type": "A",
+      "icon": "🐈",
+      "source": "monastery_internal",
+      "tick": 474,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 18
+    },
     {
       "text": "Z Kelče hlásí: Tuhá zima vyhnala z hor vyhladovělé vlky, kteří za jedinou noc roztrhali šest ovcí v ohradě za městem. Lovčí uspořádali velký hon, ale ve sněhových závějích ztratili stopy.",
       "text_cs": "Z Kelče hlásí: Tuhá zima vyhnala z hor vyhladovělé vlky, kteří za jedinou noc roztrhali šest ovcí v ohradě za městem. Lovčí uspořádali velký hon, ale ve sněhových závějích ztratili stopy.",
@@ -2242,35 +2272,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 16
-    },
-    {
-      "text": "Našel jsem kočku Metoděje, jak si hraje se stuhou od spisu od svatého Řehoře. Pokusil jsem se jí to vzít, ale poškrábala mě. Svatý Řehoř by jistě obdivoval její vytrvalost.",
-      "text_cs": "Našel jsem kočku Metoděje, jak si hraje se stuhou od spisu od svatého Řehoře. Pokusil jsem se jí to vzít, ale poškrábala mě. Svatý Řehoř by jistě obdivoval její vytrvalost.",
-      "text_en": "I found the cat Metoděj playing with a ribbon from a tract by Saint Gregory. I tried to take it from her, but she scratched me. Saint Gregory would surely have admired her perseverance.",
-      "type": "C",
-      "icon": "📚",
-      "source": "monastery_internal",
-      "tick": 469,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 16
-    },
-    {
-      "text": "Posel z Uničova varuje: Na cestě mezi Uničovem a Šternberkem přepadla banda bez znaků kupecký vůz. Vzali koně a zboží, posádce nechali život. Kupci žádají o doprovod ozbrojených jezdců.",
-      "text_cs": "Posel z Uničova varuje: Na cestě mezi Uničovem a Šternberkem přepadla banda bez znaků kupecký vůz. Vzali koně a zboží, posádce nechali život. Kupci žádají o doprovod ozbrojených jezdců.",
-      "text_en": "A messenger from Uničov warns: On the road between Uničov and Šternberk, an unmarked band attacked a merchant wagon. They took the horses and goods, left the crew their lives. Merchants are requesting an armed escort.",
-      "type": "B",
-      "icon": "⚔️",
-      "source": "local_events",
-      "tick": 468,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 15
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Léta téhož zjednáni jsú mansionáři v Kostele pražském. Téhož léta biskup litomyský první potvrzen jest.",
+      "text_cs": "Léta téhož zjednáni jsú mansionáři v Kostele pražském. Téhož léta biskup litomyský první potvrzen jest.",
+      "text_en": "That year mansionaries were instituted at the Prague church; the first bishop of Litomyšl was confirmed.",
+      "type": "C",
+      "icon": "📜",
+      "source": "distant_events",
+      "tick": 474,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 18
+    },
     {
       "text": "Ze staročeských letopisů: Z téhož tažení: Páni Zelenohorské ligy prý ztratili korouhev pana z Pernštejna i většinu urozených zbrojnošů z jihomoravských statků. Říká se, že velitel ligy uprchl na koni tak rychle, že zanechal stan i pokladnici. Takové zprávy potěší každého věrného poddaného krále Jiřího.",
       "text_cs": "Ze staročeských letopisů: Z téhož tažení: Páni Zelenohorské ligy prý ztratili korouhev pana z Pernštejna i většinu urozených zbrojnošů z jihomoravských statků. Říká se, že velitel ligy uprchl na koni tak rychle, že zanechal stan i pokladnici. Takové zprávy potěší každého věrného poddaného krále Jiřího.",
@@ -2387,23 +2404,10 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 12
-    },
-    {
-      "text": "Z Prahy: V kostelích staroměstských se zvoní déle než obvykle, kněží lid k modlitbám za mír v zemi svolávajíce. Lidé chodí ochotně, neb úzkost z budoucnosti v srdcích nosí.",
-      "text_cs": "Z Prahy: V kostelích staroměstských se zvoní déle než obvykle, kněží lid k modlitbám za mír v zemi svolávajíce. Lidé chodí ochotně, neb úzkost z budoucnosti v srdcích nosí.",
-      "text_en": "From Prague: the bells of the Old Town churches ring longer than is custom, the priests calling the people to prayer for peace in the land. People come willingly, for they bear in their hearts an anxious dread of what is to come.",
-      "type": "A",
-      "icon": "🔔",
-      "source": "distant_events",
-      "tick": 463,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 11
     }
   ],
   "church_calendar": {
-    "day_of_year": 287,
+    "day_of_year": 288,
     "season": "Zima",
     "season_icon": "❄️",
     "year": 1465,
