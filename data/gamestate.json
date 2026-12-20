@@ -4,7 +4,7 @@
     "season": 3,
     "day": 20,
     "daysPerSeason": 90,
-    "totalTick": 482
+    "totalTick": 483
   },
   "weather": {
     "key": "winter_thaw",
@@ -14,8 +14,8 @@
     "name_en": "Thaw",
     "desc_en": "An unexpected thaw. The firewood lasts longer.",
     "tempC": 5,
-    "windKmH": 3,
-    "rainMm": 0
+    "windKmH": 4,
+    "rainMm": 0.3
   },
   "virtue": {
     "value": 3,
@@ -69,8 +69,8 @@
       "label": "Vrchnost",
       "profession": "Pán panství",
       "core": true,
-      "wealth": 59.80121939731709,
-      "mood": 67.85484934077672,
+      "wealth": 60.73928126677947,
+      "mood": 68.04943228041189,
       "stores": 0,
       "storesMax": 100,
       "status": "stable",
@@ -98,8 +98,8 @@
       "label": "Mlynář",
       "profession": "Mlynář",
       "core": true,
-      "wealth": 99.48588758638405,
-      "mood": 72.6380174054537,
+      "wealth": 99.63667696959648,
+      "mood": 74.25208253530788,
       "stores": 2.174661328125,
       "storesMax": 90,
       "status": "stable",
@@ -127,8 +127,8 @@
       "label": "Kovář",
       "profession": "Kovář",
       "core": true,
-      "wealth": 94.31786630419538,
-      "mood": 76.59943181869926,
+      "wealth": 95.04790853087275,
+      "mood": 75.3680774432332,
       "stores": 3.208590163313724,
       "storesMax": 80,
       "status": "prosperujici",
@@ -156,8 +156,8 @@
       "label": "Uhlíř",
       "profession": "Uhlíř",
       "core": true,
-      "wealth": 97.59755263617933,
-      "mood": 64.17127156294748,
+      "wealth": 98.19442963699406,
+      "mood": 64.94075983859237,
       "stores": 0,
       "storesMax": 70,
       "status": "stable",
@@ -185,8 +185,8 @@
       "label": "Vorař",
       "profession": "Vorař",
       "core": true,
-      "wealth": 91.10610985806005,
-      "mood": 62.52476511958844,
+      "wealth": 91.31180070468417,
+      "mood": 63.93068020093907,
       "stores": 0,
       "storesMax": 50,
       "status": "stable",
@@ -214,8 +214,8 @@
       "label": "Rybníkář",
       "profession": "Rybníkář",
       "core": true,
-      "wealth": 100,
-      "mood": 75.45075970427715,
+      "wealth": 99.74168319251778,
+      "mood": 73.26633145145875,
       "stores": 1.5669378446837063,
       "storesMax": 70,
       "status": "stable",
@@ -243,8 +243,8 @@
       "label": "Převozník",
       "profession": "Mýtný",
       "core": true,
-      "wealth": 98.7950595251779,
-      "mood": 65.26759553237866,
+      "wealth": 97.990189297308,
+      "mood": 67.14920672567125,
       "stores": 1.0918824755445333,
       "storesMax": 60,
       "status": "stable",
@@ -272,8 +272,8 @@
       "label": "Valach",
       "profession": "Valach",
       "core": true,
-      "wealth": 96.67507641131166,
-      "mood": 65.32292638225528,
+      "wealth": 96.81997744470893,
+      "mood": 65.67153147626567,
       "stores": 0,
       "storesMax": 70,
       "status": "stable",
@@ -301,8 +301,8 @@
       "label": "Opat",
       "profession": "Opat ve městě",
       "core": true,
-      "wealth": 97.4930914815801,
-      "mood": 86.40673956159928,
+      "wealth": 97.101966902083,
+      "mood": 84.35637453975673,
       "stores": 2.60175122043279,
       "storesMax": 100,
       "status": "prosperujici",
@@ -330,8 +330,8 @@
       "label": "Včelař",
       "profession": "Včelař",
       "core": true,
-      "wealth": 92.83895387174483,
-      "mood": 59.86767666622441,
+      "wealth": 93.81036882038092,
+      "mood": 59.55745848345446,
       "stores": 0,
       "storesMax": 80,
       "status": "stable",
@@ -361,8 +361,8 @@
       "profession": "Sklář",
       "profession_en": "Glassmaker",
       "core": true,
-      "wealth": 96.18092411219315,
-      "mood": 76.5358809510881,
+      "wealth": 96.74701366086995,
+      "mood": 76.6608775323532,
       "stores": 0.9844168922458902,
       "storesMax": 75,
       "status": "stable",
@@ -398,8 +398,8 @@
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
       "core": true,
-      "wealth": 99.42023291812853,
-      "mood": 85.12300313300109,
+      "wealth": 98.97897587401393,
+      "mood": 83.6039036802228,
       "stores": 0.763246938671875,
       "storesMax": 70,
       "literacy": 1,
@@ -485,6 +485,45 @@
     "guilds_noticed"
   ],
   "log": [
+    {
+      "text": "Léta MCCCXLI klášter kartúský podlé Prahy založen králem Janem.",
+      "text_cs": "Léta MCCCXLI klášter kartúský podlé Prahy založen králem Janem.",
+      "text_en": "In 1341 King John founded the Carthusian monastery by Prague.",
+      "type": "C",
+      "icon": "📜",
+      "source": "distant_events",
+      "tick": 483,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 20
+    },
+    {
+      "text": "Z fulnecké radnice: Oharek z koželužské dílny zapálil doškovou střechu a vítr oheň roznesl na další tři domy. Měšťané s vědry vody bojovali s plameny až do rána. Dvě rodiny přišly o veškerý majetek.",
+      "text_cs": "Z fulnecké radnice: Oharek z koželužské dílny zapálil doškovou střechu a vítr oheň roznesl na další tři domy. Měšťané s vědry vody bojovali s plameny až do rána. Dvě rodiny přišly o veškerý majetek.",
+      "text_en": "From the Fulnek town hall: A cinder from a tannery ignited a thatched roof, and the wind spread the fire to three more houses. Burghers with buckets of water fought the flames until morning. Two families lost all their possessions.",
+      "type": "D",
+      "icon": "🔥",
+      "source": "local_events",
+      "tick": 483,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 20
+    },
+    {
+      "text": "Podle mých teorií by pravidelné potírání kloubů cibulovou šťávou mělo chránit před ztuhlostí. Většina bratrů léčbu odmítla, tvrdí, že z nich slzí oči. Nechápou, že pročištění zraku je vítaný vedlejší účinek.",
+      "text_cs": "Podle mých teorií by pravidelné potírání kloubů cibulovou šťávou mělo chránit před ztuhlostí. Většina bratrů léčbu odmítla, tvrdí, že z nich slzí oči. Nechápou, že pročištění zraku je vítaný vedlejší účinek.",
+      "text_en": "According to my theories, regular rubbing of the joints with onion juice should protect against stiffness. Most brothers refused the treatment, claiming it makes their eyes water. They do not understand that eye cleansing is a welcome side effect.",
+      "type": "A",
+      "icon": "🧅",
+      "source": "monastery_internal",
+      "tick": 483,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 20
+    },
     {
       "text": "Záznam koronera z Londýna: Ve čtvrtek večer se v krčmě u řeky pohádali dva soukeníci o cenu sukna. Jeden vzal džbán, druhý nůž. Džbán vyhrál. Případ uzavřen jako sebeobrana.",
       "text_cs": "Záznam koronera z Londýna: Ve čtvrtek večer se v krčmě u řeky pohádali dva soukeníci o cenu sukna. Jeden vzal džbán, druhý nůž. Džbán vyhrál. Případ uzavřen jako sebeobrana.",
@@ -1473,42 +1512,6 @@
       "icon": "🧂",
       "source": "distant_events",
       "tick": 453,
-      "year": 1465,
-      "season": "Zima",
-      "day": 5
-    },
-    {
-      "text": "Z análů: Léta MCCCXLII bylo drahé léto v Čechách — strych žita za kopu, pšenice za sedmdesát grošů, ječmene za padesát. Bratr celerář ta čísla předčítá pokaždé, když někdo reptá na cenu na olomouckém trhu.",
-      "text_cs": "Z análů: Léta MCCCXLII bylo drahé léto v Čechách — strych žita za kopu, pšenice za sedmdesát grošů, ječmene za padesát. Bratr celerář ta čísla předčítá pokaždé, když někdo reptá na cenu na olomouckém trhu.",
-      "text_en": "From the annals: 1342 was a dear year in Bohemia — a strych of rye for a threescore of groschen, wheat for seventy, barley for fifty. Brother cellarer recites those figures whenever anyone grumbles at the Olomouc market price.",
-      "type": "A",
-      "icon": "🌾",
-      "source": "monastery_internal",
-      "tick": 453,
-      "year": 1465,
-      "season": "Zima",
-      "day": 5
-    },
-    {
-      "text": "Z moravských krajů, pamět stará: Ves jedna za válek husitských zanikla zcela, jen jméno v deskách zemských zůstalo. Kde stávaly chalupy, dnes roste les. Pastýři tomu místu říkají Tichá.",
-      "text_cs": "Z moravských krajů, pamět stará: Ves jedna za válek husitských zanikla zcela, jen jméno v deskách zemských zůstalo. Kde stávaly chalupy, dnes roste les. Pastýři tomu místu říkají Tichá.",
-      "text_en": "From the Moravian lands, an old memory: a certain village perished utterly during the Hussite wars; only its name remained in the land registers. Where cottages once stood, a forest now grows. The shepherds call that place the Silent Place.",
-      "type": "D",
-      "icon": "🌫️",
-      "source": "distant_events",
-      "tick": 452,
-      "year": 1465,
-      "season": "Zima",
-      "day": 5
-    },
-    {
-      "text": "Tajný transport stříbra mířící z horního města do královské mincovny byl v noci drze oloupen. Strážci byli uspáni zkaženým vínem a těžké truhly s pruty zmizely beze stopy. Podezření padlo na samotného velitele eskorty, který se po události nečekaně vypařil.",
-      "text_cs": "Tajný transport stříbra mířící z horního města do královské mincovny byl v noci drze oloupen. Strážci byli uspáni zkaženým vínem a těžké truhly s pruty zmizely beze stopy. Podezření padlo na samotného velitele eskorty, který se po události nečekaně vypařil.",
-      "text_en": "A secret transport of silver heading from the mining town to the royal mint was brazenly robbed at night. The guards were drugged with tainted wine, and the heavy chests of bars disappeared without a trace. Suspicion fell on the commander of the escort himself, who vanished unexpectedly after the event.",
-      "type": "B",
-      "icon": "🏴‍☠️",
-      "source": "local_events",
-      "tick": 452,
       "year": 1465,
       "season": "Zima",
       "day": 5
@@ -6075,7 +6078,7 @@
       "text": "Z vyškovského trhu: Nedostatek včelího vosku vyhnal jeho cenu na dvojnásobek. Svíčkaři z okolí začali do vosku tajně přimíchávat levný zvířecí lůj, což při hoření silně páchne. Purkmistr nařídil kontroly dílen."
     },
     "letopisy_002": {
-      "tick": 354,
+      "tick": 483,
       "text": "Léta MCCCXLI klášter kartúský podlé Prahy založen králem Janem."
     },
     "mono_096": {
@@ -6275,7 +6278,7 @@
       "text": "Navzdory sklepmistrově lakotě jsem stvořil hostinu z toho mála, co mi dal. Falešný bažant upečený z obyčejné slepice! Bratři chválili pokrm do nebes, zatímco sklepmistr žvýkal s nevěřícným výrazem."
     },
     "local_071": {
-      "tick": 119,
+      "tick": 483,
       "text": "Z fulnecké radnice: Oharek z koželužské dílny zapálil doškovou střechu a vítr oheň roznesl na další tři domy. Měšťané s vědry vody bojovali s plameny až do rána. Dvě rodiny přišly o veškerý majetek."
     },
     "datini_029": {
@@ -7071,7 +7074,7 @@
       "text": "Posel z Jihlavy hlásí objevení nové stříbrné žíly v horních dolech. Mincmistr ihned najal dalších třicet dělníků a cena stříbra na trhu mírně klesla."
     },
     "mono_064": {
-      "tick": 364,
+      "tick": 483,
       "text": "Podle mých teorií by pravidelné potírání kloubů cibulovou šťávou mělo chránit před ztuhlostí. Většina bratrů léčbu odmítla, tvrdí, že z nich slzí oči. Nechápou, že pročištění zraku je vítaný vedlejší účinek."
     },
     "local_215": {

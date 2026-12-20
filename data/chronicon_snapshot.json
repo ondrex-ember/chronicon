@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-20T09:59:01.963Z",
-  "valid_until": "2026-12-27T09:59:01.963Z",
+  "generated": "2026-12-20T15:38:41.154Z",
+  "valid_until": "2026-12-27T15:38:41.154Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -70,8 +70,8 @@
     "name_en": "Thaw",
     "desc_en": "An unexpected thaw. The firewood lasts longer.",
     "tempC": 5,
-    "windKmH": 3,
-    "rainMm": 0,
+    "windKmH": 4,
+    "rainMm": 0.3,
     "season": 3,
     "modifier_grain": 1,
     "modifier_wood": 1
@@ -83,7 +83,7 @@
     "season_name_en": "Winter",
     "season_icon": "❄️",
     "day": 20,
-    "total_tick": 482,
+    "total_tick": 483,
     "date_string": "❄️ Zima, Léta Páně 1465, den 20",
     "date_string_en": "❄️ Winter, Anno Domini 1465, day 20"
   },
@@ -94,7 +94,7 @@
       "label_en": "The Lordship",
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
-      "wealth": 60,
+      "wealth": 61,
       "mood": 68,
       "stores": 0,
       "status": "stable",
@@ -118,8 +118,8 @@
       "label_en": "The Miller",
       "profession": "Mlynář",
       "profession_en": "Miller",
-      "wealth": 99,
-      "mood": 73,
+      "wealth": 100,
+      "mood": 74,
       "stores": 2,
       "status": "stable",
       "relations": {
@@ -142,8 +142,8 @@
       "label_en": "The Blacksmith",
       "profession": "Kovář",
       "profession_en": "Blacksmith",
-      "wealth": 94,
-      "mood": 77,
+      "wealth": 95,
+      "mood": 75,
       "stores": 3,
       "status": "prosperujici",
       "relations": {
@@ -167,7 +167,7 @@
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
       "wealth": 98,
-      "mood": 64,
+      "mood": 65,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -191,7 +191,7 @@
       "profession": "Vorař",
       "profession_en": "Raftsman",
       "wealth": 91,
-      "mood": 63,
+      "mood": 64,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -215,7 +215,7 @@
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
       "wealth": 100,
-      "mood": 75,
+      "mood": 73,
       "stores": 2,
       "status": "stable",
       "relations": {
@@ -238,8 +238,8 @@
       "label_en": "The Ferryman",
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
-      "wealth": 99,
-      "mood": 65,
+      "wealth": 98,
+      "mood": 67,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -263,7 +263,7 @@
       "profession": "Valach",
       "profession_en": "Shepherd",
       "wealth": 97,
-      "mood": 65,
+      "mood": 66,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -287,7 +287,7 @@
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
       "wealth": 97,
-      "mood": 86,
+      "mood": 84,
       "stores": 3,
       "status": "prosperujici",
       "relations": {
@@ -310,7 +310,7 @@
       "label_en": "The Beekeeper",
       "profession": "Včelař",
       "profession_en": "Beekeeper",
-      "wealth": 93,
+      "wealth": 94,
       "mood": 60,
       "stores": 0,
       "status": "stable",
@@ -334,7 +334,7 @@
       "label_en": "The Glassmaker",
       "profession": "Sklář",
       "profession_en": "Glassmaker",
-      "wealth": 96,
+      "wealth": 97,
       "mood": 77,
       "stores": 1,
       "status": "stable",
@@ -367,7 +367,7 @@
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
       "wealth": 99,
-      "mood": 85,
+      "mood": 84,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -1856,6 +1856,45 @@
   ],
   "chronicle": [
     {
+      "text": "Léta MCCCXLI klášter kartúský podlé Prahy založen králem Janem.",
+      "text_cs": "Léta MCCCXLI klášter kartúský podlé Prahy založen králem Janem.",
+      "text_en": "In 1341 King John founded the Carthusian monastery by Prague.",
+      "type": "C",
+      "icon": "📜",
+      "source": "distant_events",
+      "tick": 483,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 20
+    },
+    {
+      "text": "Z fulnecké radnice: Oharek z koželužské dílny zapálil doškovou střechu a vítr oheň roznesl na další tři domy. Měšťané s vědry vody bojovali s plameny až do rána. Dvě rodiny přišly o veškerý majetek.",
+      "text_cs": "Z fulnecké radnice: Oharek z koželužské dílny zapálil doškovou střechu a vítr oheň roznesl na další tři domy. Měšťané s vědry vody bojovali s plameny až do rána. Dvě rodiny přišly o veškerý majetek.",
+      "text_en": "From the Fulnek town hall: A cinder from a tannery ignited a thatched roof, and the wind spread the fire to three more houses. Burghers with buckets of water fought the flames until morning. Two families lost all their possessions.",
+      "type": "D",
+      "icon": "🔥",
+      "source": "local_events",
+      "tick": 483,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 20
+    },
+    {
+      "text": "Podle mých teorií by pravidelné potírání kloubů cibulovou šťávou mělo chránit před ztuhlostí. Většina bratrů léčbu odmítla, tvrdí, že z nich slzí oči. Nechápou, že pročištění zraku je vítaný vedlejší účinek.",
+      "text_cs": "Podle mých teorií by pravidelné potírání kloubů cibulovou šťávou mělo chránit před ztuhlostí. Většina bratrů léčbu odmítla, tvrdí, že z nich slzí oči. Nechápou, že pročištění zraku je vítaný vedlejší účinek.",
+      "text_en": "According to my theories, regular rubbing of the joints with onion juice should protect against stiffness. Most brothers refused the treatment, claiming it makes their eyes water. They do not understand that eye cleansing is a welcome side effect.",
+      "type": "A",
+      "icon": "🧅",
+      "source": "monastery_internal",
+      "tick": 483,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 20
+    },
+    {
       "text": "Záznam koronera z Londýna: Ve čtvrtek večer se v krčmě u řeky pohádali dva soukeníci o cenu sukna. Jeden vzal džbán, druhý nůž. Džbán vyhrál. Případ uzavřen jako sebeobrana.",
       "text_cs": "Záznam koronera z Londýna: Ve čtvrtek večer se v krčmě u řeky pohádali dva soukeníci o cenu sukna. Jeden vzal džbán, druhý nůž. Džbán vyhrál. Případ uzavřen jako sebeobrana.",
       "text_en": "London coroner's record: On Thursday evening two cloth merchants argued in a riverside tavern over the price of cloth. One took a jug, the other a knife. The jug won. Case closed as self-defense.",
@@ -2075,48 +2114,35 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 18
-    },
-    {
-      "text": "Demografie: v tomto týdnu podlehlo nemocem, hladu či neklidu v kraji celkem 99 poddaných. Celková populace klesla na 10037 duší.",
-      "text_cs": "Demografie: v tomto týdnu podlehlo nemocem, hladu či neklidu v kraji celkem 99 poddaných. Celková populace klesla na 10037 duší.",
-      "text_en": null,
-      "type": "E",
-      "icon": "💀",
-      "source": "monastery_internal",
-      "tick": 476,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 18
-    },
-    {
-      "text": "Léta téhož Pražský kostel nový založen jest a posvěcen.",
-      "text_cs": "Léta téhož Pražský kostel nový založen jest a posvěcen.",
-      "text_en": "That year the new church of Prague was founded and consecrated.",
-      "type": "C",
-      "icon": "📜",
-      "source": "distant_events",
-      "tick": 475,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 18
-    },
-    {
-      "text": "Při podvečerní bouři se propadla ztrouchnivělá střecha staré panské stodoly plné sena. Uvnitř právě odpočívali dva potulní žebráci, které padající trámy na místě usmrtily. Rychtář nařídil ruiny srovnat se zemí, aby se předešlo dalším tragédiím.",
-      "text_cs": "Při podvečerní bouři se propadla ztrouchnivělá střecha staré panské stodoly plné sena. Uvnitř právě odpočívali dva potulní žebráci, které padající trámy na místě usmrtily. Rychtář nařídil ruiny srovnat se zemí, aby se předešlo dalším tragédiím.",
-      "text_en": "During an early evening storm, the rotten roof of an old manorial barn full of hay collapsed. Two wandering beggars were resting inside at the time, and the falling beams killed them on the spot. The alderman ordered the ruins leveled to prevent further tragedies.",
-      "type": "D",
-      "icon": "🏚️",
-      "source": "local_events",
-      "tick": 475,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 18
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Z fulnecké radnice: Oharek z koželužské dílny zapálil doškovou střechu a vítr oheň roznesl na další tři domy. Měšťané s vědry vody bojovali s plameny až do rána. Dvě rodiny přišly o veškerý majetek.",
+      "text_cs": "Z fulnecké radnice: Oharek z koželužské dílny zapálil doškovou střechu a vítr oheň roznesl na další tři domy. Měšťané s vědry vody bojovali s plameny až do rána. Dvě rodiny přišly o veškerý majetek.",
+      "text_en": "From the Fulnek town hall: A cinder from a tannery ignited a thatched roof, and the wind spread the fire to three more houses. Burghers with buckets of water fought the flames until morning. Two families lost all their possessions.",
+      "type": "D",
+      "icon": "🔥",
+      "source": "local_events",
+      "tick": 483,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 20
+    },
+    {
+      "text": "Podle mých teorií by pravidelné potírání kloubů cibulovou šťávou mělo chránit před ztuhlostí. Většina bratrů léčbu odmítla, tvrdí, že z nich slzí oči. Nechápou, že pročištění zraku je vítaný vedlejší účinek.",
+      "text_cs": "Podle mých teorií by pravidelné potírání kloubů cibulovou šťávou mělo chránit před ztuhlostí. Většina bratrů léčbu odmítla, tvrdí, že z nich slzí oči. Nechápou, že pročištění zraku je vítaný vedlejší účinek.",
+      "text_en": "According to my theories, regular rubbing of the joints with onion juice should protect against stiffness. Most brothers refused the treatment, claiming it makes their eyes water. They do not understand that eye cleansing is a welcome side effect.",
+      "type": "A",
+      "icon": "🧅",
+      "source": "monastery_internal",
+      "tick": 483,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 20
+    },
     {
       "text": "Zavedl jsem novou metodu počítání chyb během mše. Po prvním dni musím pořídit nový arch pergamenu, stávající už nestačí. Zpěv bratří je čirá symfonie zkázy. Jen Bůh to může poslouchat.",
       "text_cs": "Zavedl jsem novou metodu počítání chyb během mše. Po prvním dni musím pořídit nový arch pergamenu, stávající už nestačí. Zpěv bratří je čirá symfonie zkázy. Jen Bůh to může poslouchat.",
@@ -2220,35 +2246,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 19
-    },
-    {
-      "text": "Městská rada udělila oficiální povolení dvěma sběračům hadrů, aby vykupovali starý len a konopí od místních obyvatel. Tento materiál je následně po vozech odvážen do nově založené papírny na řece. Pergameníci si stěžují, že toto nové řemeslo přináší do města jen zápach a špínu.",
-      "text_cs": "Městská rada udělila oficiální povolení dvěma sběračům hadrů, aby vykupovali starý len a konopí od místních obyvatel. Tento materiál je následně po vozech odvážen do nově založené papírny na řece. Pergameníci si stěžují, že toto nové řemeslo přináší do města jen zápach a špínu.",
-      "text_en": "The town council granted official permission to two rag gatherers to buy old linen and hemp from local residents. This material is subsequently carted away to a newly established paper mill on the river. Parchment makers complain that this new trade brings only stench and dirt to the town.",
-      "type": "C",
-      "icon": "🧵",
-      "source": "local_events",
-      "tick": 477,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 19
-    },
-    {
-      "text": "Ze Šternberka: Hluboký sníh vyhnal smečku vlků až k samotným hradbám města. Dva hlídači museli v noci střílet z kuší, aby šelmy rozehnali od brány. Ženy zakazují dětem vycházet ven.",
-      "text_cs": "Ze Šternberka: Hluboký sníh vyhnal smečku vlků až k samotným hradbám města. Dva hlídači museli v noci střílet z kuší, aby šelmy rozehnali od brány. Ženy zakazují dětem vycházet ven.",
-      "text_en": "From Šternberk: Deep snow drove a pack of wolves right to the town walls. Two guards had to shoot crossbows at night to disperse the beasts from the gate. Women are forbidding children to go outside.",
-      "type": "B",
-      "icon": "🐺",
-      "source": "local_events",
-      "tick": 476,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 18
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Léta MCCCXLI klášter kartúský podlé Prahy založen králem Janem.",
+      "text_cs": "Léta MCCCXLI klášter kartúský podlé Prahy založen králem Janem.",
+      "text_en": "In 1341 King John founded the Carthusian monastery by Prague.",
+      "type": "C",
+      "icon": "📜",
+      "source": "distant_events",
+      "tick": 483,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 20
+    },
     {
       "text": "Záznam koronera z Londýna: Ve čtvrtek večer se v krčmě u řeky pohádali dva soukeníci o cenu sukna. Jeden vzal džbán, druhý nůž. Džbán vyhrál. Případ uzavřen jako sebeobrana.",
       "text_cs": "Záznam koronera z Londýna: Ve čtvrtek večer se v krčmě u řeky pohádali dva soukeníci o cenu sukna. Jeden vzal džbán, druhý nůž. Džbán vyhrál. Případ uzavřen jako sebeobrana.",
@@ -2361,19 +2374,6 @@
       "icon": "🚩",
       "source": "distant_events",
       "tick": 473,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 17
-    },
-    {
-      "text": "Londýnský koronerský záznam: Petr Provazník se pokusil přejít Temží po ledu v noci. Led praskl. Tělo bylo nalezeno o tři dny později u mostu. Byl dlužen dvěma sousedům. Ti své peníze nedostanou.",
-      "text_cs": "Londýnský koronerský záznam: Petr Provazník se pokusil přejít Temží po ledu v noci. Led praskl. Tělo bylo nalezeno o tři dny později u mostu. Byl dlužen dvěma sousedům. Ti své peníze nedostanou.",
-      "text_en": "London coroner's record: Peter Ropemaker attempted to cross the Thames on ice at night. The ice broke. The body was found three days later near the bridge. He owed money to two neighbors. They will not get their money.",
-      "type": "A",
-      "icon": "📋",
-      "source": "distant_events",
-      "tick": 472,
       "year": 1465,
       "season": "Zima",
       "season_en": "Winter",
