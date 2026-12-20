@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-20T00:37:00.147Z",
-  "valid_until": "2026-12-27T00:37:00.147Z",
+  "generated": "2026-12-20T09:59:01.963Z",
+  "valid_until": "2026-12-27T09:59:01.963Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -63,14 +63,14 @@
     "active": false
   },
   "weather": {
-    "key": "winter_grey",
-    "name": "Šedá zima",
-    "icon": "☁️",
-    "desc": "Zataženo a ticho. Den plyne pomalu.",
-    "name_en": "Grey winter",
-    "desc_en": "Overcast and quiet. The day passes slowly.",
-    "tempC": 2,
-    "windKmH": 2,
+    "key": "winter_thaw",
+    "name": "Obleva",
+    "icon": "🌧",
+    "desc": "Neočekávaná obleva. Dřevo vydrží déle.",
+    "name_en": "Thaw",
+    "desc_en": "An unexpected thaw. The firewood lasts longer.",
+    "tempC": 5,
+    "windKmH": 3,
     "rainMm": 0,
     "season": 3,
     "modifier_grain": 1,
@@ -83,7 +83,7 @@
     "season_name_en": "Winter",
     "season_icon": "❄️",
     "day": 20,
-    "total_tick": 481,
+    "total_tick": 482,
     "date_string": "❄️ Zima, Léta Páně 1465, den 20",
     "date_string_en": "❄️ Winter, Anno Domini 1465, day 20"
   },
@@ -95,7 +95,7 @@
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
       "wealth": 60,
-      "mood": 67,
+      "mood": 68,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -143,7 +143,7 @@
       "profession": "Kovář",
       "profession_en": "Blacksmith",
       "wealth": 94,
-      "mood": 78,
+      "mood": 77,
       "stores": 3,
       "status": "prosperujici",
       "relations": {
@@ -167,7 +167,7 @@
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
       "wealth": 98,
-      "mood": 63,
+      "mood": 64,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -191,7 +191,7 @@
       "profession": "Vorař",
       "profession_en": "Raftsman",
       "wealth": 91,
-      "mood": 60,
+      "mood": 63,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -215,7 +215,7 @@
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
       "wealth": 100,
-      "mood": 77,
+      "mood": 75,
       "stores": 2,
       "status": "stable",
       "relations": {
@@ -238,8 +238,8 @@
       "label_en": "The Ferryman",
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
-      "wealth": 98,
-      "mood": 67,
+      "wealth": 99,
+      "mood": 65,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -262,8 +262,8 @@
       "label_en": "The Shepherd",
       "profession": "Valach",
       "profession_en": "Shepherd",
-      "wealth": 96,
-      "mood": 66,
+      "wealth": 97,
+      "mood": 65,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -287,7 +287,7 @@
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
       "wealth": 97,
-      "mood": 89,
+      "mood": 86,
       "stores": 3,
       "status": "prosperujici",
       "relations": {
@@ -311,7 +311,7 @@
       "profession": "Včelař",
       "profession_en": "Beekeeper",
       "wealth": 93,
-      "mood": 59,
+      "mood": 60,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -334,8 +334,8 @@
       "label_en": "The Glassmaker",
       "profession": "Sklář",
       "profession_en": "Glassmaker",
-      "wealth": 95,
-      "mood": 75,
+      "wealth": 96,
+      "mood": 77,
       "stores": 1,
       "status": "stable",
       "itemStock": {
@@ -366,8 +366,8 @@
       "label_en": "The Bellfounder",
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
-      "wealth": 100,
-      "mood": 87,
+      "wealth": 99,
+      "mood": 85,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -1856,6 +1856,32 @@
   ],
   "chronicle": [
     {
+      "text": "Záznam koronera z Londýna: Ve čtvrtek večer se v krčmě u řeky pohádali dva soukeníci o cenu sukna. Jeden vzal džbán, druhý nůž. Džbán vyhrál. Případ uzavřen jako sebeobrana.",
+      "text_cs": "Záznam koronera z Londýna: Ve čtvrtek večer se v krčmě u řeky pohádali dva soukeníci o cenu sukna. Jeden vzal džbán, druhý nůž. Džbán vyhrál. Případ uzavřen jako sebeobrana.",
+      "text_en": "London coroner's record: On Thursday evening two cloth merchants argued in a riverside tavern over the price of cloth. One took a jug, the other a knife. The jug won. Case closed as self-defense.",
+      "type": "A",
+      "icon": "📋",
+      "source": "distant_events",
+      "tick": 482,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 20
+    },
+    {
+      "text": "Zavedl jsem novou metodu počítání chyb během mše. Po prvním dni musím pořídit nový arch pergamenu, stávající už nestačí. Zpěv bratří je čirá symfonie zkázy. Jen Bůh to může poslouchat.",
+      "text_cs": "Zavedl jsem novou metodu počítání chyb během mše. Po prvním dni musím pořídit nový arch pergamenu, stávající už nestačí. Zpěv bratří je čirá symfonie zkázy. Jen Bůh to může poslouchat.",
+      "text_en": "I introduced a new method of counting mistakes during mass. After the first day, I must acquire a new sheet of parchment; the current one is insufficient. The brothers' singing is a pure symphony of ruin. Only God can listen to it.",
+      "type": "B",
+      "icon": "🎵",
+      "source": "monastery_internal",
+      "tick": 482,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 20
+    },
+    {
       "text": "V kupecké poště z Pisy je zaznamenáno: dne 9. května byla uzavřena pojistná smlouva na tatarskou otrokyni jménem Margherita, odeslanou z Porto Pisano zákazníkovi v Barceloně. Pojistka zní na 50 zlatých florénů a plně kryje rizika ze strany moře a pirátů. Pojistné plnění bylo výslovně vyloučeno v případě jejího útěku nebo skrytého těhotenství.",
       "text_cs": "V kupecké poště z Pisy je zaznamenáno: dne 9. května byla uzavřena pojistná smlouva na tatarskou otrokyni jménem Margherita, odeslanou z Porto Pisano zákazníkovi v Barceloně. Pojistka zní na 50 zlatých florénů a plně kryje rizika ze strany moře a pirátů. Pojistné plnění bylo výslovně vyloučeno v případě jejího útěku nebo skrytého těhotenství.",
       "text_en": "Recorded in the Pisa merchant post: on the 9th of May, an insurance policy was drawn up for a Tartar slave named Margherita, sent from Porto Pisano to a customer in Barcelona. The policy is for 50 gold florins and fully covers risks from the sea and pirates. Coverage was expressly excluded in the event of her flight or concealed pregnancy.",
@@ -2088,35 +2114,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 18
-    },
-    {
-      "text": "Biskupův vyslanec přijel na koni, který byl zjevně lépe živen než on sám. Zavedl jsem koně do stáje a vyslance k opatovi. U koně bylo jasné, co mu dát, u vyslance si nejsem jist vůbec ničím.",
-      "text_cs": "Biskupův vyslanec přijel na koni, který byl zjevně lépe živen než on sám. Zavedl jsem koně do stáje a vyslance k opatovi. U koně bylo jasné, co mu dát, u vyslance si nejsem jist vůbec ničím.",
-      "text_en": "The bishop's envoy arrived on a horse that was clearly better fed than he was. I led the horse to the stable and the envoy to the abbot. With the horse, it was clear what to give him; with the envoy, I am sure of nothing.",
-      "type": "A",
-      "icon": "🐴",
-      "source": "monastery_internal",
-      "tick": 475,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 18
-    },
-    {
-      "text": "Léta téhož zjednáni jsú mansionáři v Kostele pražském. Téhož léta biskup litomyský první potvrzen jest.",
-      "text_cs": "Léta téhož zjednáni jsú mansionáři v Kostele pražském. Téhož léta biskup litomyský první potvrzen jest.",
-      "text_en": "That year mansionaries were instituted at the Prague church; the first bishop of Litomyšl was confirmed.",
-      "type": "C",
-      "icon": "📜",
-      "source": "distant_events",
-      "tick": 474,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 18
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Zavedl jsem novou metodu počítání chyb během mše. Po prvním dni musím pořídit nový arch pergamenu, stávající už nestačí. Zpěv bratří je čirá symfonie zkázy. Jen Bůh to může poslouchat.",
+      "text_cs": "Zavedl jsem novou metodu počítání chyb během mše. Po prvním dni musím pořídit nový arch pergamenu, stávající už nestačí. Zpěv bratří je čirá symfonie zkázy. Jen Bůh to může poslouchat.",
+      "text_en": "I introduced a new method of counting mistakes during mass. After the first day, I must acquire a new sheet of parchment; the current one is insufficient. The brothers' singing is a pure symphony of ruin. Only God can listen to it.",
+      "type": "B",
+      "icon": "🎵",
+      "source": "monastery_internal",
+      "tick": 482,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 20
+    },
     {
       "text": "Stará kamenná studna na náměstí se nečekaně zhroutila a strhla s sebou ženu, která právě nabírala vodu. Přivolaní měšťané se ji snažili vyprostit pomocí lan, ale zborcené kameny a bahno ji uvěznily na dně. Žena se utopila dříve, než se k ní dostali záchranáři.",
       "text_cs": "Stará kamenná studna na náměstí se nečekaně zhroutila a strhla s sebou ženu, která právě nabírala vodu. Přivolaní měšťané se ji snažili vyprostit pomocí lan, ale zborcené kameny a bahno ji uvěznily na dně. Žena se utopila dříve, než se k ní dostali záchranáři.",
@@ -2233,22 +2246,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 18
-    },
-    {
-      "text": "Zlatá éra kraje skončila. Každodenní starosti a pnutí se vracejí.",
-      "text_cs": "Zlatá éra kraje skončila. Každodenní starosti a pnutí se vracejí.",
-      "text_en": null,
-      "type": "E",
-      "icon": "☁️",
-      "source": "monastery_internal",
-      "tick": 476,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 18
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Záznam koronera z Londýna: Ve čtvrtek večer se v krčmě u řeky pohádali dva soukeníci o cenu sukna. Jeden vzal džbán, druhý nůž. Džbán vyhrál. Případ uzavřen jako sebeobrana.",
+      "text_cs": "Záznam koronera z Londýna: Ve čtvrtek večer se v krčmě u řeky pohádali dva soukeníci o cenu sukna. Jeden vzal džbán, druhý nůž. Džbán vyhrál. Případ uzavřen jako sebeobrana.",
+      "text_en": "London coroner's record: On Thursday evening two cloth merchants argued in a riverside tavern over the price of cloth. One took a jug, the other a knife. The jug won. Case closed as self-defense.",
+      "type": "A",
+      "icon": "📋",
+      "source": "distant_events",
+      "tick": 482,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 20
+    },
     {
       "text": "V kupecké poště z Pisy je zaznamenáno: dne 9. května byla uzavřena pojistná smlouva na tatarskou otrokyni jménem Margherita, odeslanou z Porto Pisano zákazníkovi v Barceloně. Pojistka zní na 50 zlatých florénů a plně kryje rizika ze strany moře a pirátů. Pojistné plnění bylo výslovně vyloučeno v případě jejího útěku nebo skrytého těhotenství.",
       "text_cs": "V kupecké poště z Pisy je zaznamenáno: dne 9. května byla uzavřena pojistná smlouva na tatarskou otrokyni jménem Margherita, odeslanou z Porto Pisano zákazníkovi v Barceloně. Pojistka zní na 50 zlatých florénů a plně kryje rizika ze strany moře a pirátů. Pojistné plnění bylo výslovně vyloučeno v případě jejího útěku nebo skrytého těhotenství.",
@@ -2365,19 +2378,6 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 17
-    },
-    {
-      "text": "Ze zápisků zbraslavských: V mnohých klášterech zemských se nyní zvláštní modlitby konají za mír mezi králem a pány. Opati si dopisují mezi sebou, jak dlouho to ještě potrvá, nikdo z nich neví.",
-      "text_cs": "Ze zápisků zbraslavských: V mnohých klášterech zemských se nyní zvláštní modlitby konají za mír mezi králem a pány. Opati si dopisují mezi sebou, jak dlouho to ještě potrvá, nikdo z nich neví.",
-      "text_en": "From the Zbraslav notes: in many monasteries of the land special prayers are now said for peace between the king and the lords. The abbots write to one another asking how long this shall yet endure, and none of them knoweth.",
-      "type": "C",
-      "icon": "🕯️",
-      "source": "distant_events",
-      "tick": 470,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 16
     }
   ],
   "church_calendar": {
