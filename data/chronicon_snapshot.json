@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-21T11:38:24.744Z",
-  "valid_until": "2026-12-28T11:38:24.744Z",
+  "generated": "2026-12-21T22:53:40.156Z",
+  "valid_until": "2026-12-28T22:53:40.156Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -63,14 +63,14 @@
     "active": false
   },
   "weather": {
-    "key": "winter_thaw",
-    "name": "Obleva",
-    "icon": "🌧",
-    "desc": "Neočekávaná obleva. Dřevo vydrží déle.",
-    "name_en": "Thaw",
-    "desc_en": "An unexpected thaw. The firewood lasts longer.",
-    "tempC": 5,
-    "windKmH": 5,
+    "key": "winter_grey",
+    "name": "Šedá zima",
+    "icon": "☁️",
+    "desc": "Zataženo a ticho. Den plyne pomalu.",
+    "name_en": "Grey winter",
+    "desc_en": "Overcast and quiet. The day passes slowly.",
+    "tempC": 4,
+    "windKmH": 4,
     "rainMm": 0,
     "season": 3,
     "modifier_grain": 1,
@@ -83,7 +83,7 @@
     "season_name_en": "Winter",
     "season_icon": "❄️",
     "day": 21,
-    "total_tick": 486,
+    "total_tick": 487,
     "date_string": "❄️ Zima, Léta Páně 1465, den 21",
     "date_string_en": "❄️ Winter, Anno Domini 1465, day 21"
   },
@@ -94,8 +94,8 @@
       "label_en": "The Lordship",
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
-      "wealth": 59,
-      "mood": 64,
+      "wealth": 58,
+      "mood": 63,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -119,7 +119,7 @@
       "profession": "Mlynář",
       "profession_en": "Miller",
       "wealth": 100,
-      "mood": 74,
+      "mood": 75,
       "stores": 2,
       "status": "stable",
       "relations": {
@@ -143,7 +143,7 @@
       "profession": "Kovář",
       "profession_en": "Blacksmith",
       "wealth": 95,
-      "mood": 77,
+      "mood": 76,
       "stores": 3,
       "status": "prosperujici",
       "relations": {
@@ -167,7 +167,7 @@
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
       "wealth": 98,
-      "mood": 68,
+      "mood": 67,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -190,8 +190,8 @@
       "label_en": "The Raftsman",
       "profession": "Vorař",
       "profession_en": "Raftsman",
-      "wealth": 92,
-      "mood": 64,
+      "wealth": 91,
+      "mood": 66,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -215,7 +215,7 @@
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
       "wealth": 100,
-      "mood": 71,
+      "mood": 72,
       "stores": 2,
       "status": "stable",
       "relations": {
@@ -239,7 +239,7 @@
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
       "wealth": 97,
-      "mood": 66,
+      "mood": 64,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -262,8 +262,8 @@
       "label_en": "The Shepherd",
       "profession": "Valach",
       "profession_en": "Shepherd",
-      "wealth": 97,
-      "mood": 70,
+      "wealth": 96,
+      "mood": 72,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -286,8 +286,8 @@
       "label_en": "The Abbot",
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
-      "wealth": 96,
-      "mood": 83,
+      "wealth": 97,
+      "mood": 81,
       "stores": 3,
       "status": "prosperujici",
       "relations": {
@@ -310,8 +310,8 @@
       "label_en": "The Beekeeper",
       "profession": "Včelař",
       "profession_en": "Beekeeper",
-      "wealth": 95,
-      "mood": 60,
+      "wealth": 94,
+      "mood": 59,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -334,8 +334,8 @@
       "label_en": "The Glassmaker",
       "profession": "Sklář",
       "profession_en": "Glassmaker",
-      "wealth": 96,
-      "mood": 73,
+      "wealth": 95,
+      "mood": 71,
       "stores": 1,
       "status": "stable",
       "itemStock": {
@@ -1856,6 +1856,32 @@
   ],
   "chronicle": [
     {
+      "text": "Z Prahy: Kazatelé na náměstí čtou list z Říma, v němž král naším kacířem nazýván jest, ač kompaktáta dosud platná jsou. Lid se dělí, jedni reptají proti králi, jiní proti Římu.",
+      "text_cs": "Z Prahy: Kazatelé na náměstí čtou list z Říma, v němž král naším kacířem nazýván jest, ač kompaktáta dosud platná jsou. Lid se dělí, jedni reptají proti králi, jiní proti Římu.",
+      "text_en": "From Prague: preachers in the square read aloud a letter from Rome, wherein our king is named a heretic, though the Compacts yet stand in force. The people are divided, some murmuring against the king, others against Rome.",
+      "type": "B",
+      "icon": "📯",
+      "source": "distant_events",
+      "tick": 487,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 21
+    },
+    {
+      "text": "Ze zápisků farního kněze: Sousedka Dorota porodila dvojčata, obě holky. Manžel byl zklamaný, ale víno ho rychle rozveselilo. Zahrada prospívá. Sluha od Novotných ukradl slaninu a byl přistižen na místě činu.",
+      "text_cs": "Ze zápisků farního kněze: Sousedka Dorota porodila dvojčata, obě holky. Manžel byl zklamaný, ale víno ho rychle rozveselilo. Zahrada prospívá. Sluha od Novotných ukradl slaninu a byl přistižen na místě činu.",
+      "text_en": "From the parish priest's notes: Neighbor Dorota gave birth to twins, both girls. The husband was disappointed, but wine soon cheered him up. The garden is doing well. The servant from the Novotný household stole bacon and was caught in the act.",
+      "type": "A",
+      "icon": "🔔",
+      "source": "local_events",
+      "tick": 487,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 21
+    },
+    {
       "text": "Nedbalý učedník v kovárně zanechal rozžhavené železo blízko kupy dřevěného uhlí. Do rána vyhořela dílna i s obytným stavením a uhelný prach způsobil smrtelné zadušení starého mistra. Městská stráž musela mladíka bránit před hněvem sousedů, kteří přišli o majetek.",
       "text_cs": "Nedbalý učedník v kovárně zanechal rozžhavené železo blízko kupy dřevěného uhlí. Do rána vyhořela dílna i s obytným stavením a uhelný prach způsobil smrtelné zadušení starého mistra. Městská stráž musela mladíka bránit před hněvem sousedů, kteří přišli o majetek.",
       "text_en": "A careless apprentice in the smithy left glowing iron near a pile of charcoal. By morning, the workshop and residential building burned down, and the coal dust caused the fatal suffocation of the old master. The town guard had to protect the young man from the anger of neighbors who lost property.",
@@ -2088,35 +2114,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 19
-    },
-    {
-      "text": "Uštvaný královský kurýr projel tryskem městem, vyměnil koně na přepřahací stanici a ihned vyrazil dále k Olomouci. Jeho brašna byla plná pečetěných listin. Měšťané se dohadují, zda nese zprávy o nové válce, nebo o diplomatické dohodě s papežem.",
-      "text_cs": "Uštvaný královský kurýr projel tryskem městem, vyměnil koně na přepřahací stanici a ihned vyrazil dále k Olomouci. Jeho brašna byla plná pečetěných listin. Měšťané se dohadují, zda nese zprávy o nové válce, nebo o diplomatické dohodě s papežem.",
-      "text_en": "An exhausted royal courier galloped through the town, changed horses at the relay station, and immediately set off again towards Olomouc. His satchel was full of sealed documents. Burghers are guessing whether he carries news of a new war or a diplomatic agreement with the Pope.",
-      "type": "C",
-      "icon": "🐎",
-      "source": "local_events",
-      "tick": 479,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 19
-    },
-    {
-      "text": "Bratr Štěpán tvrdí, že jeho způsob vaření hrachu je vědecky podložen. Nikdo se neptal na zdroj. Hrachu bylo méně než obvykle a musel jsem to nastavit vodou. Moje pověst opět trpí cizí vinou.",
-      "text_cs": "Bratr Štěpán tvrdí, že jeho způsob vaření hrachu je vědecky podložen. Nikdo se neptal na zdroj. Hrachu bylo méně než obvykle a musel jsem to nastavit vodou. Moje pověst opět trpí cizí vinou.",
-      "text_en": "Brother Stephen claims his method of boiling peas is scientifically based. No one asked for his source. There were fewer peas than usual, and I had to stretch it with water. My reputation suffers again due to another's fault.",
-      "type": "B",
-      "icon": "🥣",
-      "source": "monastery_internal",
-      "tick": 479,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 19
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Ze zápisků farního kněze: Sousedka Dorota porodila dvojčata, obě holky. Manžel byl zklamaný, ale víno ho rychle rozveselilo. Zahrada prospívá. Sluha od Novotných ukradl slaninu a byl přistižen na místě činu.",
+      "text_cs": "Ze zápisků farního kněze: Sousedka Dorota porodila dvojčata, obě holky. Manžel byl zklamaný, ale víno ho rychle rozveselilo. Zahrada prospívá. Sluha od Novotných ukradl slaninu a byl přistižen na místě činu.",
+      "text_en": "From the parish priest's notes: Neighbor Dorota gave birth to twins, both girls. The husband was disappointed, but wine soon cheered him up. The garden is doing well. The servant from the Novotný household stole bacon and was caught in the act.",
+      "type": "A",
+      "icon": "🔔",
+      "source": "local_events",
+      "tick": 487,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 21
+    },
     {
       "text": "Nedbalý učedník v kovárně zanechal rozžhavené železo blízko kupy dřevěného uhlí. Do rána vyhořela dílna i s obytným stavením a uhelný prach způsobil smrtelné zadušení starého mistra. Městská stráž musela mladíka bránit před hněvem sousedů, kteří přišli o majetek.",
       "text_cs": "Nedbalý učedník v kovárně zanechal rozžhavené železo blízko kupy dřevěného uhlí. Do rána vyhořela dílna i s obytným stavením a uhelný prach způsobil smrtelné zadušení starého mistra. Městská stráž musela mladíka bránit před hněvem sousedů, kteří přišli o majetek.",
@@ -2233,22 +2246,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 20
-    },
-    {
-      "text": "Správce místního panství vyslal dráby, aby dopadli rodinu nevolníků, která v noci tajně uprchla i s krávou do sousedního panství. Zběhové doufají, že tam získají lepší podmínky nebo najdou azyl za městskými hradbami. Majitel půdy nabízí tučnou odměnu za jejich přivedení v řetězech.",
-      "text_cs": "Správce místního panství vyslal dráby, aby dopadli rodinu nevolníků, která v noci tajně uprchla i s krávou do sousedního panství. Zběhové doufají, že tam získají lepší podmínky nebo najdou azyl za městskými hradbami. Majitel půdy nabízí tučnou odměnu za jejich přivedení v řetězech.",
-      "text_en": "The steward of the local estate sent bailiffs to catch a serf family that secretly fled at night with their cow to a neighboring estate. The runaways hope to gain better conditions there or find asylum behind town walls. The landowner is offering a hefty reward for bringing them back in chains.",
-      "type": "A",
-      "icon": "⚖️",
-      "source": "local_events",
-      "tick": 480,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 19
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Z Prahy: Kazatelé na náměstí čtou list z Říma, v němž král naším kacířem nazýván jest, ač kompaktáta dosud platná jsou. Lid se dělí, jedni reptají proti králi, jiní proti Římu.",
+      "text_cs": "Z Prahy: Kazatelé na náměstí čtou list z Říma, v němž král naším kacířem nazýván jest, ač kompaktáta dosud platná jsou. Lid se dělí, jedni reptají proti králi, jiní proti Římu.",
+      "text_en": "From Prague: preachers in the square read aloud a letter from Rome, wherein our king is named a heretic, though the Compacts yet stand in force. The people are divided, some murmuring against the king, others against Rome.",
+      "type": "B",
+      "icon": "📯",
+      "source": "distant_events",
+      "tick": 487,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 21
+    },
     {
       "text": "Z moravských krajů, pamět stará: Ves jedna za válek husitských zanikla zcela, jen jméno v deskách zemských zůstalo. Kde stávaly chalupy, dnes roste les. Pastýři tomu místu říkají Tichá.",
       "text_cs": "Z moravských krajů, pamět stará: Ves jedna za válek husitských zanikla zcela, jen jméno v deskách zemských zůstalo. Kde stávaly chalupy, dnes roste les. Pastýři tomu místu říkají Tichá.",
@@ -2361,19 +2374,6 @@
       "icon": "👑",
       "source": "distant_events",
       "tick": 476,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 18
-    },
-    {
-      "text": "Léta téhož Pražský kostel nový založen jest a posvěcen.",
-      "text_cs": "Léta téhož Pražský kostel nový založen jest a posvěcen.",
-      "text_en": "That year the new church of Prague was founded and consecrated.",
-      "type": "C",
-      "icon": "📜",
-      "source": "distant_events",
-      "tick": 475,
       "year": 1465,
       "season": "Zima",
       "season_en": "Winter",
