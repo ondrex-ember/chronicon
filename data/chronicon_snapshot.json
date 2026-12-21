@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-20T19:52:36.672Z",
-  "valid_until": "2026-12-27T19:52:36.672Z",
+  "generated": "2026-12-21T01:01:35.149Z",
+  "valid_until": "2026-12-28T01:01:35.149Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -69,9 +69,9 @@
     "desc": "Neočekávaná obleva. Dřevo vydrží déle.",
     "name_en": "Thaw",
     "desc_en": "An unexpected thaw. The firewood lasts longer.",
-    "tempC": 4,
+    "tempC": 5,
     "windKmH": 5,
-    "rainMm": 0.3,
+    "rainMm": 0,
     "season": 3,
     "modifier_grain": 1,
     "modifier_wood": 1
@@ -82,10 +82,10 @@
     "season_name": "Zima",
     "season_name_en": "Winter",
     "season_icon": "❄️",
-    "day": 20,
-    "total_tick": 484,
-    "date_string": "❄️ Zima, Léta Páně 1465, den 20",
-    "date_string_en": "❄️ Winter, Anno Domini 1465, day 20"
+    "day": 21,
+    "total_tick": 485,
+    "date_string": "❄️ Zima, Léta Páně 1465, den 21",
+    "date_string_en": "❄️ Winter, Anno Domini 1465, day 21"
   },
   "actors": [
     {
@@ -94,8 +94,8 @@
       "label_en": "The Lordship",
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
-      "wealth": 61,
-      "mood": 66,
+      "wealth": 60,
+      "mood": 65,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -119,7 +119,7 @@
       "profession": "Mlynář",
       "profession_en": "Miller",
       "wealth": 100,
-      "mood": 76,
+      "mood": 74,
       "stores": 2,
       "status": "stable",
       "relations": {
@@ -142,7 +142,7 @@
       "label_en": "The Blacksmith",
       "profession": "Kovář",
       "profession_en": "Blacksmith",
-      "wealth": 95,
+      "wealth": 96,
       "mood": 76,
       "stores": 3,
       "status": "prosperujici",
@@ -167,7 +167,7 @@
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
       "wealth": 98,
-      "mood": 66,
+      "mood": 68,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -191,7 +191,7 @@
       "profession": "Vorař",
       "profession_en": "Raftsman",
       "wealth": 92,
-      "mood": 64,
+      "mood": 62,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -215,7 +215,7 @@
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
       "wealth": 100,
-      "mood": 72,
+      "mood": 71,
       "stores": 2,
       "status": "stable",
       "relations": {
@@ -238,8 +238,8 @@
       "label_en": "The Ferryman",
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
-      "wealth": 99,
-      "mood": 67,
+      "wealth": 98,
+      "mood": 66,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -262,8 +262,8 @@
       "label_en": "The Shepherd",
       "profession": "Valach",
       "profession_en": "Shepherd",
-      "wealth": 97,
-      "mood": 68,
+      "wealth": 96,
+      "mood": 69,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -286,8 +286,8 @@
       "label_en": "The Abbot",
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
-      "wealth": 97,
-      "mood": 85,
+      "wealth": 96,
+      "mood": 86,
       "stores": 3,
       "status": "prosperujici",
       "relations": {
@@ -311,7 +311,7 @@
       "profession": "Včelař",
       "profession_en": "Beekeeper",
       "wealth": 95,
-      "mood": 61,
+      "mood": 60,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -335,7 +335,7 @@
       "profession": "Sklář",
       "profession_en": "Glassmaker",
       "wealth": 96,
-      "mood": 75,
+      "mood": 73,
       "stores": 1,
       "status": "stable",
       "itemStock": {
@@ -367,7 +367,7 @@
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
       "wealth": 98,
-      "mood": 84,
+      "mood": 83,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -1856,6 +1856,32 @@
   ],
   "chronicle": [
     {
+      "text": "Z moravských krajů, pamět stará: Ves jedna za válek husitských zanikla zcela, jen jméno v deskách zemských zůstalo. Kde stávaly chalupy, dnes roste les. Pastýři tomu místu říkají Tichá.",
+      "text_cs": "Z moravských krajů, pamět stará: Ves jedna za válek husitských zanikla zcela, jen jméno v deskách zemských zůstalo. Kde stávaly chalupy, dnes roste les. Pastýři tomu místu říkají Tichá.",
+      "text_en": "From the Moravian lands, an old memory: a certain village perished utterly during the Hussite wars; only its name remained in the land registers. Where cottages once stood, a forest now grows. The shepherds call that place the Silent Place.",
+      "type": "D",
+      "icon": "🌫️",
+      "source": "distant_events",
+      "tick": 485,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 21
+    },
+    {
+      "text": "Infirmář zapsal: Bratr Šimon, jenž v infirmáriu leží již léta, byl za mlada raněn v boji, ač jako mnich tehdy ještě nebyl. Jizvu na rameni ukazuje novicům jako kus dávno minulého času.",
+      "text_cs": "Infirmář zapsal: Bratr Šimon, jenž v infirmáriu leží již léta, byl za mlada raněn v boji, ač jako mnich tehdy ještě nebyl. Jizvu na rameni ukazuje novicům jako kus dávno minulého času.",
+      "text_en": "The infirmarian wrote: Brother Simon, who hath lain in the infirmary these many years, was wounded in his youth in battle, though he was not then yet a monk. He showeth the scar upon his shoulder to the novices as a piece of a long-past time.",
+      "type": "A",
+      "icon": "🩹",
+      "source": "monastery_internal",
+      "tick": 485,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 21
+    },
+    {
       "text": "Léta tisíc CCCX Jan, hrabie lucemburský, přijat jest do země české za král. A téhož léta pojal jest Alžbětu, kněžnu českú.",
       "text_cs": "Léta tisíc CCCX Jan, hrabie lucemburský, přijat jest do země české za král. A téhož léta pojal jest Alžbětu, kněžnu českú.",
       "text_en": "In 1310 John, Count of Luxembourg, was received as king of Bohemia; that year he wed Elizabeth, princess of Bohemia.",
@@ -2088,35 +2114,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 19
-    },
-    {
-      "text": "Z radnice: Biskupský soud projednával případ dvou mužů obviněných z kacířství. Jeden se přiznal a byl odsouzen k veřejnému pokání. Druhý se nepřiznal. Záležitost byla postoupena výše. Město čeká.",
-      "text_cs": "Z radnice: Biskupský soud projednával případ dvou mužů obviněných z kacířství. Jeden se přiznal a byl odsouzen k veřejnému pokání. Druhý se nepřiznal. Záležitost byla postoupena výše. Město čeká.",
-      "text_en": "From the town hall: The bishop's court heard the case of two men accused of heresy. One confessed and was sentenced to public penance. The other did not confess. The matter was referred higher. The town waits.",
-      "type": "B",
-      "icon": "🔥",
-      "source": "local_events",
-      "tick": 478,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 19
-    },
-    {
-      "text": "Městská rada udělila oficiální povolení dvěma sběračům hadrů, aby vykupovali starý len a konopí od místních obyvatel. Tento materiál je následně po vozech odvážen do nově založené papírny na řece. Pergameníci si stěžují, že toto nové řemeslo přináší do města jen zápach a špínu.",
-      "text_cs": "Městská rada udělila oficiální povolení dvěma sběračům hadrů, aby vykupovali starý len a konopí od místních obyvatel. Tento materiál je následně po vozech odvážen do nově založené papírny na řece. Pergameníci si stěžují, že toto nové řemeslo přináší do města jen zápach a špínu.",
-      "text_en": "The town council granted official permission to two rag gatherers to buy old linen and hemp from local residents. This material is subsequently carted away to a newly established paper mill on the river. Parchment makers complain that this new trade brings only stench and dirt to the town.",
-      "type": "C",
-      "icon": "🧵",
-      "source": "local_events",
-      "tick": 477,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 19
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Infirmář zapsal: Bratr Šimon, jenž v infirmáriu leží již léta, byl za mlada raněn v boji, ač jako mnich tehdy ještě nebyl. Jizvu na rameni ukazuje novicům jako kus dávno minulého času.",
+      "text_cs": "Infirmář zapsal: Bratr Šimon, jenž v infirmáriu leží již léta, byl za mlada raněn v boji, ač jako mnich tehdy ještě nebyl. Jizvu na rameni ukazuje novicům jako kus dávno minulého času.",
+      "text_en": "The infirmarian wrote: Brother Simon, who hath lain in the infirmary these many years, was wounded in his youth in battle, though he was not then yet a monk. He showeth the scar upon his shoulder to the novices as a piece of a long-past time.",
+      "type": "A",
+      "icon": "🩹",
+      "source": "monastery_internal",
+      "tick": 485,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 21
+    },
     {
       "text": "Z Bruntálu hlásí: Mezi panskými koňmi propukla záhadná nemoc, po které zvířata slepnou a padají v křečích. Místní kovář podezřívá ze zákeřné otravy potulné šarlatány, kteří nedávno projeli městem.",
       "text_cs": "Z Bruntálu hlásí: Mezi panskými koňmi propukla záhadná nemoc, po které zvířata slepnou a padají v křečích. Místní kovář podezřívá ze zákeřné otravy potulné šarlatány, kteří nedávno projeli městem.",
@@ -2233,22 +2246,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 19
-    },
-    {
-      "text": "Uštvaný královský kurýr projel tryskem městem, vyměnil koně na přepřahací stanici a ihned vyrazil dále k Olomouci. Jeho brašna byla plná pečetěných listin. Měšťané se dohadují, zda nese zprávy o nové válce, nebo o diplomatické dohodě s papežem.",
-      "text_cs": "Uštvaný královský kurýr projel tryskem městem, vyměnil koně na přepřahací stanici a ihned vyrazil dále k Olomouci. Jeho brašna byla plná pečetěných listin. Měšťané se dohadují, zda nese zprávy o nové válce, nebo o diplomatické dohodě s papežem.",
-      "text_en": "An exhausted royal courier galloped through the town, changed horses at the relay station, and immediately set off again towards Olomouc. His satchel was full of sealed documents. Burghers are guessing whether he carries news of a new war or a diplomatic agreement with the Pope.",
-      "type": "C",
-      "icon": "🐎",
-      "source": "local_events",
-      "tick": 479,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 19
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Z moravských krajů, pamět stará: Ves jedna za válek husitských zanikla zcela, jen jméno v deskách zemských zůstalo. Kde stávaly chalupy, dnes roste les. Pastýři tomu místu říkají Tichá.",
+      "text_cs": "Z moravských krajů, pamět stará: Ves jedna za válek husitských zanikla zcela, jen jméno v deskách zemských zůstalo. Kde stávaly chalupy, dnes roste les. Pastýři tomu místu říkají Tichá.",
+      "text_en": "From the Moravian lands, an old memory: a certain village perished utterly during the Hussite wars; only its name remained in the land registers. Where cottages once stood, a forest now grows. The shepherds call that place the Silent Place.",
+      "type": "D",
+      "icon": "🌫️",
+      "source": "distant_events",
+      "tick": 485,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 21
+    },
     {
       "text": "Léta tisíc CCCX Jan, hrabie lucemburský, přijat jest do země české za král. A téhož léta pojal jest Alžbětu, kněžnu českú.",
       "text_cs": "Léta tisíc CCCX Jan, hrabie lucemburský, přijat jest do země české za král. A téhož léta pojal jest Alžbětu, kněžnu českú.",
@@ -2365,23 +2378,10 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 18
-    },
-    {
-      "text": "Léta téhož zjednáni jsú mansionáři v Kostele pražském. Téhož léta biskup litomyský první potvrzen jest.",
-      "text_cs": "Léta téhož zjednáni jsú mansionáři v Kostele pražském. Téhož léta biskup litomyský první potvrzen jest.",
-      "text_en": "That year mansionaries were instituted at the Prague church; the first bishop of Litomyšl was confirmed.",
-      "type": "C",
-      "icon": "📜",
-      "source": "distant_events",
-      "tick": 474,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 18
     }
   ],
   "church_calendar": {
-    "day_of_year": 290,
+    "day_of_year": 291,
     "season": "Zima",
     "season_icon": "❄️",
     "year": 1465,
