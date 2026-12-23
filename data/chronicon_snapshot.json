@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-22T21:19:12.288Z",
-  "valid_until": "2026-12-29T21:19:12.288Z",
+  "generated": "2026-12-23T02:01:33.705Z",
+  "valid_until": "2026-12-30T02:01:33.705Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -16,7 +16,11 @@
     "guilds_noticed"
   ],
   "feast": null,
-  "fast": null,
+  "fast": {
+    "active": true,
+    "name_cs": "Postní středa",
+    "name_en": "Fasting Wednesday"
+  },
   "guilds": {
     "mlynarsky": {
       "label": "Mlynářský cech",
@@ -82,10 +86,10 @@
     "season_name": "Zima",
     "season_name_en": "Winter",
     "season_icon": "❄️",
-    "day": 22,
-    "total_tick": 489,
-    "date_string": "❄️ Zima, Léta Páně 1465, den 22",
-    "date_string_en": "❄️ Winter, Anno Domini 1465, day 22"
+    "day": 23,
+    "total_tick": 490,
+    "date_string": "❄️ Zima, Léta Páně 1465, den 23",
+    "date_string_en": "❄️ Winter, Anno Domini 1465, day 23"
   },
   "actors": [
     {
@@ -94,8 +98,8 @@
       "label_en": "The Lordship",
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
-      "wealth": 58,
-      "mood": 65,
+      "wealth": 57,
+      "mood": 66,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -118,8 +122,8 @@
       "label_en": "The Miller",
       "profession": "Mlynář",
       "profession_en": "Miller",
-      "wealth": 99,
-      "mood": 75,
+      "wealth": 100,
+      "mood": 73,
       "stores": 2,
       "status": "stable",
       "relations": {
@@ -143,7 +147,7 @@
       "profession": "Kovář",
       "profession_en": "Blacksmith",
       "wealth": 95,
-      "mood": 77,
+      "mood": 75,
       "stores": 3,
       "status": "prosperujici",
       "relations": {
@@ -166,8 +170,8 @@
       "label_en": "The Charcoal Burner",
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
-      "wealth": 97,
-      "mood": 67,
+      "wealth": 96,
+      "mood": 68,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -190,8 +194,8 @@
       "label_en": "The Raftsman",
       "profession": "Vorař",
       "profession_en": "Raftsman",
-      "wealth": 91,
-      "mood": 64,
+      "wealth": 92,
+      "mood": 66,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -215,7 +219,7 @@
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
       "wealth": 100,
-      "mood": 71,
+      "mood": 70,
       "stores": 2,
       "status": "stable",
       "relations": {
@@ -239,7 +243,7 @@
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
       "wealth": 98,
-      "mood": 65,
+      "mood": 64,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -262,8 +266,8 @@
       "label_en": "The Shepherd",
       "profession": "Valach",
       "profession_en": "Shepherd",
-      "wealth": 96,
-      "mood": 72,
+      "wealth": 95,
+      "mood": 71,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -287,7 +291,7 @@
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
       "wealth": 96,
-      "mood": 79,
+      "mood": 77,
       "stores": 3,
       "status": "prosperujici",
       "relations": {
@@ -310,8 +314,8 @@
       "label_en": "The Beekeeper",
       "profession": "Včelař",
       "profession_en": "Beekeeper",
-      "wealth": 93,
-      "mood": 62,
+      "wealth": 92,
+      "mood": 63,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -335,7 +339,7 @@
       "profession": "Sklář",
       "profession_en": "Glassmaker",
       "wealth": 95,
-      "mood": 74,
+      "mood": 72,
       "stores": 1,
       "status": "stable",
       "itemStock": {
@@ -366,8 +370,8 @@
       "label_en": "The Bellfounder",
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
-      "wealth": 97,
-      "mood": 81,
+      "wealth": 98,
+      "mood": 79,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -1856,6 +1860,45 @@
   ],
   "chronicle": [
     {
+      "text": "Ze zápisků zbraslavských: Klášter jeden prý ostatky svatého svého před vojsky polními zachránil tím, že je do studny ukryl. Léta poté je teprve vynesli zpět na oltář, kameny otlučené, leč celé.",
+      "text_cs": "Ze zápisků zbraslavských: Klášter jeden prý ostatky svatého svého před vojsky polními zachránil tím, že je do studny ukryl. Léta poté je teprve vynesli zpět na oltář, kameny otlučené, leč celé.",
+      "text_en": "From the Zbraslav notes: a certain monastery is said to have saved its saint's relics from the field armies by hiding them in a well. Only years later were they brought back to the altar, the stones worn, but whole.",
+      "type": "D",
+      "icon": "📿",
+      "source": "distant_events",
+      "tick": 490,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 23
+    },
+    {
+      "text": "Z radnice: Přijel posel od krále Jiřího s listem pro olomouckou radu. Co list obsahuje, rada neprozradila. Zasedala do noci. Ráno byl purkmistr velmi tichý a objednal si víno dříve než obvykle.",
+      "text_cs": "Z radnice: Přijel posel od krále Jiřího s listem pro olomouckou radu. Co list obsahuje, rada neprozradila. Zasedala do noci. Ráno byl purkmistr velmi tichý a objednal si víno dříve než obvykle.",
+      "text_en": "From the town hall: A messenger arrived from King George with a letter for the Olomouc council. What the letter contains, the council did not reveal. They sat until midnight. In the morning the burgomaster was very quiet and ordered wine earlier than usual.",
+      "type": "C",
+      "icon": "👑",
+      "source": "local_events",
+      "tick": 490,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 23
+    },
+    {
+      "text": "Sledoval jsem bratra kuchaře, jak sype z okna drobky. Hned nato se objevil bratr sklepmistr a hledal ztracený bochník. Zapsal jsem si to do paměti. Vše souvisí se vším, jen to umět pozorovat.",
+      "text_cs": "Sledoval jsem bratra kuchaře, jak sype z okna drobky. Hned nato se objevil bratr sklepmistr a hledal ztracený bochník. Zapsal jsem si to do paměti. Vše souvisí se vším, jen to umět pozorovat.",
+      "text_en": "I watched the cook brother throwing crumbs out the window. Right after, the cellarer appeared looking for a lost loaf. I committed this to memory. Everything connects to everything else, one just has to know how to observe.",
+      "type": "A",
+      "icon": "👀",
+      "source": "monastery_internal",
+      "tick": 490,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 23
+    },
+    {
       "text": "Pod hradem se konalo velkolepé klání, na které se sjelo rytířstvo z celé Moravy i Slezska. Odvážní jezdci lámali dřevce za jásotu dam a večer proběhla hlučná hostina provoněná pečeným masem a vínem. Místní trhovci si mnou ruce, neboť návštěvníci utratili spoustu peněz.",
       "text_cs": "Pod hradem se konalo velkolepé klání, na které se sjelo rytířstvo z celé Moravy i Slezska. Odvážní jezdci lámali dřevce za jásotu dam a večer proběhla hlučná hostina provoněná pečeným masem a vínem. Místní trhovci si mnou ruce, neboť návštěvníci utratili spoustu peněz.",
       "text_en": "A magnificent joust took place beneath the castle, drawing knights from all over Moravia and Silesia. Brave riders shattered lances to the cheers of the ladies, and in the evening a noisy feast scented with roasted meat and wine was held. Local market vendors are rubbing their hands, as the visitors spent a lot of money.",
@@ -2075,48 +2118,35 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 20
-    },
-    {
-      "text": "Zavedl jsem novou metodu počítání chyb během mše. Po prvním dni musím pořídit nový arch pergamenu, stávající už nestačí. Zpěv bratří je čirá symfonie zkázy. Jen Bůh to může poslouchat.",
-      "text_cs": "Zavedl jsem novou metodu počítání chyb během mše. Po prvním dni musím pořídit nový arch pergamenu, stávající už nestačí. Zpěv bratří je čirá symfonie zkázy. Jen Bůh to může poslouchat.",
-      "text_en": "I introduced a new method of counting mistakes during mass. After the first day, I must acquire a new sheet of parchment; the current one is insufficient. The brothers' singing is a pure symphony of ruin. Only God can listen to it.",
-      "type": "B",
-      "icon": "🎵",
-      "source": "monastery_internal",
-      "tick": 482,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 20
-    },
-    {
-      "text": "V kupecké poště z Pisy je zaznamenáno: dne 9. května byla uzavřena pojistná smlouva na tatarskou otrokyni jménem Margherita, odeslanou z Porto Pisano zákazníkovi v Barceloně. Pojistka zní na 50 zlatých florénů a plně kryje rizika ze strany moře a pirátů. Pojistné plnění bylo výslovně vyloučeno v případě jejího útěku nebo skrytého těhotenství.",
-      "text_cs": "V kupecké poště z Pisy je zaznamenáno: dne 9. května byla uzavřena pojistná smlouva na tatarskou otrokyni jménem Margherita, odeslanou z Porto Pisano zákazníkovi v Barceloně. Pojistka zní na 50 zlatých florénů a plně kryje rizika ze strany moře a pirátů. Pojistné plnění bylo výslovně vyloučeno v případě jejího útěku nebo skrytého těhotenství.",
-      "text_en": "Recorded in the Pisa merchant post: on the 9th of May, an insurance policy was drawn up for a Tartar slave named Margherita, sent from Porto Pisano to a customer in Barcelona. The policy is for 50 gold florins and fully covers risks from the sea and pirates. Coverage was expressly excluded in the event of her flight or concealed pregnancy.",
-      "type": "C",
-      "icon": "📜",
-      "source": "distant_events",
-      "tick": 481,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 20
-    },
-    {
-      "text": "Stará kamenná studna na náměstí se nečekaně zhroutila a strhla s sebou ženu, která právě nabírala vodu. Přivolaní měšťané se ji snažili vyprostit pomocí lan, ale zborcené kameny a bahno ji uvěznily na dně. Žena se utopila dříve, než se k ní dostali záchranáři.",
-      "text_cs": "Stará kamenná studna na náměstí se nečekaně zhroutila a strhla s sebou ženu, která právě nabírala vodu. Přivolaní měšťané se ji snažili vyprostit pomocí lan, ale zborcené kameny a bahno ji uvěznily na dně. Žena se utopila dříve, než se k ní dostali záchranáři.",
-      "text_en": "An old stone well in the square unexpectedly collapsed, dragging down a woman who was just drawing water. Summoned burghers tried to extricate her using ropes, but the collapsed stones and mud trapped her at the bottom. The woman drowned before rescuers could reach her.",
-      "type": "D",
-      "icon": "🏚️",
-      "source": "local_events",
-      "tick": 481,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 20
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Z radnice: Přijel posel od krále Jiřího s listem pro olomouckou radu. Co list obsahuje, rada neprozradila. Zasedala do noci. Ráno byl purkmistr velmi tichý a objednal si víno dříve než obvykle.",
+      "text_cs": "Z radnice: Přijel posel od krále Jiřího s listem pro olomouckou radu. Co list obsahuje, rada neprozradila. Zasedala do noci. Ráno byl purkmistr velmi tichý a objednal si víno dříve než obvykle.",
+      "text_en": "From the town hall: A messenger arrived from King George with a letter for the Olomouc council. What the letter contains, the council did not reveal. They sat until midnight. In the morning the burgomaster was very quiet and ordered wine earlier than usual.",
+      "type": "C",
+      "icon": "👑",
+      "source": "local_events",
+      "tick": 490,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 23
+    },
+    {
+      "text": "Sledoval jsem bratra kuchaře, jak sype z okna drobky. Hned nato se objevil bratr sklepmistr a hledal ztracený bochník. Zapsal jsem si to do paměti. Vše souvisí se vším, jen to umět pozorovat.",
+      "text_cs": "Sledoval jsem bratra kuchaře, jak sype z okna drobky. Hned nato se objevil bratr sklepmistr a hledal ztracený bochník. Zapsal jsem si to do paměti. Vše souvisí se vším, jen to umět pozorovat.",
+      "text_en": "I watched the cook brother throwing crumbs out the window. Right after, the cellarer appeared looking for a lost loaf. I committed this to memory. Everything connects to everything else, one just has to know how to observe.",
+      "type": "A",
+      "icon": "👀",
+      "source": "monastery_internal",
+      "tick": 490,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 23
+    },
     {
       "text": "Pod hradem se konalo velkolepé klání, na které se sjelo rytířstvo z celé Moravy i Slezska. Odvážní jezdci lámali dřevce za jásotu dam a večer proběhla hlučná hostina provoněná pečeným masem a vínem. Místní trhovci si mnou ruce, neboť návštěvníci utratili spoustu peněz.",
       "text_cs": "Pod hradem se konalo velkolepé klání, na které se sjelo rytířstvo z celé Moravy i Slezska. Odvážní jezdci lámali dřevce za jásotu dam a večer proběhla hlučná hostina provoněná pečeným masem a vínem. Místní trhovci si mnou ruce, neboť návštěvníci utratili spoustu peněz.",
@@ -2220,35 +2250,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 20
-    },
-    {
-      "text": "Dnes mi spadla do polévky lžíce soli navíc. Chtěl jsem to zachránit přidáním vody, ale výsledkem byl slaný kaluž. Opat mě pochválil za vynikající očistný půstní pokrm. Jsem nedoceněný génius.",
-      "text_cs": "Dnes mi spadla do polévky lžíce soli navíc. Chtěl jsem to zachránit přidáním vody, ale výsledkem byl slaný kaluž. Opat mě pochválil za vynikající očistný půstní pokrm. Jsem nedoceněný génius.",
-      "text_en": "Today an extra spoonful of salt fell into my soup. I tried to save it by adding water, but the result was a salty puddle. The abbot praised me for an excellent cleansing Lenten dish. I am an unappreciated genius.",
-      "type": "D",
-      "icon": "🥣",
-      "source": "monastery_internal",
-      "tick": 484,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 20
-    },
-    {
-      "text": "Z fulnecké radnice: Oharek z koželužské dílny zapálil doškovou střechu a vítr oheň roznesl na další tři domy. Měšťané s vědry vody bojovali s plameny až do rána. Dvě rodiny přišly o veškerý majetek.",
-      "text_cs": "Z fulnecké radnice: Oharek z koželužské dílny zapálil doškovou střechu a vítr oheň roznesl na další tři domy. Měšťané s vědry vody bojovali s plameny až do rána. Dvě rodiny přišly o veškerý majetek.",
-      "text_en": "From the Fulnek town hall: A cinder from a tannery ignited a thatched roof, and the wind spread the fire to three more houses. Burghers with buckets of water fought the flames until morning. Two families lost all their possessions.",
-      "type": "D",
-      "icon": "🔥",
-      "source": "local_events",
-      "tick": 483,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 20
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Ze zápisků zbraslavských: Klášter jeden prý ostatky svatého svého před vojsky polními zachránil tím, že je do studny ukryl. Léta poté je teprve vynesli zpět na oltář, kameny otlučené, leč celé.",
+      "text_cs": "Ze zápisků zbraslavských: Klášter jeden prý ostatky svatého svého před vojsky polními zachránil tím, že je do studny ukryl. Léta poté je teprve vynesli zpět na oltář, kameny otlučené, leč celé.",
+      "text_en": "From the Zbraslav notes: a certain monastery is said to have saved its saint's relics from the field armies by hiding them in a well. Only years later were they brought back to the altar, the stones worn, but whole.",
+      "type": "D",
+      "icon": "📿",
+      "source": "distant_events",
+      "tick": 490,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 23
+    },
     {
       "text": "Z Pisy přišla zpráva o rozprášení tlupy žoldnéřů v Ligurech. Společník Datiniho domu Stoldo di Lorenzo ihned vyrazil do Janova, aby skoupil veškerou jejich zbroj. Jakmile bude uzavřen mír, žoldnéři prý vše rozprodají pod cenou — a kupecký dům na tom slušně vydělá.",
       "text_cs": "Z Pisy přišla zpráva o rozprášení tlupy žoldnéřů v Ligurech. Společník Datiniho domu Stoldo di Lorenzo ihned vyrazil do Janova, aby skoupil veškerou jejich zbroj. Jakmile bude uzavřen mír, žoldnéři prý vše rozprodají pod cenou — a kupecký dům na tom slušně vydělá.",
@@ -2365,23 +2382,10 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 19
-    },
-    {
-      "text": "Objednaná zbroj od platnéřů Basetamuola z Pesciny a Danestruolla z Coma konečně dorazila do Avignonu. Zboží cestovalo přes Alpy na hřbetech mezků téměř tři týdny. Cesta proběhla bez nehod a milánská ocel půjde dobře na odbyt.",
-      "text_cs": "Objednaná zbroj od platnéřů Basetamuola z Pesciny a Danestruolla z Coma konečně dorazila do Avignonu. Zboží cestovalo přes Alpy na hřbetech mezků téměř tři týdny. Cesta proběhla bez nehod a milánská ocel půjde dobře na odbyt.",
-      "text_en": "The ordered armor from the armorers Basetamuolo of Pescina and Danestruollo of Como has finally arrived in Avignon. The goods traveled across the Alps on mule-back for nearly three weeks. The journey passed without mishap, and the Milanese steel will sell well.",
-      "type": "C",
-      "icon": "🛡️",
-      "source": "distant_events",
-      "tick": 478,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 19
     }
   ],
   "church_calendar": {
-    "day_of_year": 292,
+    "day_of_year": 293,
     "season": "Zima",
     "season_icon": "❄️",
     "year": 1465,
