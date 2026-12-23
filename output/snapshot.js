@@ -38,9 +38,12 @@ const Snapshot = {
       // Celá historie vždy, ne jen dnešní dávka — nový hráč dostane vše najednou.
       unlockFlags: GameState.unlockedFlags || [],
 
-      // Svátek (GM): Scriptorium serveMass čte → vliv ×2. null = obyčejný den.
-      // Zatím čistě GM-ruční (Abbot panel) — automatický výpočet je V2, viz _calendar().
-      feast: GameState.gm.feast || null,
+      // Svátek (GM přebíjí, jinak automatický liturgický kalendář dle skutečného data):
+      // Scriptorium serveMass čte → vliv ×2, a nabízí Hostinu. null = obyčejný den.
+      feast: GameState.gm.feast || Snapshot._computeFeast(),
+
+      // Týdenní souhrn dopadu komunity Scriptoria na Chronicon (vážený poměr Lux/Umbra)
+      community_impact: GameState.lastCommunityImpact || null,
 
       // Půst (GM přebíjí, jinak automatický výpočet dle skutečného data):
       // Scriptorium calcPrice čte → ryby ×1.5, maso ×0.5. null = obyčejný den.
@@ -180,6 +183,58 @@ const Snapshot = {
     const month = Math.floor((h + l - 7 * m + 114) / 31);
     const day = ((h + l - 7 * m + 114) % 31) + 1;
     return { month, day };
+  },
+
+  // Automatické liturgické svátky (1465, olomoucká diecéze) — pevné i pohyblivé
+  // dle Velikonoc. GM override (GameState.gm.feast) má vždy přednost.
+  _computeFeast() {
+    const now   = new Date();
+    const year  = now.getFullYear();
+    const month = now.getMonth() + 1;
+    const day   = now.getDate();
+
+    const FIXED_FEASTS = {
+      "1-1":   { cs: "Obřezání Páně",                  en: "Feast of the Circumcision" },
+      "1-6":   { cs: "Zjevení Páně (Tři králové)",     en: "Epiphany" },
+      "2-2":   { cs: "Hromnice (Očišťování P. Marie)", en: "Candlemas" },
+      "3-25":  { cs: "Zvěstování Páně",                en: "Annunciation" },
+      "4-23":  { cs: "Svátek sv. Vojtěcha",            en: "Feast of St. Adalbert" },
+      "6-29":  { cs: "Svátek sv. Petra a Pavla",       en: "Feast of Sts. Peter and Paul" },
+      "7-5":   { cs: "Svátek sv. Cyrila a Metoděje",   en: "Feast of Sts. Cyril and Methodius" },
+      "8-15":  { cs: "Nanebevzetí Panny Marie",        en: "Assumption of Mary" },
+      "9-28":  { cs: "Svátek sv. Václava",             en: "Feast of St. Wenceslas" },
+      "9-29":  { cs: "Svátek sv. Michaela archanděla", en: "Michaelmas" },
+      "11-1":  { cs: "Slavnost Všech svatých",         en: "All Saints Day" },
+      "11-11": { cs: "Svátek sv. Martina",             en: "Martinmas" },
+      "12-6":  { cs: "Svátek sv. Mikuláše",            en: "Feast of St. Nicholas" },
+      "12-8":  { cs: "Početí Panny Marie",             en: "Conception of the Virgin Mary" },
+      "12-25": { cs: "Narození Páně (Boží hod)",       en: "Christmas Day" },
+      "12-26": { cs: "Svátek sv. Štěpána",             en: "Feast of St. Stephen" },
+    };
+
+    const fixed = FIXED_FEASTS[month + "-" + day];
+    if (fixed) {
+      return { active: true, name_cs: fixed.cs, name_en: fixed.en, auto: true };
+    }
+
+    const easter = Snapshot._getEaster(year);
+    const easterDate = new Date(year, easter.month - 1, easter.day);
+    const today = new Date(year, now.getMonth(), day);
+    const diffDays = Math.round((today - easterDate) / (24 * 60 * 60 * 1000));
+
+    const MOVABLE_FEASTS = {
+      0:  { cs: "Zmrtvýchvstání Páně (Velikonoce)", en: "Easter Sunday" },
+      39: { cs: "Nanebevstoupení Páně",             en: "Ascension Day" },
+      49: { cs: "Seslání Ducha svatého (Letnice)",  en: "Pentecost" },
+      60: { cs: "Slavnost Těla a Krve Páně",        en: "Corpus Christi" },
+    };
+
+    const movable = MOVABLE_FEASTS[diffDays];
+    if (movable) {
+      return { active: true, name_cs: movable.cs, name_en: movable.en, auto: true };
+    }
+
+    return null;
   },
 
   // Automatický postní den — počítáno ze SKUTEČNÉHO reálného data (ne z
@@ -614,17 +669,24 @@ const Snapshot = {
   },
 
 
-  // V2: přidat svátky, půsty, církevní kalendář
+  // Liturgický kalendář s automatickou poznámkou pro svátek / veletrh / půst
   _calendar() {
-    const t       = GameState.time;
+    const t         = GameState.time;
     const dayOfYear = (t.season * t.daysPerSeason) + t.day;
+    const activeFeast   = GameState.gm.feast || Snapshot._computeFeast();
+    const activeFast    = GameState.gm.fast  || Snapshot._computeFast();
+    const activeVeletrh = Snapshot._computeVeletrh();
+    const note = (activeVeletrh && activeVeletrh.active && activeVeletrh.name_cs)
+      || (activeFeast && activeFeast.active && activeFeast.name_cs)
+      || (activeFast && activeFast.active && activeFast.name_cs)
+      || null;
 
     return {
       day_of_year: dayOfYear,
       season:      StateHelpers.seasonName(),
       season_icon: StateHelpers.seasonIcon(),
       year:        t.year,
-      note:        null,   // V2: "Sv. Václav", "Advent", "Velikonoce" atd.
+      note:        note,
     };
   },
 
