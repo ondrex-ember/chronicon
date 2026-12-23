@@ -181,19 +181,124 @@ const GameEngine = {
         cursor.setUTCDate(cursor.getUTCDate() + 1);
         const dayKey = cursor.toISOString().slice(0, 10);
         const daySales = GuildRegisterSystem.getGuildSalesCountsForDay(dayKey);
+        let dayTotal = 0;
 
         Object.keys(GameState.guilds).forEach(guildId => {
           const gData = GameState.guilds[guildId];
           if (!gData) return;
           const unprivilegedCount = daySales[guildId] || 0;
+          dayTotal += unprivilegedCount;
           const gDelta = unprivilegedCount > 0 ? (unprivilegedCount * 4) : -1;
           gData.tension = Math.min(100, Math.max(0, (gData.tension !== undefined ? gData.tension : 20) + gDelta));
         });
 
+        GameState.lastGuildActivity = {
+          day: dayKey,
+          totalReports: dayTotal,
+          guilds: daySales,
+        };
         GameState.guildRegisterCursor = dayKey;
         guard++;
       }
     }
+
+    // Bootstrap prvního souhrnu dopadu komunity hned při prvním tiku po nasazení
+    if (!GameState.lastCommunityImpact) {
+      const reg = RegisterSystem.readYesterdayAverage();
+      const regDelta = reg ? (reg.avgUmbra - reg.avgLux) * 0.05 : 0;
+      const libMax = LibraryFondRegisterSystem.getRecentMax();
+      const libBonus = Math.min(0.05, libMax * 0.001);
+      GameState.lastCommunityImpact = GameEngine._buildCommunityImpact({
+        registrum: reg,
+        registrumTensionDelta: regDelta,
+        rescuedActors: [],
+        favorActorsCount: Object.keys(ActorFavorRegisterSystem.countDaysThisWeek()).length,
+        libraryFondMax: libMax,
+        fondBonus: libBonus,
+        guildActivity: GameState.lastGuildActivity || null,
+      });
+    }
+  },
+
+  // Sestaví čitelný souhrn týdenního dopadu hráčů Scriptoria na Chronicon.
+  // Pracuje váženým poměrem Lux/(Lux+Umbra), nikoli surovým počtem hráčů,
+  // takže funguje férově i při menší aktivní komunitě.
+  _buildCommunityImpact({
+    registrum,
+    registrumTensionDelta,
+    rescuedActors,
+    favorActorsCount,
+    libraryFondMax,
+    fondBonus,
+    guildActivity,
+  }) {
+    const avgLux = registrum ? Math.round(registrum.avgLux * 10) / 10 : null;
+    const avgUmbra = registrum ? Math.round(registrum.avgUmbra * 10) / 10 : null;
+    const totalLU = registrum ? ((registrum.avgLux || 0) + (registrum.avgUmbra || 0)) : 0;
+    const luxSharePct = totalLU > 0 ? Math.round((registrum.avgLux / totalLU) * 100) : null;
+    const roundedDelta = Math.round((registrumTensionDelta || 0) * 100) / 100;
+    const fondBonusPct = Math.round((fondBonus || 0) * 1000) / 10;
+    const guildReports = (guildActivity && guildActivity.totalReports) || 0;
+
+    const partsCs = [];
+    const partsEn = [];
+
+    if (luxSharePct !== null) {
+      if (luxSharePct >= 60) {
+        partsCs.push(`Modlitby a řád bratří (vážený podíl Lux ${luxSharePct} %) ztišily napětí v kraji (${roundedDelta >= 0 ? "+" : ""}${roundedDelta}).`);
+        partsEn.push(`The brethren's prayers and discipline (weighted Lux share ${luxSharePct}%) calmed regional tension (${roundedDelta >= 0 ? "+" : ""}${roundedDelta}).`);
+      } else if (luxSharePct <= 40) {
+        partsCs.push(`Neklid v klášteře (vážený podíl Lux jen ${luxSharePct} %) přidal kraji na napětí (${roundedDelta >= 0 ? "+" : ""}${roundedDelta}).`);
+        partsEn.push(`Unrest within the cloister (weighted Lux share only ${luxSharePct}%) added to regional tension (${roundedDelta >= 0 ? "+" : ""}${roundedDelta}).`);
+      } else {
+        partsCs.push(`Světlo a stín ve skriptoriu zůstaly v rovnováze (vážený podíl Lux ${luxSharePct} %).`);
+        partsEn.push(`Light and shadow in the scriptorium remained in balance (weighted Lux share ${luxSharePct}%).`);
+      }
+    }
+
+    if (rescuedActors && rescuedActors.length > 0) {
+      partsCs.push(`Infirmarium podrželo v nouzi: ${rescuedActors.join(", ")}.`);
+      partsEn.push(`The infirmary aided in distress: ${rescuedActors.join(", ")}.`);
+    }
+
+    if (favorActorsCount > 0) {
+      partsCs.push(`Přízeň a obchod bratří posílily ${favorActorsCount} ${favorActorsCount === 1 ? "aktéra" : (favorActorsCount < 5 ? "aktéry" : "aktérů")} kraje.`);
+      partsEn.push(`The brethren's favor and trade strengthened ${favorActorsCount} regional ${favorActorsCount === 1 ? "actor" : "actors"}.`);
+    }
+
+    if (libraryFondMax > 0) {
+      partsCs.push(`Věhlas knihovny (${libraryFondMax} svazků) přilákal učence (+${fondBonusPct} % šance návštěv).`);
+      partsEn.push(`The library's renown (${libraryFondMax} volumes) drew scholars (+${fondBonusPct}% visitor chance).`);
+    }
+
+    if (guildReports > 0) {
+      partsCs.push(`Olomoucké cechy zaznamenaly ${guildReports}× neprivilegovaný prodej (fušerství).`);
+      partsEn.push(`Olomouc guilds noted ${guildReports} unprivileged market sales.`);
+    }
+
+    const summary_cs = partsCs.length
+      ? partsCs.join(" ")
+      : "Bratři tiše konali svou práci; kraj plynul ve vyjetých kolejích.";
+    const summary_en = partsEn.length
+      ? partsEn.join(" ")
+      : "The brethren quietly kept to their duties; the region followed its steady course.";
+
+    return {
+      week: GameState.week,
+      tick: GameState.time.totalTick,
+      generated: new Date().toISOString(),
+      luxSharePct,
+      avgLux,
+      avgUmbra,
+      registrumTensionDelta: roundedDelta,
+      rescuedActors: rescuedActors || [],
+      favorActorsCount: favorActorsCount || 0,
+      libraryFondMax: libraryFondMax || 0,
+      libraryFondBonusPct: fondBonusPct,
+      guildReportsYesterday: guildReports,
+      summary_cs,
+      summary_en,
+    };
   },
 
   async syncCalendar() {
@@ -548,6 +653,7 @@ const GameEngine = {
     // žádný umělý skok na 'stable', jen brzdění cesty ke smrti.
     const rescueCounts = RescueRegisterSystem.countDaysThisWeek();
     let rescueBudget = GameState.rescueActionsLeft || 0;
+    const weekRescuedActors = [];
     actors.forEach(a => {
       if (a.status === 'mrtvy') return;
       const days = rescueCounts[a.id] || 0;
@@ -556,6 +662,7 @@ const GameEngine = {
       if (applied <= 0) return;
       a.ticksInCrisis -= applied;
       rescueBudget -= applied;
+      weekRescuedActors.push(a.label);
     });
 
     // 4b. Finální rozhodnutí o smrti — teprve TEĎ, s hodnotou ticksInCrisis
@@ -606,6 +713,7 @@ const GameEngine = {
     if (legacyVrchnostDays > 0) {
       actorFavorCounts.vrchnost = Math.max(actorFavorCounts.vrchnost || 0, legacyVrchnostDays);
     }
+    let weekFavorActorsCount = 0;
     Object.keys(actorFavorCounts).forEach(actorId => {
       const days = actorFavorCounts[actorId];
       if (days <= 0) return;
@@ -615,6 +723,7 @@ const GameEngine = {
       const wealthGain = Math.min(3, days * 0.4);
       target.mood   = Math.min(100, target.mood   + moodGain);
       target.wealth = Math.min(100, target.wealth + wealthGain);
+      weekFavorActorsCount += 1;
     });
 
     // 4a-quinter. Clientela↔Chronicon vážený vztahový report (Krok B,
@@ -662,7 +771,8 @@ const GameEngine = {
     //    pravděpodobnější žadatel (floor 5, ať i nulový vztah má šanci).
     const livingActors = actors.filter(a => a.status !== 'mrtvy');
     const poolBonus = Math.min(0.03, Math.max(0, livingActors.length - 5) * 0.005);
-    const fondBonus = Math.min(0.05, LibraryFondRegisterSystem.getRecentMax() * 0.001);
+    const weekLibraryFondMax = LibraryFondRegisterSystem.getRecentMax();
+    const fondBonus = Math.min(0.05, weekLibraryFondMax * 0.001);
     if (!GameState.lastCtenarWeek) GameState.lastCtenarWeek = 0;
     if (!GameState.lastVypujckaWeek) GameState.lastVypujckaWeek = 0;
     const droughtBonus = (lastWeek) => Math.min(0.10, Math.max(0, (GameState.week - lastWeek) - 5) * 0.01);
@@ -863,11 +973,34 @@ const GameEngine = {
     // Umbra napětí zvyšuje, Lux ho tiší. Tiché selhání, pokud soubor chybí/je poškozený —
     // stejný vzor jako GmOverride.apply().
     const registrum = RegisterSystem.readYesterdayAverage();
+    const registrumTensionDelta = registrum ? (registrum.avgUmbra - registrum.avgLux) * 0.05 : 0;
     if (registrum) {
-      tensionDelta += (registrum.avgUmbra - registrum.avgLux) * 0.05;
+      tensionDelta += registrumTensionDelta;
     }
 
     GameState.globalTension = Math.min(100, Math.max(0, GameState.globalTension + tensionDelta));
+
+    // Souhrn dopadu komunity Scriptoria za tento týden (exportováno do snapshotu)
+    GameState.lastCommunityImpact = GameEngine._buildCommunityImpact({
+      registrum,
+      registrumTensionDelta,
+      rescuedActors: weekRescuedActors,
+      favorActorsCount: weekFavorActorsCount,
+      libraryFondMax: weekLibraryFondMax,
+      fondBonus,
+      guildActivity: GameState.lastGuildActivity || null,
+    });
+    if (GameState.lastCommunityImpact && (registrum || weekRescuedActors.length || weekFavorActorsCount > 0)) {
+      GameLog.add(
+        `Stopa kláštera v kraji: ${GameState.lastCommunityImpact.summary_cs}`,
+        {
+          type: "S",
+          icon: "🕯️",
+          source: "monastery_internal",
+          text_en: `Cloister's footprint in the region: ${GameState.lastCommunityImpact.summary_en}`,
+        }
+      );
+    }
 
     // 5b. Cechovní napětí (Guild Tension) — kurzor už běží denně v syncDailyRegisters().
     // Zde v týdenní ekonomice zůstává GM modifikátor jako ruční korekce.
