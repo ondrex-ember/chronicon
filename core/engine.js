@@ -119,6 +119,9 @@ const GameEngine = {
     // velkými týdenními vyhodnoceními, které zůstávají beze změny.
     GameEngine.actorBreathTick();
 
+    // 3b. Denní registry (uvolnění vyřešených advisory + kurzor cechů 1× denně)
+    GameEngine.syncDailyRegisters();
+
     // 4. Týdenní ekonomika (Betlém model) — jednou za 28 ticků (7 dní)
     if (GameState.time.totalTick % 28 === 0) {
       GameEngine.runWeeklyEconomy();
@@ -140,10 +143,57 @@ const GameEngine = {
     const tensionPull = GameState.globalTension > 60 ? -1 : (GameState.globalTension < 30 ? 1 : 0);
     actors.forEach(a => {
       if (a.status === 'mrtvy') return;
-      const meanRevert = (60 - a.mood) * 0.08;
+      const meanRevert   = (60 - a.mood) * 0.08;
+      const wealthRevert = (55 - a.wealth) * 0.04;
       a.mood   = Math.max(0, Math.min(100, a.mood   + (Math.random() * 4 - 2) + tensionPull + meanRevert));
-      a.wealth = Math.max(0, Math.min(100, a.wealth + (Math.random() * 2 - 1)));
+      a.wealth = Math.max(0, Math.min(100, a.wealth + (Math.random() * 2 - 1) + wealthRevert));
     });
+  },
+
+  // Denní zpracování registrů, které nepotřebují čekat 7 dní na runWeeklyEconomy():
+  // 1) okamžité uvolnění vyřešených single-slot advisory
+  // 2) posun kurzoru cechovního napětí (guildRegisterCursor) za včerejšek
+  syncDailyRegisters() {
+    if (GameState.pendingStudovna && AdvisoryResolvedRegisterSystem.isResolved(GameState.pendingStudovna.id)) {
+      GameState.pendingStudovna = null;
+    }
+    if (GameState.pendingCtenar && AdvisoryResolvedRegisterSystem.isResolved(GameState.pendingCtenar.id)) {
+      GameState.pendingCtenar = null;
+    }
+    if (GameState.pendingVypujcka && AdvisoryResolvedRegisterSystem.isResolved(GameState.pendingVypujcka.id)) {
+      GameState.pendingVypujcka = null;
+    }
+
+    if (GameState.guilds) {
+      if (!GameState.guildRegisterCursor) {
+        const y = new Date();
+        y.setUTCDate(y.getUTCDate() - 2);
+        GameState.guildRegisterCursor = y.toISOString().slice(0, 10);
+      }
+
+      const yesterday = new Date();
+      yesterday.setUTCDate(yesterday.getUTCDate() - 1);
+      const yesterdayKey = yesterday.toISOString().slice(0, 10);
+
+      let cursor = new Date(GameState.guildRegisterCursor + "T00:00:00Z");
+      let guard = 0; // pojistka — max 10 dní dohnat najednou (mirror PRUNE_AFTER_DAYS)
+      while (cursor.toISOString().slice(0, 10) < yesterdayKey && guard < 10) {
+        cursor.setUTCDate(cursor.getUTCDate() + 1);
+        const dayKey = cursor.toISOString().slice(0, 10);
+        const daySales = GuildRegisterSystem.getGuildSalesCountsForDay(dayKey);
+
+        Object.keys(GameState.guilds).forEach(guildId => {
+          const gData = GameState.guilds[guildId];
+          if (!gData) return;
+          const unprivilegedCount = daySales[guildId] || 0;
+          const gDelta = unprivilegedCount > 0 ? (unprivilegedCount * 4) : -1;
+          gData.tension = Math.min(100, Math.max(0, (gData.tension !== undefined ? gData.tension : 20) + gDelta));
+        });
+
+        GameState.guildRegisterCursor = dayKey;
+        guard++;
+      }
+    }
   },
 
   async syncCalendar() {
@@ -548,33 +598,23 @@ const GameEngine = {
       if (GameState.pendingHospites.length > 10) GameState.pendingHospites.shift();
     });
 
-    // 4a-ter. Vrchnost Favor — cílená obousměrná vazba na JEDNOHO aktéra
-    // (studovna-vrchnost-mrd.md). Čtení komunitního reportu → přímé
-    // posílení mood/wealth (opačný směr než Rescue Registrum, stejná
-    // denní-dedup/týdenní-součet mechanika).
-    const favorDays = VrchnostRegisterSystem.countDaysThisWeek();
-    if (favorDays > 0) {
-      const vrchnost = actors.find(a => a.id === 'vrchnost');
-      if (vrchnost && vrchnost.status !== 'mrtvy') {
-        vrchnost.mood   = Math.min(100, vrchnost.mood   + favorDays * 2);
-        vrchnost.wealth = Math.min(100, vrchnost.wealth + favorDays * 1);
-      }
+    // 4a-ter + 4a-quater. Sjednocený Actor Favor (vč. legacy vrchnost_register bez dvojího sčítání).
+    // Stropovaný bonus (max +6 mood / +3 wealth za týden), aby přízeň komunity pomáhala,
+    // ale nezabetonovala všechny aktéry trvale na 100 % wealth bez krizí.
+    const legacyVrchnostDays = VrchnostRegisterSystem.countDaysThisWeek();
+    const actorFavorCounts   = ActorFavorRegisterSystem.countDaysThisWeek();
+    if (legacyVrchnostDays > 0) {
+      actorFavorCounts.vrchnost = Math.max(actorFavorCounts.vrchnost || 0, legacyVrchnostDays);
     }
-
-    // 4a-quater. Actor Favor (generický) — stejný vzor jako Vrchnost Favor
-    // výš, ale pro libovolný aktéra reportovaný z api/actor-favor-report.js.
-    // Dnes jediný zdroj: Scriptorium serveMass() → actorId 'klaster' — dělá
-    // z "Klášter" v CHRONICONu mechanickou, ne jen vyprávěcí, zprávu o
-    // komunitě hráčů. Přidání dalšího cíleného aktéra = jen nová volání na
-    // Scriptorium straně, tenhle blok se nemění.
-    const actorFavorCounts = ActorFavorRegisterSystem.countDaysThisWeek();
     Object.keys(actorFavorCounts).forEach(actorId => {
       const days = actorFavorCounts[actorId];
       if (days <= 0) return;
       const target = actors.find(a => a.id === actorId);
       if (!target || target.status === 'mrtvy') return;
-      target.mood   = Math.min(100, target.mood   + days * 2);
-      target.wealth = Math.min(100, target.wealth + days * 1);
+      const moodGain   = Math.min(6, days * 0.8);
+      const wealthGain = Math.min(3, days * 0.4);
+      target.mood   = Math.min(100, target.mood   + moodGain);
+      target.wealth = Math.min(100, target.wealth + wealthGain);
     });
 
     // 4a-quinter. Clientela↔Chronicon vážený vztahový report (Krok B,
@@ -829,44 +869,9 @@ const GameEngine = {
 
     GameState.globalTension = Math.min(100, Math.max(0, GameState.globalTension + tensionDelta));
 
-    // 5b. Cechovní napětí (Guild Tension) — kurzorové zpracování, KAŽDÝ DEN
-    // JEDNOU (oprava v0.6 bod 1 — dřív se celé 7denní okno přičítalo znovu
-    // při každém ze 4 ticků/den, tension vylítla na strop ze dvou prodejů).
-    // GM modifikátor zůstává jako okamžitá ruční korekce každý tick
-    // (mirror chování tension_modifier u globálního napětí výš).
+    // 5b. Cechovní napětí (Guild Tension) — kurzor už běží denně v syncDailyRegisters().
+    // Zde v týdenní ekonomice zůstává GM modifikátor jako ruční korekce.
     if (GameState.guilds) {
-      if (!GameState.guildRegisterCursor) {
-        // První běh — kurzor je "poslední zpracovaný den". Nastav na
-        // předevčírem, ať smyčka níž na prvním běhu správně zpracuje
-        // včerejšek (ne starší historii zpětně).
-        const y = new Date();
-        y.setUTCDate(y.getUTCDate() - 2);
-        GameState.guildRegisterCursor = y.toISOString().slice(0, 10);
-      }
-
-      const yesterday = new Date();
-      yesterday.setUTCDate(yesterday.getUTCDate() - 1);
-      const yesterdayKey = yesterday.toISOString().slice(0, 10);
-
-      let cursor = new Date(GameState.guildRegisterCursor + 'T00:00:00Z');
-      let guard = 0; // pojistka — max 10 dní dohnat najednou (mirror PRUNE_AFTER_DAYS)
-      while (cursor.toISOString().slice(0, 10) < yesterdayKey && guard < 10) {
-        cursor.setUTCDate(cursor.getUTCDate() + 1);
-        const dayKey = cursor.toISOString().slice(0, 10);
-        const daySales = GuildRegisterSystem.getGuildSalesCountsForDay(dayKey);
-
-        Object.keys(GameState.guilds).forEach(guildId => {
-          const gData = GameState.guilds[guildId];
-          if (!gData) return;
-          const unprivilegedCount = daySales[guildId] || 0;
-          const gDelta = unprivilegedCount > 0 ? (unprivilegedCount * 4) : -1;
-          gData.tension = Math.min(100, Math.max(0, (gData.tension !== undefined ? gData.tension : 20) + gDelta));
-        });
-
-        GameState.guildRegisterCursor = dayKey;
-        guard++;
-      }
-
       const gmGuildTensionMod = (GameState.gm && GameState.gm.guild_tension_modifier) || 0;
       if (gmGuildTensionMod) {
         Object.keys(GameState.guilds).forEach(guildId => {
