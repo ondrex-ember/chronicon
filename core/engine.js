@@ -904,14 +904,14 @@ const GameEngine = {
     // opat-nastupnictvi-mrd (15.8.2026) — nástupce i strukturovaně
     // (abbotId/abbotName na aktérovi), ne jen text v Kronice. gm.abbot_name
     // se drží synchronizované s realitou.
-    // opat-nastupnictvi-mrd (15.8.2026, revize) — rozšířeno o Havla a
+    // opat-nastupnictvi-mrd (15.8.2026, revize) — rozšířeno o Zachariáše a
     // Bohuslava. abbotUsedIds brání opakovanému zvolení téhož bratra;
     // při vyčerpání poolu žádný jmenovaný nástupce (Scriptorium má na
     // chybějící abbotId tichý guard), jen info do Kroniky.
     const KLASTER_SUCCESSORS = [
-      { id: 'prokop', name: 'Prokop' },
+      { id: 'pribik', name: 'Přibík' },
       { id: 'metodej', name: 'Metoděj' },
-      { id: 'havel', name: 'Havel' },
+      { id: 'zacharias', name: 'Zachariáš' },
       { id: 'bohuslav', name: 'Bohuslav' },
     ];
     if (!GameState.abbotUsedIds) GameState.abbotUsedIds = [];
