@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-23T21:09:47.419Z",
-  "valid_until": "2026-12-30T21:09:47.419Z",
+  "generated": "2026-12-24T02:19:09.448Z",
+  "valid_until": "2026-12-31T02:19:09.448Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -16,11 +16,23 @@
     "guilds_noticed"
   ],
   "feast": null,
-  "fast": {
-    "active": true,
-    "name_cs": "Postní středa",
-    "name_en": "Fasting Wednesday"
+  "community_impact": {
+    "week": 17,
+    "tick": 493,
+    "generated": "2026-12-24T02:19:09.366Z",
+    "luxSharePct": 96,
+    "avgLux": 12,
+    "avgUmbra": 0.5,
+    "registrumTensionDelta": -0.57,
+    "rescuedActors": [],
+    "favorActorsCount": 12,
+    "libraryFondMax": 79,
+    "libraryFondBonusPct": 5,
+    "guildReportsYesterday": 0,
+    "summary_cs": "Modlitby a řád bratří (vážený podíl Lux 96 %) ztišily napětí v kraji (-0.57). Přízeň a obchod bratří posílily 12 aktérů kraje. Věhlas knihovny (79 svazků) přilákal učence (+5 % šance návštěv).",
+    "summary_en": "The brethren's prayers and discipline (weighted Lux share 96%) calmed regional tension (-0.57). The brethren's favor and trade strengthened 12 regional actors. The library's renown (79 volumes) drew scholars (+5% visitor chance)."
   },
+  "fast": null,
   "guilds": {
     "mlynarsky": {
       "label": "Mlynářský cech",
@@ -73,9 +85,9 @@
     "desc": "Neočekávaná obleva. Dřevo vydrží déle.",
     "name_en": "Thaw",
     "desc_en": "An unexpected thaw. The firewood lasts longer.",
-    "tempC": 4,
-    "windKmH": 8,
-    "rainMm": 0,
+    "tempC": 5,
+    "windKmH": 16,
+    "rainMm": 0.3,
     "season": 3,
     "modifier_grain": 1,
     "modifier_wood": 1
@@ -86,10 +98,10 @@
     "season_name": "Zima",
     "season_name_en": "Winter",
     "season_icon": "❄️",
-    "day": 23,
-    "total_tick": 492,
-    "date_string": "❄️ Zima, Léta Páně 1465, den 23",
-    "date_string_en": "❄️ Winter, Anno Domini 1465, day 23"
+    "day": 24,
+    "total_tick": 493,
+    "date_string": "❄️ Zima, Léta Páně 1465, den 24",
+    "date_string_en": "❄️ Winter, Anno Domini 1465, day 24"
   },
   "actors": [
     {
@@ -99,7 +111,7 @@
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
       "wealth": 56,
-      "mood": 65,
+      "mood": 67,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -122,8 +134,8 @@
       "label_en": "The Miller",
       "profession": "Mlynář",
       "profession_en": "Miller",
-      "wealth": 97,
-      "mood": 72,
+      "wealth": 95,
+      "mood": 73,
       "stores": 2,
       "status": "stable",
       "relations": {
@@ -146,8 +158,8 @@
       "label_en": "The Blacksmith",
       "profession": "Kovář",
       "profession_en": "Blacksmith",
-      "wealth": 93,
-      "mood": 75,
+      "wealth": 91,
+      "mood": 74,
       "stores": 3,
       "status": "prosperujici",
       "relations": {
@@ -170,7 +182,7 @@
       "label_en": "The Charcoal Burner",
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
-      "wealth": 93,
+      "wealth": 92,
       "mood": 71,
       "stores": 0,
       "status": "stable",
@@ -194,8 +206,8 @@
       "label_en": "The Raftsman",
       "profession": "Vorař",
       "profession_en": "Raftsman",
-      "wealth": 90,
-      "mood": 67,
+      "wealth": 88,
+      "mood": 68,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -218,8 +230,8 @@
       "label_en": "The Pondkeeper",
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
-      "wealth": 97,
-      "mood": 70,
+      "wealth": 95,
+      "mood": 69,
       "stores": 2,
       "status": "stable",
       "relations": {
@@ -242,7 +254,7 @@
       "label_en": "The Ferryman",
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
-      "wealth": 96,
+      "wealth": 94,
       "mood": 67,
       "stores": 1,
       "status": "stable",
@@ -266,7 +278,7 @@
       "label_en": "The Shepherd",
       "profession": "Valach",
       "profession_en": "Shepherd",
-      "wealth": 94,
+      "wealth": 92,
       "mood": 71,
       "stores": 0,
       "status": "stable",
@@ -290,8 +302,8 @@
       "label_en": "The Abbot",
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
-      "wealth": 93,
-      "mood": 77,
+      "wealth": 92,
+      "mood": 76,
       "stores": 3,
       "status": "prosperujici",
       "relations": {
@@ -314,7 +326,7 @@
       "label_en": "The Beekeeper",
       "profession": "Včelař",
       "profession_en": "Beekeeper",
-      "wealth": 90,
+      "wealth": 88,
       "mood": 63,
       "stores": 0,
       "status": "stable",
@@ -338,8 +350,8 @@
       "label_en": "The Glassmaker",
       "profession": "Sklář",
       "profession_en": "Glassmaker",
-      "wealth": 93,
-      "mood": 72,
+      "wealth": 92,
+      "mood": 73,
       "stores": 1,
       "status": "stable",
       "itemStock": {
@@ -370,8 +382,8 @@
       "label_en": "The Bellfounder",
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
-      "wealth": 97,
-      "mood": 79,
+      "wealth": 95,
+      "mood": 77,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -1860,6 +1872,32 @@
   ],
   "chronicle": [
     {
+      "text": "Objednaná zbroj od platnéřů Basetamuola z Pesciny a Danestruolla z Coma konečně dorazila do Avignonu. Zboží cestovalo přes Alpy na hřbetech mezků téměř tři týdny. Cesta proběhla bez nehod a milánská ocel půjde dobře na odbyt.",
+      "text_cs": "Objednaná zbroj od platnéřů Basetamuola z Pesciny a Danestruolla z Coma konečně dorazila do Avignonu. Zboží cestovalo přes Alpy na hřbetech mezků téměř tři týdny. Cesta proběhla bez nehod a milánská ocel půjde dobře na odbyt.",
+      "text_en": "The ordered armor from the armorers Basetamuolo of Pescina and Danestruollo of Como has finally arrived in Avignon. The goods traveled across the Alps on mule-back for nearly three weeks. The journey passed without mishap, and the Milanese steel will sell well.",
+      "type": "C",
+      "icon": "🛡️",
+      "source": "distant_events",
+      "tick": 493,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 24
+    },
+    {
+      "text": "Z Bystřice: Valach přehnal stádo přes pole sedláka Matoušů a pošlapal ozim. Sedlák žádá náhradu. Valach říká, že se stádo utrhlo samo. Spor řeší rychtář, který je valachův švagr.",
+      "text_cs": "Z Bystřice: Valach přehnal stádo přes pole sedláka Matoušů a pošlapal ozim. Sedlák žádá náhradu. Valach říká, že se stádo utrhlo samo. Spor řeší rychtář, který je valachův švagr.",
+      "text_en": "From Bystřice: A wallachian shepherd drove his flock across the Matouš family's field and trampled the winter crops. The farmer demands compensation. The shepherd says the flock broke loose on its own. The dispute is being settled by the alderman, who is the shepherd's brother-in-law.",
+      "type": "A",
+      "icon": "🐑",
+      "source": "local_events",
+      "tick": 493,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 24
+    },
+    {
       "text": "Ze zápisků zbraslavských: Stařec jeden varoval, že páni po válkách zchudlí prý budou jednou na poddaných svých vymáhat víc, než zvykem bývalo, a svobodu jejich krátiti. Mladí se tomu smáli.",
       "text_cs": "Ze zápisků zbraslavských: Stařec jeden varoval, že páni po válkách zchudlí prý budou jednou na poddaných svých vymáhat víc, než zvykem bývalo, a svobodu jejich krátiti. Mladí se tomu smáli.",
       "text_en": "From the Zbraslav notes: a certain old man warned that lords, impoverished after the wars, shall one day demand more of their subjects than was custom, and curtail their freedom. The young laughed at this.",
@@ -2092,35 +2130,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 21
-    },
-    {
-      "text": "Léta tisíc CCCX Jan, hrabie lucemburský, přijat jest do země české za král. A téhož léta pojal jest Alžbětu, kněžnu českú.",
-      "text_cs": "Léta tisíc CCCX Jan, hrabie lucemburský, přijat jest do země české za král. A téhož léta pojal jest Alžbětu, kněžnu českú.",
-      "text_en": "In 1310 John, Count of Luxembourg, was received as king of Bohemia; that year he wed Elizabeth, princess of Bohemia.",
-      "type": "C",
-      "icon": "📜",
-      "source": "distant_events",
-      "tick": 484,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 20
-    },
-    {
-      "text": "Z Bruntálu hlásí: Mezi panskými koňmi propukla záhadná nemoc, po které zvířata slepnou a padají v křečích. Místní kovář podezřívá ze zákeřné otravy potulné šarlatány, kteří nedávno projeli městem.",
-      "text_cs": "Z Bruntálu hlásí: Mezi panskými koňmi propukla záhadná nemoc, po které zvířata slepnou a padají v křečích. Místní kovář podezřívá ze zákeřné otravy potulné šarlatány, kteří nedávno projeli městem.",
-      "text_en": "Reports from Bruntál: A mysterious illness has broken out among the lord's horses, causing the animals to go blind and fall in spasms. The local blacksmith suspects deliberate poisoning by wandering charlatans who recently passed through the town.",
-      "type": "D",
-      "icon": "🐎",
-      "source": "local_events",
-      "tick": 484,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 20
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Z Bystřice: Valach přehnal stádo přes pole sedláka Matoušů a pošlapal ozim. Sedlák žádá náhradu. Valach říká, že se stádo utrhlo samo. Spor řeší rychtář, který je valachův švagr.",
+      "text_cs": "Z Bystřice: Valach přehnal stádo přes pole sedláka Matoušů a pošlapal ozim. Sedlák žádá náhradu. Valach říká, že se stádo utrhlo samo. Spor řeší rychtář, který je valachův švagr.",
+      "text_en": "From Bystřice: A wallachian shepherd drove his flock across the Matouš family's field and trampled the winter crops. The farmer demands compensation. The shepherd says the flock broke loose on its own. The dispute is being settled by the alderman, who is the shepherd's brother-in-law.",
+      "type": "A",
+      "icon": "🐑",
+      "source": "local_events",
+      "tick": 493,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 24
+    },
     {
       "text": "Počítal jsem prázdné sudy a jeden přebývá. Třikrát jsem prošel celý sklep, a stále jich je 43 místo 42. Někdo musel tajně přinést sud do sklepa. Svět se zbláznil, nebo já ztrácím rozum z kuchmistrova jídla.",
       "text_cs": "Počítal jsem prázdné sudy a jeden přebývá. Třikrát jsem prošel celý sklep, a stále jich je 43 místo 42. Někdo musel tajně přinést sud do sklepa. Svět se zbláznil, nebo já ztrácím rozum z kuchmistrova jídla.",
@@ -2237,22 +2262,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 22
-    },
-    {
-      "text": "Ze zápisků farního kněze: Sousedka Dorota porodila dvojčata, obě holky. Manžel byl zklamaný, ale víno ho rychle rozveselilo. Zahrada prospívá. Sluha od Novotných ukradl slaninu a byl přistižen na místě činu.",
-      "text_cs": "Ze zápisků farního kněze: Sousedka Dorota porodila dvojčata, obě holky. Manžel byl zklamaný, ale víno ho rychle rozveselilo. Zahrada prospívá. Sluha od Novotných ukradl slaninu a byl přistižen na místě činu.",
-      "text_en": "From the parish priest's notes: Neighbor Dorota gave birth to twins, both girls. The husband was disappointed, but wine soon cheered him up. The garden is doing well. The servant from the Novotný household stole bacon and was caught in the act.",
-      "type": "A",
-      "icon": "🔔",
-      "source": "local_events",
-      "tick": 487,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 21
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Objednaná zbroj od platnéřů Basetamuola z Pesciny a Danestruolla z Coma konečně dorazila do Avignonu. Zboží cestovalo přes Alpy na hřbetech mezků téměř tři týdny. Cesta proběhla bez nehod a milánská ocel půjde dobře na odbyt.",
+      "text_cs": "Objednaná zbroj od platnéřů Basetamuola z Pesciny a Danestruolla z Coma konečně dorazila do Avignonu. Zboží cestovalo přes Alpy na hřbetech mezků téměř tři týdny. Cesta proběhla bez nehod a milánská ocel půjde dobře na odbyt.",
+      "text_en": "The ordered armor from the armorers Basetamuolo of Pescina and Danestruollo of Como has finally arrived in Avignon. The goods traveled across the Alps on mule-back for nearly three weeks. The journey passed without mishap, and the Milanese steel will sell well.",
+      "type": "C",
+      "icon": "🛡️",
+      "source": "distant_events",
+      "tick": 493,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 24
+    },
     {
       "text": "Ze zápisků zbraslavských: Stařec jeden varoval, že páni po válkách zchudlí prý budou jednou na poddaných svých vymáhat víc, než zvykem bývalo, a svobodu jejich krátiti. Mladí se tomu smáli.",
       "text_cs": "Ze zápisků zbraslavských: Stařec jeden varoval, že páni po válkách zchudlí prý budou jednou na poddaných svých vymáhat víc, než zvykem bývalo, a svobodu jejich krátiti. Mladí se tomu smáli.",
@@ -2369,23 +2394,10 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 20
-    },
-    {
-      "text": "V kupecké poště z Pisy je zaznamenáno: dne 9. května byla uzavřena pojistná smlouva na tatarskou otrokyni jménem Margherita, odeslanou z Porto Pisano zákazníkovi v Barceloně. Pojistka zní na 50 zlatých florénů a plně kryje rizika ze strany moře a pirátů. Pojistné plnění bylo výslovně vyloučeno v případě jejího útěku nebo skrytého těhotenství.",
-      "text_cs": "V kupecké poště z Pisy je zaznamenáno: dne 9. května byla uzavřena pojistná smlouva na tatarskou otrokyni jménem Margherita, odeslanou z Porto Pisano zákazníkovi v Barceloně. Pojistka zní na 50 zlatých florénů a plně kryje rizika ze strany moře a pirátů. Pojistné plnění bylo výslovně vyloučeno v případě jejího útěku nebo skrytého těhotenství.",
-      "text_en": "Recorded in the Pisa merchant post: on the 9th of May, an insurance policy was drawn up for a Tartar slave named Margherita, sent from Porto Pisano to a customer in Barcelona. The policy is for 50 gold florins and fully covers risks from the sea and pirates. Coverage was expressly excluded in the event of her flight or concealed pregnancy.",
-      "type": "C",
-      "icon": "📜",
-      "source": "distant_events",
-      "tick": 481,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 20
     }
   ],
   "church_calendar": {
-    "day_of_year": 293,
+    "day_of_year": 294,
     "season": "Zima",
     "season_icon": "❄️",
     "year": 1465,
