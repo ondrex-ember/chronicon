@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-24T21:10:46.602Z",
-  "valid_until": "2026-12-31T21:10:46.602Z",
+  "generated": "2026-12-25T02:17:05.269Z",
+  "valid_until": "2027-01-01T02:17:05.269Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -15,7 +15,12 @@
     "porta_offer",
     "guilds_noticed"
   ],
-  "feast": null,
+  "feast": {
+    "active": true,
+    "name_cs": "Narození Páně (Boží hod)",
+    "name_en": "Christmas Day",
+    "auto": true
+  },
   "community_impact": {
     "week": 17,
     "tick": 493,
@@ -32,7 +37,11 @@
     "summary_cs": "Modlitby a řád bratří (vážený podíl Lux 96 %) ztišily napětí v kraji (-0.57). Přízeň a obchod bratří posílily 12 aktérů kraje. Věhlas knihovny (79 svazků) přilákal učence (+5 % šance návštěv).",
     "summary_en": "The brethren's prayers and discipline (weighted Lux share 96%) calmed regional tension (-0.57). The brethren's favor and trade strengthened 12 regional actors. The library's renown (79 volumes) drew scholars (+5% visitor chance)."
   },
-  "fast": null,
+  "fast": {
+    "active": true,
+    "name_cs": "Postní pátek",
+    "name_en": "Fasting Friday"
+  },
   "guilds": {
     "mlynarsky": {
       "label": "Mlynářský cech",
@@ -85,8 +94,8 @@
     "desc": "Neočekávaná obleva. Dřevo vydrží déle.",
     "name_en": "Thaw",
     "desc_en": "An unexpected thaw. The firewood lasts longer.",
-    "tempC": 6,
-    "windKmH": 9,
+    "tempC": 7,
+    "windKmH": 8,
     "rainMm": 0,
     "season": 3,
     "modifier_grain": 1,
@@ -98,10 +107,10 @@
     "season_name": "Zima",
     "season_name_en": "Winter",
     "season_icon": "❄️",
-    "day": 24,
-    "total_tick": 495,
-    "date_string": "❄️ Zima, Léta Páně 1465, den 24",
-    "date_string_en": "❄️ Winter, Anno Domini 1465, day 24"
+    "day": 25,
+    "total_tick": 496,
+    "date_string": "❄️ Zima, Léta Páně 1465, den 25",
+    "date_string_en": "❄️ Winter, Anno Domini 1465, day 25"
   },
   "actors": [
     {
@@ -110,7 +119,7 @@
       "label_en": "The Lordship",
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
-      "wealth": 56,
+      "wealth": 57,
       "mood": 66,
       "stores": 0,
       "status": "stable",
@@ -134,8 +143,8 @@
       "label_en": "The Miller",
       "profession": "Mlynář",
       "profession_en": "Miller",
-      "wealth": 91,
-      "mood": 77,
+      "wealth": 89,
+      "mood": 78,
       "stores": 2,
       "status": "stable",
       "relations": {
@@ -158,8 +167,8 @@
       "label_en": "The Blacksmith",
       "profession": "Kovář",
       "profession_en": "Blacksmith",
-      "wealth": 88,
-      "mood": 70,
+      "wealth": 87,
+      "mood": 72,
       "stores": 3,
       "status": "prosperujici",
       "relations": {
@@ -182,8 +191,8 @@
       "label_en": "The Charcoal Burner",
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
-      "wealth": 90,
-      "mood": 70,
+      "wealth": 89,
+      "mood": 71,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -207,7 +216,7 @@
       "profession": "Vorař",
       "profession_en": "Raftsman",
       "wealth": 85,
-      "mood": 71,
+      "mood": 70,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -230,8 +239,8 @@
       "label_en": "The Pondkeeper",
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
-      "wealth": 91,
-      "mood": 71,
+      "wealth": 89,
+      "mood": 73,
       "stores": 2,
       "status": "stable",
       "relations": {
@@ -254,7 +263,7 @@
       "label_en": "The Ferryman",
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
-      "wealth": 92,
+      "wealth": 90,
       "mood": 70,
       "stores": 1,
       "status": "stable",
@@ -278,7 +287,7 @@
       "label_en": "The Shepherd",
       "profession": "Valach",
       "profession_en": "Shepherd",
-      "wealth": 89,
+      "wealth": 87,
       "mood": 71,
       "stores": 0,
       "status": "stable",
@@ -303,7 +312,7 @@
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
       "wealth": 90,
-      "mood": 74,
+      "mood": 73,
       "stores": 3,
       "status": "prosperujici",
       "relations": {
@@ -326,8 +335,8 @@
       "label_en": "The Beekeeper",
       "profession": "Včelař",
       "profession_en": "Beekeeper",
-      "wealth": 85,
-      "mood": 66,
+      "wealth": 84,
+      "mood": 68,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -351,7 +360,7 @@
       "profession": "Sklář",
       "profession_en": "Glassmaker",
       "wealth": 88,
-      "mood": 72,
+      "mood": 71,
       "stores": 1,
       "status": "stable",
       "itemStock": {
@@ -382,8 +391,8 @@
       "label_en": "The Bellfounder",
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
-      "wealth": 94,
-      "mood": 74,
+      "wealth": 92,
+      "mood": 73,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -1872,6 +1881,45 @@
   ],
   "chronicle": [
     {
+      "text": "Ze zápisků zbraslavských: Klášter nedaleký, vypálený za válek husitských, opat nyní obnovuje, kámen po kameni. Bratři z okolních domů posílají, co mohou postrádati. Paměť zkázy se pomalu zazdívá.",
+      "text_cs": "Ze zápisků zbraslavských: Klášter nedaleký, vypálený za válek husitských, opat nyní obnovuje, kámen po kameni. Bratři z okolních domů posílají, co mohou postrádati. Paměť zkázy se pomalu zazdívá.",
+      "text_en": "From the Zbraslav notes: a nearby monastery, burned in the Hussite wars, the abbot now rebuildeth, stone by stone. Brothers from neighbouring houses send what they can spare. The memory of ruin is slowly walled over.",
+      "type": "C",
+      "icon": "🗿",
+      "source": "distant_events",
+      "tick": 496,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 25
+    },
+    {
+      "text": "Z jihu přijelo nádherně oděné poselstvo krále Matyáše Korvína vyjednávat o podpoře katolických pánů. Město hosty uvítalo otevřenými sklepy a bohatou hostinou na náměstí. Konšelé věří, že spojenectví zajistí klidné obchodní cesty směrem do Vídně a Uher.",
+      "text_cs": "Z jihu přijelo nádherně oděné poselstvo krále Matyáše Korvína vyjednávat o podpoře katolických pánů. Město hosty uvítalo otevřenými sklepy a bohatou hostinou na náměstí. Konšelé věří, že spojenectví zajistí klidné obchodní cesty směrem do Vídně a Uher.",
+      "text_en": "A magnificently dressed embassy from King Matthias Corvinus arrived from the south to negotiate support from Catholic lords. The town welcomed the guests with open cellars and a rich feast in the square. Aldermen believe the alliance will ensure peaceful trade routes toward Vienna and Hungary.",
+      "type": "C",
+      "icon": "🤝",
+      "source": "local_events",
+      "tick": 496,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 25
+    },
+    {
+      "text": "Sklepmistr mi odmítl vydat koření na zítřejší omáčku s tvrzením, že pravá zbožnost nevyžaduje pepř. Podal jsem tedy bratrům k večeři vařený tuřín bez chuti. Uvidíme, jak silná je sklepmistrova víra zítra.",
+      "text_cs": "Sklepmistr mi odmítl vydat koření na zítřejší omáčku s tvrzením, že pravá zbožnost nevyžaduje pepř. Podal jsem tedy bratrům k večeři vařený tuřín bez chuti. Uvidíme, jak silná je sklepmistrova víra zítra.",
+      "text_en": "The cellarer refused to give me spices for tomorrow's sauce, claiming true piety does not require pepper. I therefore served the brothers boiled tasteless turnips for dinner. Let us see how strong the cellarer's faith is tomorrow.",
+      "type": "B",
+      "icon": "🍲",
+      "source": "monastery_internal",
+      "tick": 496,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 25
+    },
+    {
       "text": "Ze staročeských letopisů: Z téhož tažení: Páni Zelenohorské ligy prý ztratili korouhev pana z Pernštejna i většinu urozených zbrojnošů z jihomoravských statků. Říká se, že velitel ligy uprchl na koni tak rychle, že zanechal stan i pokladnici. Takové zprávy potěší každého věrného poddaného krále Jiřího.",
       "text_cs": "Ze staročeských letopisů: Z téhož tažení: Páni Zelenohorské ligy prý ztratili korouhev pana z Pernštejna i většinu urozených zbrojnošů z jihomoravských statků. Říká se, že velitel ligy uprchl na koni tak rychle, že zanechal stan i pokladnici. Takové zprávy potěší každého věrného poddaného krále Jiřího.",
       "text_en": "From the Old Czech Chronicles: From the same campaign: The lords of the League of Zelená Hora reportedly lost the banner of Lord of Pernštejn and most of the noble squires from the south Moravian estates. It is said that the league's commander fled on horseback so swiftly that he left behind his tent and treasury. Such news will gladden every loyal subject of King George.",
@@ -2091,48 +2139,35 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 22
-    },
-    {
-      "text": "Dnešní Gloria byla katastrofou. Varhaník přidal ozdobu tam, kde měla být prostá pauza. Bratři ztratili rytmus a sbor se rozpadl na tři nezávislé skupiny. Do deníku varhaníka kreslím velký křížek.",
-      "text_cs": "Dnešní Gloria byla katastrofou. Varhaník přidal ozdobu tam, kde měla být prostá pauza. Bratři ztratili rytmus a sbor se rozpadl na tři nezávislé skupiny. Do deníku varhaníka kreslím velký křížek.",
-      "text_en": "Today's Gloria was a disaster. The organist added an ornament where there should have been a simple pause. The brothers lost their rhythm, and the choir split into three independent groups. I draw a large cross in the organist's diary.",
-      "type": "B",
-      "icon": "🎼",
-      "source": "monastery_internal",
-      "tick": 489,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 22
-    },
-    {
-      "text": "Z Pisy přišla zpráva o rozprášení tlupy žoldnéřů v Ligurech. Společník Datiniho domu Stoldo di Lorenzo ihned vyrazil do Janova, aby skoupil veškerou jejich zbroj. Jakmile bude uzavřen mír, žoldnéři prý vše rozprodají pod cenou — a kupecký dům na tom slušně vydělá.",
-      "text_cs": "Z Pisy přišla zpráva o rozprášení tlupy žoldnéřů v Ligurech. Společník Datiniho domu Stoldo di Lorenzo ihned vyrazil do Janova, aby skoupil veškerou jejich zbroj. Jakmile bude uzavřen mír, žoldnéři prý vše rozprodají pod cenou — a kupecký dům na tom slušně vydělá.",
-      "text_en": "News reached Pisa of the routing of a company of free lances in Liguria. Stoldo di Lorenzo, a partner of the Datini house, hastened to Genoa at once to buy up all their armor. Once peace is made, the mercenaries are expected to sell everything below cost — and the trading house stands to profit handsomely.",
-      "type": "E",
-      "icon": "⚔️",
-      "source": "distant_events",
-      "tick": 488,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 22
-    },
-    {
-      "text": "Ve slezské Vratislavi byla za přítomnosti papežských legátů slavnostně vyhlášena křížová výprava proti kacířskému českému králi. Do Slezska se prý již stahují dobrodruzi a žoldnéři z okolních zemí, lákaní vidinou kořisti. Katolická opozice doufá, že tato svatá válka brzy dorazí i na Moravu.",
-      "text_cs": "Ve slezské Vratislavi byla za přítomnosti papežských legátů slavnostně vyhlášena křížová výprava proti kacířskému českému králi. Do Slezska se prý již stahují dobrodruzi a žoldnéři z okolních zemí, lákaní vidinou kořisti. Katolická opozice doufá, že tato svatá válka brzy dorazí i na Moravu.",
-      "text_en": "A crusade against the heretical Czech king was solemnly declared in Silesian Wrocław in the presence of papal legates. Adventurers and mercenaries from surrounding countries are reportedly already flocking to Silesia, lured by the prospect of loot. The Catholic opposition hopes this holy war will soon reach Moravia as well.",
-      "type": "B",
-      "icon": "✝️",
-      "source": "local_events",
-      "tick": 488,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 22
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Z jihu přijelo nádherně oděné poselstvo krále Matyáše Korvína vyjednávat o podpoře katolických pánů. Město hosty uvítalo otevřenými sklepy a bohatou hostinou na náměstí. Konšelé věří, že spojenectví zajistí klidné obchodní cesty směrem do Vídně a Uher.",
+      "text_cs": "Z jihu přijelo nádherně oděné poselstvo krále Matyáše Korvína vyjednávat o podpoře katolických pánů. Město hosty uvítalo otevřenými sklepy a bohatou hostinou na náměstí. Konšelé věří, že spojenectví zajistí klidné obchodní cesty směrem do Vídně a Uher.",
+      "text_en": "A magnificently dressed embassy from King Matthias Corvinus arrived from the south to negotiate support from Catholic lords. The town welcomed the guests with open cellars and a rich feast in the square. Aldermen believe the alliance will ensure peaceful trade routes toward Vienna and Hungary.",
+      "type": "C",
+      "icon": "🤝",
+      "source": "local_events",
+      "tick": 496,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 25
+    },
+    {
+      "text": "Sklepmistr mi odmítl vydat koření na zítřejší omáčku s tvrzením, že pravá zbožnost nevyžaduje pepř. Podal jsem tedy bratrům k večeři vařený tuřín bez chuti. Uvidíme, jak silná je sklepmistrova víra zítra.",
+      "text_cs": "Sklepmistr mi odmítl vydat koření na zítřejší omáčku s tvrzením, že pravá zbožnost nevyžaduje pepř. Podal jsem tedy bratrům k večeři vařený tuřín bez chuti. Uvidíme, jak silná je sklepmistrova víra zítra.",
+      "text_en": "The cellarer refused to give me spices for tomorrow's sauce, claiming true piety does not require pepper. I therefore served the brothers boiled tasteless turnips for dinner. Let us see how strong the cellarer's faith is tomorrow.",
+      "type": "B",
+      "icon": "🍲",
+      "source": "monastery_internal",
+      "tick": 496,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 25
+    },
     {
       "text": "Z Bruntálu hlásí: Oddíl najatých žoldnéřů už třetí měsíc nedostal žold a hrozí, že začne plenit panská sídla v okolí. Městská stráž zesílila hlídky na hradbách a konšelé narychlo shánějí stříbro na vyplacení vojáků.",
       "text_cs": "Z Bruntálu hlásí: Oddíl najatých žoldnéřů už třetí měsíc nedostal žold a hrozí, že začne plenit panská sídla v okolí. Městská stráž zesílila hlídky na hradbách a konšelé narychlo shánějí stříbro na vyplacení vojáků.",
@@ -2236,35 +2271,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 23
-    },
-    {
-      "text": "Z radnice: Přijel posel od krále Jiřího s listem pro olomouckou radu. Co list obsahuje, rada neprozradila. Zasedala do noci. Ráno byl purkmistr velmi tichý a objednal si víno dříve než obvykle.",
-      "text_cs": "Z radnice: Přijel posel od krále Jiřího s listem pro olomouckou radu. Co list obsahuje, rada neprozradila. Zasedala do noci. Ráno byl purkmistr velmi tichý a objednal si víno dříve než obvykle.",
-      "text_en": "From the town hall: A messenger arrived from King George with a letter for the Olomouc council. What the letter contains, the council did not reveal. They sat until midnight. In the morning the burgomaster was very quiet and ordered wine earlier than usual.",
-      "type": "C",
-      "icon": "👑",
-      "source": "local_events",
-      "tick": 490,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 23
-    },
-    {
-      "text": "Sledoval jsem bratra kuchaře, jak sype z okna drobky. Hned nato se objevil bratr sklepmistr a hledal ztracený bochník. Zapsal jsem si to do paměti. Vše souvisí se vším, jen to umět pozorovat.",
-      "text_cs": "Sledoval jsem bratra kuchaře, jak sype z okna drobky. Hned nato se objevil bratr sklepmistr a hledal ztracený bochník. Zapsal jsem si to do paměti. Vše souvisí se vším, jen to umět pozorovat.",
-      "text_en": "I watched the cook brother throwing crumbs out the window. Right after, the cellarer appeared looking for a lost loaf. I committed this to memory. Everything connects to everything else, one just has to know how to observe.",
-      "type": "A",
-      "icon": "👀",
-      "source": "monastery_internal",
-      "tick": 490,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 23
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Ze zápisků zbraslavských: Klášter nedaleký, vypálený za válek husitských, opat nyní obnovuje, kámen po kameni. Bratři z okolních domů posílají, co mohou postrádati. Paměť zkázy se pomalu zazdívá.",
+      "text_cs": "Ze zápisků zbraslavských: Klášter nedaleký, vypálený za válek husitských, opat nyní obnovuje, kámen po kameni. Bratři z okolních domů posílají, co mohou postrádati. Paměť zkázy se pomalu zazdívá.",
+      "text_en": "From the Zbraslav notes: a nearby monastery, burned in the Hussite wars, the abbot now rebuildeth, stone by stone. Brothers from neighbouring houses send what they can spare. The memory of ruin is slowly walled over.",
+      "type": "C",
+      "icon": "🗿",
+      "source": "distant_events",
+      "tick": 496,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 25
+    },
     {
       "text": "Ze staročeských letopisů: Z téhož tažení: Páni Zelenohorské ligy prý ztratili korouhev pana z Pernštejna i většinu urozených zbrojnošů z jihomoravských statků. Říká se, že velitel ligy uprchl na koni tak rychle, že zanechal stan i pokladnici. Takové zprávy potěší každého věrného poddaného krále Jiřího.",
       "text_cs": "Ze staročeských letopisů: Z téhož tažení: Páni Zelenohorské ligy prý ztratili korouhev pana z Pernštejna i většinu urozených zbrojnošů z jihomoravských statků. Říká se, že velitel ligy uprchl na koni tak rychle, že zanechal stan i pokladnici. Takové zprávy potěší každého věrného poddaného krále Jiřího.",
@@ -2381,26 +2403,13 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 21
-    },
-    {
-      "text": "Léta tisíc CCCX Jan, hrabie lucemburský, přijat jest do země české za král. A téhož léta pojal jest Alžbětu, kněžnu českú.",
-      "text_cs": "Léta tisíc CCCX Jan, hrabie lucemburský, přijat jest do země české za král. A téhož léta pojal jest Alžbětu, kněžnu českú.",
-      "text_en": "In 1310 John, Count of Luxembourg, was received as king of Bohemia; that year he wed Elizabeth, princess of Bohemia.",
-      "type": "C",
-      "icon": "📜",
-      "source": "distant_events",
-      "tick": 484,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 20
     }
   ],
   "church_calendar": {
-    "day_of_year": 294,
+    "day_of_year": 295,
     "season": "Zima",
     "season_icon": "❄️",
     "year": 1465,
-    "note": null
+    "note": "Narození Páně (Boží hod)"
   }
 }
