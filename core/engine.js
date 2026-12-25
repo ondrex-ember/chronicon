@@ -29,6 +29,7 @@ const {
   PROD_BLOCK_TEXTS, RELATION_THRESHOLD_TEXTS, MATERIAL_REQUEST_POOL,
 } = require('../data/actors.js');
 const { EVENT_REGISTRY, CHAIN_CALLBACKS } = require('../data/events.js');
+const { GUILD_TENSION_DEFAULT } = require('../data/guilds.js');
 
 // ============================================
 //  GameLog (beze změny z V1)
@@ -188,8 +189,11 @@ const GameEngine = {
           if (!gData) return;
           const unprivilegedCount = daySales[guildId] || 0;
           dayTotal += unprivilegedCount;
-          const gDelta = unprivilegedCount > 0 ? (unprivilegedCount * 4) : -1;
-          gData.tension = Math.min(100, Math.max(0, (gData.tension !== undefined ? gData.tension : 20) + gDelta));
+          const current = gData.tension !== undefined ? gData.tension : GUILD_TENSION_DEFAULT;
+          // A day without unprivileged sales moves the tension one point towards its resting level,
+          // from above and from below (it used to sink to 0 and stay there).
+          const gDelta = unprivilegedCount > 0 ? (unprivilegedCount * 4) : Math.sign(GUILD_TENSION_DEFAULT - current);
+          gData.tension = Math.min(100, Math.max(0, current + gDelta));
         });
 
         GameState.lastGuildActivity = {
