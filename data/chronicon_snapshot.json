@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-26T19:59:10.865Z",
-  "valid_until": "2027-01-02T19:59:10.865Z",
+  "generated": "2026-12-27T01:18:04.393Z",
+  "valid_until": "2027-01-03T01:18:04.393Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -15,12 +15,7 @@
     "porta_offer",
     "guilds_noticed"
   ],
-  "feast": {
-    "active": true,
-    "name_cs": "Svátek sv. Štěpána",
-    "name_en": "Feast of St. Stephen",
-    "auto": true
-  },
+  "feast": null,
   "community_impact": {
     "week": 17,
     "tick": 493,
@@ -42,42 +37,42 @@
     "mlynarsky": {
       "label": "Mlynářský cech",
       "label_en": "The Millers' Guild",
-      "tension": 1
+      "tension": 2
     },
     "truhlarsky": {
       "label": "Truhlářský cech",
       "label_en": "The Cabinetmakers' Guild",
-      "tension": 1
+      "tension": 2
     },
     "kolarsky": {
       "label": "Kolářský cech",
       "label_en": "The Wheelwrights' Guild",
-      "tension": 1
+      "tension": 2
     },
     "kovarsky": {
       "label": "Kovářský a hamernický cech",
       "label_en": "The Smiths' and Forgemasters' Guild",
-      "tension": 1
+      "tension": 2
     },
     "pekarsky": {
       "label": "Pekařský cech",
       "label_en": "The Bakers' Guild",
-      "tension": 1
+      "tension": 2
     },
     "reznicky": {
       "label": "Řeznický cech",
       "label_en": "The Butchers' Guild",
-      "tension": 1
+      "tension": 2
     },
     "zlatnicky": {
       "label": "Zlatnický cech",
       "label_en": "The Goldsmiths' Guild",
-      "tension": 1
+      "tension": 2
     },
     "kozeluzsky": {
       "label": "Koželužský cech",
       "label_en": "The Tanners' Guild",
-      "tension": 1
+      "tension": 2
     }
   },
   "veletrh": {
@@ -90,8 +85,8 @@
     "desc": "Neočekávaná obleva. Dřevo vydrží déle.",
     "name_en": "Thaw",
     "desc_en": "An unexpected thaw. The firewood lasts longer.",
-    "tempC": 8,
-    "windKmH": 3,
+    "tempC": 7,
+    "windKmH": 8,
     "rainMm": 0,
     "season": 3,
     "modifier_grain": 1,
@@ -103,10 +98,10 @@
     "season_name": "Zima",
     "season_name_en": "Winter",
     "season_icon": "❄️",
-    "day": 26,
-    "total_tick": 501,
-    "date_string": "❄️ Zima, Léta Páně 1465, den 26",
-    "date_string_en": "❄️ Winter, Anno Domini 1465, day 26"
+    "day": 27,
+    "total_tick": 502,
+    "date_string": "❄️ Zima, Léta Páně 1465, den 27",
+    "date_string_en": "❄️ Winter, Anno Domini 1465, day 27"
   },
   "actors": [
     {
@@ -115,7 +110,7 @@
       "label_en": "The Lordship",
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
-      "wealth": 59,
+      "wealth": 58,
       "mood": 66,
       "stores": 0,
       "status": "stable",
@@ -139,8 +134,8 @@
       "label_en": "The Miller",
       "profession": "Mlynář",
       "profession_en": "Miller",
-      "wealth": 83,
-      "mood": 74,
+      "wealth": 81,
+      "mood": 72,
       "stores": 2,
       "status": "stable",
       "relations": {
@@ -163,7 +158,7 @@
       "label_en": "The Blacksmith",
       "profession": "Kovář",
       "profession_en": "Blacksmith",
-      "wealth": 80,
+      "wealth": 78,
       "mood": 69,
       "stores": 3,
       "status": "prosperujici",
@@ -187,8 +182,8 @@
       "label_en": "The Charcoal Burner",
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
-      "wealth": 83,
-      "mood": 73,
+      "wealth": 82,
+      "mood": 74,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -211,8 +206,8 @@
       "label_en": "The Raftsman",
       "profession": "Vorař",
       "profession_en": "Raftsman",
-      "wealth": 80,
-      "mood": 69,
+      "wealth": 79,
+      "mood": 71,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -235,8 +230,8 @@
       "label_en": "The Pondkeeper",
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
-      "wealth": 84,
-      "mood": 75,
+      "wealth": 83,
+      "mood": 74,
       "stores": 2,
       "status": "stable",
       "relations": {
@@ -259,8 +254,8 @@
       "label_en": "The Ferryman",
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
-      "wealth": 87,
-      "mood": 70,
+      "wealth": 85,
+      "mood": 72,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -284,7 +279,7 @@
       "profession": "Valach",
       "profession_en": "Shepherd",
       "wealth": 81,
-      "mood": 70,
+      "mood": 69,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -307,7 +302,7 @@
       "label_en": "The Abbot",
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
-      "wealth": 84,
+      "wealth": 83,
       "mood": 75,
       "stores": 3,
       "status": "prosperujici",
@@ -331,8 +326,8 @@
       "label_en": "The Beekeeper",
       "profession": "Včelař",
       "profession_en": "Beekeeper",
-      "wealth": 79,
-      "mood": 72,
+      "wealth": 77,
+      "mood": 71,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -355,7 +350,7 @@
       "label_en": "The Glassmaker",
       "profession": "Sklář",
       "profession_en": "Glassmaker",
-      "wealth": 83,
+      "wealth": 81,
       "mood": 67,
       "stores": 1,
       "status": "stable",
@@ -388,7 +383,7 @@
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
       "wealth": 87,
-      "mood": 74,
+      "mood": 75,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -1877,6 +1872,45 @@
   ],
   "chronicle": [
     {
+      "text": "Léta téhož král uherský s velikým vojskem cizozemcóv přitrhl před Prahu a oblehl ji a ležal na Hradě pražském a za Hradem na Brusce u Obory.",
+      "text_cs": "Léta téhož král uherský s velikým vojskem cizozemcóv přitrhl před Prahu a oblehl ji a ležal na Hradě pražském a za Hradem na Brusce u Obory.",
+      "text_en": "That year the Hungarian king with a great host of foreigners marched before Prague, besieged it, and lay at the Castle and beyond it at Bruska by the Game Park.",
+      "type": "C",
+      "icon": "📜",
+      "source": "distant_events",
+      "tick": 502,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 27
+    },
+    {
+      "text": "Uštvaný královský kurýr projel tryskem městem, vyměnil koně na přepřahací stanici a ihned vyrazil dále k Olomouci. Jeho brašna byla plná pečetěných listin. Měšťané se dohadují, zda nese zprávy o nové válce, nebo o diplomatické dohodě s papežem.",
+      "text_cs": "Uštvaný královský kurýr projel tryskem městem, vyměnil koně na přepřahací stanici a ihned vyrazil dále k Olomouci. Jeho brašna byla plná pečetěných listin. Měšťané se dohadují, zda nese zprávy o nové válce, nebo o diplomatické dohodě s papežem.",
+      "text_en": "An exhausted royal courier galloped through the town, changed horses at the relay station, and immediately set off again towards Olomouc. His satchel was full of sealed documents. Burghers are guessing whether he carries news of a new war or a diplomatic agreement with the Pope.",
+      "type": "C",
+      "icon": "🐎",
+      "source": "local_events",
+      "tick": 502,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 27
+    },
+    {
+      "text": "Při dnešní inventuře chyběl jeden džbán mešního vína. Kuchmistr se dušuje, že s ním podléval nedělní pečeni na příkaz opata. Zapsal jsem to jako ztrátu způsobenou vyšší mocí a hrubou kulinářskou nevzdělaností.",
+      "text_cs": "Při dnešní inventuře chyběl jeden džbán mešního vína. Kuchmistr se dušuje, že s ním podléval nedělní pečeni na příkaz opata. Zapsal jsem to jako ztrátu způsobenou vyšší mocí a hrubou kulinářskou nevzdělaností.",
+      "text_en": "During today's inventory, one jug of altar wine was missing. The cook swears he used it to baste the Sunday roast on the abbot's orders. I recorded it as a loss caused by force majeure and gross culinary ignorance.",
+      "type": "D",
+      "icon": "🍷",
+      "source": "monastery_internal",
+      "tick": 502,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 27
+    },
+    {
       "text": "Léta téhož založen jest klášter svatého Karla v Novém Městě pražském.",
       "text_cs": "Léta téhož založen jest klášter svatého Karla v Novém Městě pražském.",
       "text_en": "That year the monastery of St Charles was founded in the New Town of Prague.",
@@ -2096,48 +2130,35 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 24
-    },
-    {
-      "text": "Upekl jsem chléb s přídavkem kmínu. Bratři se tvářili zmateně, ale snědli to. Sklepmistr prohlásil, že se snažím zakrýt plíseň. Ale já vím, že mé inovace jednou změní kulinářské dějiny Moravy.",
-      "text_cs": "Upekl jsem chléb s přídavkem kmínu. Bratři se tvářili zmateně, ale snědli to. Sklepmistr prohlásil, že se snažím zakrýt plíseň. Ale já vím, že mé inovace jednou změní kulinářské dějiny Moravy.",
-      "text_en": "I baked bread with the addition of caraway. The brothers looked confused but ate it. The cellarer declared I am trying to hide mold. But I know my innovations will one day change the culinary history of Moravia.",
-      "type": "E",
-      "icon": "🍞",
-      "source": "monastery_internal",
-      "tick": 495,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 24
-    },
-    {
-      "text": "Z Londýna, zpráva stará přes sedm neděl: Anglický parlament zvýšil clo na vývoz vlněného sukna. Flanderští tkalci zuří. Někteří se prý chystají přesunout dílny do Brabantska.",
-      "text_cs": "Z Londýna, zpráva stará přes sedm neděl: Anglický parlament zvýšil clo na vývoz vlněného sukna. Flanderští tkalci zuří. Někteří se prý chystají přesunout dílny do Brabantska.",
-      "text_en": "From London, news over seven weeks old: The English Parliament raised the export duty on woolen cloth. Flemish weavers are furious. Some are reportedly planning to move their workshops to Brabant.",
-      "type": "C",
-      "icon": "🧶",
-      "source": "distant_events",
-      "tick": 494,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 24
-    },
-    {
-      "text": "Silná vrstva sněhu a krutý hlad vyhnaly z lesů smečky zdivočelých vlků. Zaútočili na ovčinec u samotného kraje města a zadávili deset ovcí, než je psi a čeledíni s vidlemi rozehnali. Večerní vycházky mimo hradby byly pro jistotu přísně zakázány.",
-      "text_cs": "Silná vrstva sněhu a krutý hlad vyhnaly z lesů smečky zdivočelých vlků. Zaútočili na ovčinec u samotného kraje města a zadávili deset ovcí, než je psi a čeledíni s vidlemi rozehnali. Večerní vycházky mimo hradby byly pro jistotu přísně zakázány.",
-      "text_en": "A thick layer of snow and cruel hunger drove packs of feral wolves from the forests. They attacked a sheepfold right at the edge of the town and killed ten sheep before dogs and farmhands with pitchforks drove them off. Evening walks outside the walls were strictly forbidden just to be safe.",
-      "type": "B",
-      "icon": "🐺",
-      "source": "local_events",
-      "tick": 494,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 24
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Uštvaný královský kurýr projel tryskem městem, vyměnil koně na přepřahací stanici a ihned vyrazil dále k Olomouci. Jeho brašna byla plná pečetěných listin. Měšťané se dohadují, zda nese zprávy o nové válce, nebo o diplomatické dohodě s papežem.",
+      "text_cs": "Uštvaný královský kurýr projel tryskem městem, vyměnil koně na přepřahací stanici a ihned vyrazil dále k Olomouci. Jeho brašna byla plná pečetěných listin. Měšťané se dohadují, zda nese zprávy o nové válce, nebo o diplomatické dohodě s papežem.",
+      "text_en": "An exhausted royal courier galloped through the town, changed horses at the relay station, and immediately set off again towards Olomouc. His satchel was full of sealed documents. Burghers are guessing whether he carries news of a new war or a diplomatic agreement with the Pope.",
+      "type": "C",
+      "icon": "🐎",
+      "source": "local_events",
+      "tick": 502,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 27
+    },
+    {
+      "text": "Při dnešní inventuře chyběl jeden džbán mešního vína. Kuchmistr se dušuje, že s ním podléval nedělní pečeni na příkaz opata. Zapsal jsem to jako ztrátu způsobenou vyšší mocí a hrubou kulinářskou nevzdělaností.",
+      "text_cs": "Při dnešní inventuře chyběl jeden džbán mešního vína. Kuchmistr se dušuje, že s ním podléval nedělní pečeni na příkaz opata. Zapsal jsem to jako ztrátu způsobenou vyšší mocí a hrubou kulinářskou nevzdělaností.",
+      "text_en": "During today's inventory, one jug of altar wine was missing. The cook swears he used it to baste the Sunday roast on the abbot's orders. I recorded it as a loss caused by force majeure and gross culinary ignorance.",
+      "type": "D",
+      "icon": "🍷",
+      "source": "monastery_internal",
+      "tick": 502,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 27
+    },
     {
       "text": "Zápis koronera: Bohatý pláteník Matěj pořádal hostinu a nešťastně se udávil ostrou husí kostí. Přivolaný lazebník mu již nedokázal pomoci a muž se udusil. Rodina ihned začala dělit jeho obrovský majetek.",
       "text_cs": "Zápis koronera: Bohatý pláteník Matěj pořádal hostinu a nešťastně se udávil ostrou husí kostí. Přivolaný lazebník mu již nedokázal pomoci a muž se udusil. Rodina ihned začala dělit jeho obrovský majetek.",
@@ -2241,35 +2262,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 25
-    },
-    {
-      "text": "Z jihu přijelo nádherně oděné poselstvo krále Matyáše Korvína vyjednávat o podpoře katolických pánů. Město hosty uvítalo otevřenými sklepy a bohatou hostinou na náměstí. Konšelé věří, že spojenectví zajistí klidné obchodní cesty směrem do Vídně a Uher.",
-      "text_cs": "Z jihu přijelo nádherně oděné poselstvo krále Matyáše Korvína vyjednávat o podpoře katolických pánů. Město hosty uvítalo otevřenými sklepy a bohatou hostinou na náměstí. Konšelé věří, že spojenectví zajistí klidné obchodní cesty směrem do Vídně a Uher.",
-      "text_en": "A magnificently dressed embassy from King Matthias Corvinus arrived from the south to negotiate support from Catholic lords. The town welcomed the guests with open cellars and a rich feast in the square. Aldermen believe the alliance will ensure peaceful trade routes toward Vienna and Hungary.",
-      "type": "C",
-      "icon": "🤝",
-      "source": "local_events",
-      "tick": 496,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 25
-    },
-    {
-      "text": "Sklepmistr mi odmítl vydat koření na zítřejší omáčku s tvrzením, že pravá zbožnost nevyžaduje pepř. Podal jsem tedy bratrům k večeři vařený tuřín bez chuti. Uvidíme, jak silná je sklepmistrova víra zítra.",
-      "text_cs": "Sklepmistr mi odmítl vydat koření na zítřejší omáčku s tvrzením, že pravá zbožnost nevyžaduje pepř. Podal jsem tedy bratrům k večeři vařený tuřín bez chuti. Uvidíme, jak silná je sklepmistrova víra zítra.",
-      "text_en": "The cellarer refused to give me spices for tomorrow's sauce, claiming true piety does not require pepper. I therefore served the brothers boiled tasteless turnips for dinner. Let us see how strong the cellarer's faith is tomorrow.",
-      "type": "B",
-      "icon": "🍲",
-      "source": "monastery_internal",
-      "tick": 496,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 25
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Léta téhož král uherský s velikým vojskem cizozemcóv přitrhl před Prahu a oblehl ji a ležal na Hradě pražském a za Hradem na Brusce u Obory.",
+      "text_cs": "Léta téhož král uherský s velikým vojskem cizozemcóv přitrhl před Prahu a oblehl ji a ležal na Hradě pražském a za Hradem na Brusce u Obory.",
+      "text_en": "That year the Hungarian king with a great host of foreigners marched before Prague, besieged it, and lay at the Castle and beyond it at Bruska by the Game Park.",
+      "type": "C",
+      "icon": "📜",
+      "source": "distant_events",
+      "tick": 502,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 27
+    },
     {
       "text": "Léta téhož založen jest klášter svatého Karla v Novém Městě pražském.",
       "text_cs": "Léta téhož založen jest klášter svatého Karla v Novém Městě pražském.",
@@ -2386,26 +2394,13 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 23
-    },
-    {
-      "text": "Z českých zemí: V krajích jižních se prý šíří jakýsi nový způsob hospodaření s vodou, jejž páni místní vymysleli. Sedláci se diví, kde se k tomu naučili, a zda z toho bude užitek, či jen bahno.",
-      "text_cs": "Z českých zemí: V krajích jižních se prý šíří jakýsi nový způsob hospodaření s vodou, jejž páni místní vymysleli. Sedláci se diví, kde se k tomu naučili, a zda z toho bude užitek, či jen bahno.",
-      "text_en": "From the Bohemian lands: in the southern parts there is said to spread some new manner of husbanding water, devised by the local lords. The farmers marvel where they learned such a thing, and whether it shall yield profit, or only mud.",
-      "type": "A",
-      "icon": "🐟",
-      "source": "distant_events",
-      "tick": 491,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 23
     }
   ],
   "church_calendar": {
-    "day_of_year": 296,
+    "day_of_year": 297,
     "season": "Zima",
     "season_icon": "❄️",
     "year": 1465,
-    "note": "Svátek sv. Štěpána"
+    "note": null
   }
 }
