@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-29T22:05:19.588Z",
-  "valid_until": "2027-01-05T22:05:19.588Z",
+  "generated": "2026-12-30T11:40:23.321Z",
+  "valid_until": "2027-01-06T11:40:23.321Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -32,47 +32,51 @@
     "summary_cs": "Modlitby a řád bratří (vážený podíl Lux 85 %) ztišily napětí v kraji (-2.48). Přízeň a obchod bratří posílily 12 aktérů kraje. Věhlas knihovny (80 svazků) přilákal učence (+5 % šance návštěv).",
     "summary_en": "The brethren's prayers and discipline (weighted Lux share 85%) calmed regional tension (-2.48). The brethren's favor and trade strengthened 12 regional actors. The library's renown (80 volumes) drew scholars (+5% visitor chance)."
   },
-  "fast": null,
+  "fast": {
+    "active": true,
+    "name_cs": "Postní středa",
+    "name_en": "Fasting Wednesday"
+  },
   "guilds": {
     "mlynarsky": {
       "label": "Mlynářský cech",
       "label_en": "The Millers' Guild",
-      "tension": 4
+      "tension": 5
     },
     "truhlarsky": {
       "label": "Truhlářský cech",
       "label_en": "The Cabinetmakers' Guild",
-      "tension": 4
+      "tension": 5
     },
     "kolarsky": {
       "label": "Kolářský cech",
       "label_en": "The Wheelwrights' Guild",
-      "tension": 4
+      "tension": 5
     },
     "kovarsky": {
       "label": "Kovářský a hamernický cech",
       "label_en": "The Smiths' and Forgemasters' Guild",
-      "tension": 4
+      "tension": 5
     },
     "pekarsky": {
       "label": "Pekařský cech",
       "label_en": "The Bakers' Guild",
-      "tension": 4
+      "tension": 5
     },
     "reznicky": {
       "label": "Řeznický cech",
       "label_en": "The Butchers' Guild",
-      "tension": 4
+      "tension": 5
     },
     "zlatnicky": {
       "label": "Zlatnický cech",
       "label_en": "The Goldsmiths' Guild",
-      "tension": 4
+      "tension": 5
     },
     "kozeluzsky": {
       "label": "Koželužský cech",
       "label_en": "The Tanners' Guild",
-      "tension": 4
+      "tension": 5
     }
   },
   "veletrh": {
@@ -85,7 +89,7 @@
     "desc": "Neočekávaná obleva. Dřevo vydrží déle.",
     "name_en": "Thaw",
     "desc_en": "An unexpected thaw. The firewood lasts longer.",
-    "tempC": 6,
+    "tempC": 8,
     "windKmH": 12,
     "rainMm": 0,
     "season": 3,
@@ -98,10 +102,10 @@
     "season_name": "Zima",
     "season_name_en": "Winter",
     "season_icon": "❄️",
-    "day": 29,
-    "total_tick": 509,
-    "date_string": "❄️ Zima, Léta Páně 1465, den 29",
-    "date_string_en": "❄️ Winter, Anno Domini 1465, day 29"
+    "day": 30,
+    "total_tick": 510,
+    "date_string": "❄️ Zima, Léta Páně 1465, den 30",
+    "date_string_en": "❄️ Winter, Anno Domini 1465, day 30"
   },
   "actors": [
     {
@@ -111,7 +115,7 @@
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
       "wealth": 52,
-      "mood": 57,
+      "mood": 59,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -135,7 +139,7 @@
       "profession": "Mlynář",
       "profession_en": "Miller",
       "wealth": 78,
-      "mood": 59,
+      "mood": 60,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -159,7 +163,7 @@
       "profession": "Kovář",
       "profession_en": "Blacksmith",
       "wealth": 73,
-      "mood": 76,
+      "mood": 77,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -183,7 +187,7 @@
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
       "wealth": 69,
-      "mood": 57,
+      "mood": 60,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -230,8 +234,8 @@
       "label_en": "The Pondkeeper",
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
-      "wealth": 78,
-      "mood": 75,
+      "wealth": 77,
+      "mood": 76,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -255,7 +259,7 @@
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
       "wealth": 69,
-      "mood": 49,
+      "mood": 51,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -279,7 +283,7 @@
       "profession": "Valach",
       "profession_en": "Shepherd",
       "wealth": 69,
-      "mood": 54,
+      "mood": 56,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -303,7 +307,7 @@
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
       "wealth": 84,
-      "mood": 89,
+      "mood": 88,
       "stores": 3,
       "status": "prosperujici",
       "relations": {
@@ -327,7 +331,7 @@
       "profession": "Včelař",
       "profession_en": "Beekeeper",
       "wealth": 68,
-      "mood": 56,
+      "mood": 58,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -351,7 +355,7 @@
       "profession": "Sklář",
       "profession_en": "Glassmaker",
       "wealth": 76,
-      "mood": 66,
+      "mood": 65,
       "stores": 1,
       "status": "stable",
       "itemStock": {
@@ -382,8 +386,8 @@
       "label_en": "The Bellfounder",
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
-      "wealth": 87,
-      "mood": 87,
+      "wealth": 85,
+      "mood": 85,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -1872,6 +1876,32 @@
   ],
   "chronicle": [
     {
+      "text": "Z Kroměříže: Biskupský úředník vyvěsil na dveře kostela přísný zákaz nočních pitek a tanců pro všechny duchovní pod hrozbou odnětí obročí. Tři mladí vikáři již museli zaplatit pokutu pět grošů.",
+      "text_cs": "Z Kroměříže: Biskupský úředník vyvěsil na dveře kostela přísný zákaz nočních pitek a tanců pro všechny duchovní pod hrozbou odnětí obročí. Tři mladí vikáři již museli zaplatit pokutu pět grošů.",
+      "text_en": "From Kroměříž: A bishop's official posted a strict ban on night-time drinking and dancing for all clergy on the church doors, under threat of losing their benefices. Three young vicars have already had to pay a fine of five groats.",
+      "type": "A",
+      "icon": "📜",
+      "source": "local_events",
+      "tick": 510,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 30
+    },
+    {
+      "text": "Biskupův vyslanec přijel na koni, který byl zjevně lépe živen než on sám. Zavedl jsem koně do stáje a vyslance k opatovi. U koně bylo jasné, co mu dát, u vyslance si nejsem jist vůbec ničím.",
+      "text_cs": "Biskupův vyslanec přijel na koni, který byl zjevně lépe živen než on sám. Zavedl jsem koně do stáje a vyslance k opatovi. U koně bylo jasné, co mu dát, u vyslance si nejsem jist vůbec ničím.",
+      "text_en": "The bishop's envoy arrived on a horse that was clearly better fed than he was. I led the horse to the stable and the envoy to the abbot. With the horse, it was clear what to give him; with the envoy, I am sure of nothing.",
+      "type": "A",
+      "icon": "🐴",
+      "source": "monastery_internal",
+      "tick": 510,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 30
+    },
+    {
       "text": "Léta téhož Pražský kostel nový založen jest a posvěcen.",
       "text_cs": "Léta téhož Pražský kostel nový založen jest a posvěcen.",
       "text_en": "That year the new church of Prague was founded and consecrated.",
@@ -2104,35 +2134,35 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 27
-    },
-    {
-      "text": "Léta téhož král uherský s velikým vojskem cizozemcóv přitrhl před Prahu a oblehl ji a ležal na Hradě pražském a za Hradem na Brusce u Obory.",
-      "text_cs": "Léta téhož král uherský s velikým vojskem cizozemcóv přitrhl před Prahu a oblehl ji a ležal na Hradě pražském a za Hradem na Brusce u Obory.",
-      "text_en": "That year the Hungarian king with a great host of foreigners marched before Prague, besieged it, and lay at the Castle and beyond it at Bruska by the Game Park.",
-      "type": "C",
-      "icon": "📜",
-      "source": "distant_events",
-      "tick": 502,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 27
-    },
-    {
-      "text": "Uštvaný královský kurýr projel tryskem městem, vyměnil koně na přepřahací stanici a ihned vyrazil dále k Olomouci. Jeho brašna byla plná pečetěných listin. Měšťané se dohadují, zda nese zprávy o nové válce, nebo o diplomatické dohodě s papežem.",
-      "text_cs": "Uštvaný královský kurýr projel tryskem městem, vyměnil koně na přepřahací stanici a ihned vyrazil dále k Olomouci. Jeho brašna byla plná pečetěných listin. Měšťané se dohadují, zda nese zprávy o nové válce, nebo o diplomatické dohodě s papežem.",
-      "text_en": "An exhausted royal courier galloped through the town, changed horses at the relay station, and immediately set off again towards Olomouc. His satchel was full of sealed documents. Burghers are guessing whether he carries news of a new war or a diplomatic agreement with the Pope.",
-      "type": "C",
-      "icon": "🐎",
-      "source": "local_events",
-      "tick": 502,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 27
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Z Kroměříže: Biskupský úředník vyvěsil na dveře kostela přísný zákaz nočních pitek a tanců pro všechny duchovní pod hrozbou odnětí obročí. Tři mladí vikáři již museli zaplatit pokutu pět grošů.",
+      "text_cs": "Z Kroměříže: Biskupský úředník vyvěsil na dveře kostela přísný zákaz nočních pitek a tanců pro všechny duchovní pod hrozbou odnětí obročí. Tři mladí vikáři již museli zaplatit pokutu pět grošů.",
+      "text_en": "From Kroměříž: A bishop's official posted a strict ban on night-time drinking and dancing for all clergy on the church doors, under threat of losing their benefices. Three young vicars have already had to pay a fine of five groats.",
+      "type": "A",
+      "icon": "📜",
+      "source": "local_events",
+      "tick": 510,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 30
+    },
+    {
+      "text": "Biskupův vyslanec přijel na koni, který byl zjevně lépe živen než on sám. Zavedl jsem koně do stáje a vyslance k opatovi. U koně bylo jasné, co mu dát, u vyslance si nejsem jist vůbec ničím.",
+      "text_cs": "Biskupův vyslanec přijel na koni, který byl zjevně lépe živen než on sám. Zavedl jsem koně do stáje a vyslance k opatovi. U koně bylo jasné, co mu dát, u vyslance si nejsem jist vůbec ničím.",
+      "text_en": "The bishop's envoy arrived on a horse that was clearly better fed than he was. I led the horse to the stable and the envoy to the abbot. With the horse, it was clear what to give him; with the envoy, I am sure of nothing.",
+      "type": "A",
+      "icon": "🐴",
+      "source": "monastery_internal",
+      "tick": 510,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 30
+    },
     {
       "text": "Z Opavy: V noci zmizelo z panských stájí pět nejlepších loveckých koní. Stopy vedou k polským hranicím. Kníže vypsal štědrou odměnu padesát grošů za jejich bezpečné navrácení.",
       "text_cs": "Z Opavy: V noci zmizelo z panských stájí pět nejlepších loveckých koní. Stopy vedou k polským hranicím. Kníže vypsal štědrou odměnu padesát grošů za jejich bezpečné navrácení.",
@@ -2230,32 +2260,6 @@
       "text_en": "We read of the rich man Urban, who gave all to the poor and offered his son a choice: ten marks of gold, or the intercession of Our Lady. The son chose the intercession — and begged. Yet people gave to him more gladly than to any other pauper. Brother cellarer always mutters at that story that heaven's bookkeeping is beyond him.",
       "type": "B",
       "icon": "💰",
-      "source": "monastery_internal",
-      "tick": 504,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 27
-    },
-    {
-      "text": "Stopa kláštera v kraji: Modlitby a řád bratří (vážený podíl Lux 85 %) ztišily napětí v kraji (-2.48). Přízeň a obchod bratří posílily 12 aktérů kraje. Věhlas knihovny (80 svazků) přilákal učence (+5 % šance návštěv).",
-      "text_cs": "Stopa kláštera v kraji: Modlitby a řád bratří (vážený podíl Lux 85 %) ztišily napětí v kraji (-2.48). Přízeň a obchod bratří posílily 12 aktérů kraje. Věhlas knihovny (80 svazků) přilákal učence (+5 % šance návštěv).",
-      "text_en": "Cloister's footprint in the region: The brethren's prayers and discipline (weighted Lux share 85%) calmed regional tension (-2.48). The brethren's favor and trade strengthened 12 regional actors. The library's renown (80 volumes) drew scholars (+5% visitor chance).",
-      "type": "S",
-      "icon": "🕯️",
-      "source": "monastery_internal",
-      "tick": 504,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 27
-    },
-    {
-      "text": "Demografie: v tomto týdnu podlehlo nemocem, hladu či neklidu v kraji celkem 129 poddaných. Celková populace klesla na 9921 duší.",
-      "text_cs": "Demografie: v tomto týdnu podlehlo nemocem, hladu či neklidu v kraji celkem 129 poddaných. Celková populace klesla na 9921 duší.",
-      "text_en": null,
-      "type": "E",
-      "icon": "💀",
       "source": "monastery_internal",
       "tick": 504,
       "year": 1465,
@@ -2397,10 +2401,10 @@
     }
   ],
   "church_calendar": {
-    "day_of_year": 299,
+    "day_of_year": 300,
     "season": "Zima",
     "season_icon": "❄️",
     "year": 1465,
-    "note": null
+    "note": "Postní středa"
   }
 }
