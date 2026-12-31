@@ -24,6 +24,9 @@ const GUILDS = [
   { id: 'reznicky',   label: 'Řeznický cech',             label_en: 'The Butchers\' Guild' },
   { id: 'zlatnicky',  label: 'Zlatnický cech',            label_en: 'The Goldsmiths\' Guild' },
   { id: 'kozeluzsky', label: 'Koželužský cech',           label_en: 'The Tanners\' Guild' },
+  { id: 'pivovarsky', label: 'Pivovarnický cech',         label_en: 'The Brewers\' Guild' },
+  { id: 'vintners',   label: 'Vinařský cech',             label_en: 'The Vintners\' Guild' },
+  { id: 'zvonarsky',  label: 'Zvonařský cech',            label_en: 'The Bellfounders\' Guild' },
 ];
 
 const GUILD_TENSION_DEFAULT = 20;
