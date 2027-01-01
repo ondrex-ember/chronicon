@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2027-01-01T02:32:46.335Z",
-  "valid_until": "2027-01-08T02:32:46.335Z",
+  "generated": "2027-01-01T12:24:19.230Z",
+  "valid_until": "2027-01-08T12:24:19.230Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -103,14 +103,14 @@
     "active": false
   },
   "weather": {
-    "key": "winter_grey",
-    "name": "Šedá zima",
-    "icon": "☁️",
-    "desc": "Zataženo a ticho. Den plyne pomalu.",
-    "name_en": "Grey winter",
-    "desc_en": "Overcast and quiet. The day passes slowly.",
-    "tempC": 3,
-    "windKmH": 11,
+    "key": "winter_thaw",
+    "name": "Obleva",
+    "icon": "🌧",
+    "desc": "Neočekávaná obleva. Dřevo vydrží déle.",
+    "name_en": "Thaw",
+    "desc_en": "An unexpected thaw. The firewood lasts longer.",
+    "tempC": 6,
+    "windKmH": 16,
     "rainMm": 0,
     "season": 3,
     "modifier_grain": 1,
@@ -123,7 +123,7 @@
     "season_name_en": "Winter",
     "season_icon": "❄️",
     "day": 32,
-    "total_tick": 515,
+    "total_tick": 516,
     "date_string": "❄️ Zima, Léta Páně 1465, den 32",
     "date_string_en": "❄️ Winter, Anno Domini 1465, day 32"
   },
@@ -134,7 +134,7 @@
       "label_en": "The Lordship",
       "profession": "Pán panství",
       "profession_en": "Lord of the Manor",
-      "wealth": 53,
+      "wealth": 54,
       "mood": 61,
       "stores": 0,
       "status": "stable",
@@ -159,7 +159,7 @@
       "profession": "Mlynář",
       "profession_en": "Miller",
       "wealth": 72,
-      "mood": 60,
+      "mood": 62,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -183,7 +183,7 @@
       "profession": "Kovář",
       "profession_en": "Blacksmith",
       "wealth": 69,
-      "mood": 80,
+      "mood": 81,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -206,7 +206,7 @@
       "label_en": "The Charcoal Burner",
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
-      "wealth": 66,
+      "wealth": 67,
       "mood": 65,
       "stores": 0,
       "status": "stable",
@@ -230,8 +230,8 @@
       "label_en": "The Raftsman",
       "profession": "Vorař",
       "profession_en": "Raftsman",
-      "wealth": 66,
-      "mood": 57,
+      "wealth": 65,
+      "mood": 59,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -255,7 +255,7 @@
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
       "wealth": 72,
-      "mood": 77,
+      "mood": 76,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -278,8 +278,8 @@
       "label_en": "The Ferryman",
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
-      "wealth": 65,
-      "mood": 61,
+      "wealth": 64,
+      "mood": 62,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -302,7 +302,7 @@
       "label_en": "The Shepherd",
       "profession": "Valach",
       "profession_en": "Shepherd",
-      "wealth": 66,
+      "wealth": 64,
       "mood": 64,
       "stores": 0,
       "status": "stable",
@@ -327,7 +327,7 @@
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
       "wealth": 78,
-      "mood": 82,
+      "mood": 79,
       "stores": 3,
       "status": "prosperujici",
       "relations": {
@@ -375,7 +375,7 @@
       "profession": "Sklář",
       "profession_en": "Glassmaker",
       "wealth": 69,
-      "mood": 70,
+      "mood": 72,
       "stores": 1,
       "status": "stable",
       "itemStock": {
@@ -406,7 +406,7 @@
       "label_en": "The Bellfounder",
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
-      "wealth": 81,
+      "wealth": 79,
       "mood": 81,
       "stores": 1,
       "status": "stable",
@@ -1896,6 +1896,32 @@
   ],
   "chronicle": [
     {
+      "text": "Zápis z Prahy: Král Jiří vyslal listy k panovníkům okolním, mír mezi křesťany navrhuje. Odpověď přišla jen z málokterých dvorů a ta vlažná. Dvořané praví, že sen ten větší jest než síly krále.",
+      "text_cs": "Zápis z Prahy: Král Jiří vyslal listy k panovníkům okolním, mír mezi křesťany navrhuje. Odpověď přišla jen z málokterých dvorů a ta vlažná. Dvořané praví, že sen ten větší jest než síly krále.",
+      "text_en": "A note from Prague: King George hath sent letters to the surrounding rulers, proposing peace among Christians. Answer came but from a few courts, and that lukewarm. The courtiers say this dream exceedeth the king's strength.",
+      "type": "C",
+      "icon": "🕊️",
+      "source": "distant_events",
+      "tick": 516,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 32
+    },
+    {
+      "text": "Zápis, u něhož se bratři smějí nahlas: před Božím narozením se Čechové vojensky sebrali a jeli do Míšně — mstít jelenů, které Míšeňští postříleli v oboře před Prahou. Války začínají i kvůli zvěřině.",
+      "text_cs": "Zápis, u něhož se bratři smějí nahlas: před Božím narozením se Čechové vojensky sebrali a jeli do Míšně — mstít jelenů, které Míšeňští postříleli v oboře před Prahou. Války začínají i kvůli zvěřině.",
+      "text_en": "An entry that makes the brothers laugh aloud: before Christmas the Bohemians mustered in arms and rode into Meissen — to avenge the deer the Meisseners had shot in the game park before Prague. Wars begin over venison too.",
+      "type": "A",
+      "icon": "🦌",
+      "source": "monastery_internal",
+      "tick": 516,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 32
+    },
+    {
       "text": "Léta tisíc CCCX Jan, hrabie lucemburský, přijat jest do země české za král. A téhož léta pojal jest Alžbětu, kněžnu českú.",
       "text_cs": "Léta tisíc CCCX Jan, hrabie lucemburský, přijat jest do země české za král. A téhož léta pojal jest Alžbětu, kněžnu českú.",
       "text_en": "In 1310 John, Count of Luxembourg, was received as king of Bohemia; that year he wed Elizabeth, princess of Bohemia.",
@@ -2128,35 +2154,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 29
-    },
-    {
-      "text": "Břitký severní vítr strhává došky ze střech chudých domků na periferii. Chlad proniká až do kostí a lidé hromadně trpí záněty plic a těžkým kašlem. Špitál za hradbami hlásí, že má všechna lůžka plná a nemá dostatek bylinných lektvarů.",
-      "text_cs": "Břitký severní vítr strhává došky ze střech chudých domků na periferii. Chlad proniká až do kostí a lidé hromadně trpí záněty plic a těžkým kašlem. Špitál za hradbami hlásí, že má všechna lůžka plná a nemá dostatek bylinných lektvarů.",
-      "text_en": "A biting north wind is tearing thatch off the roofs of poor houses on the outskirts. The cold penetrates to the bone, and people are suffering en masse from lung inflammations and heavy coughs. The hospital outside the walls reports that all its beds are full and it lacks sufficient herbal potions.",
-      "type": "B",
-      "icon": "🌬️",
-      "source": "local_events",
-      "tick": 507,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 29
-    },
-    {
-      "text": "Bratr vrátný hlásil, že na obzoru je vůz plný podvodníků. Opat z okna usoudil, že jde o naše dodavatele pergamenu. Zapsáno do knihy jako omyl zraku, nikoliv jako omyl ducha.",
-      "text_cs": "Bratr vrátný hlásil, že na obzoru je vůz plný podvodníků. Opat z okna usoudil, že jde o naše dodavatele pergamenu. Zapsáno do knihy jako omyl zraku, nikoliv jako omyl ducha.",
-      "text_en": "Brother porter reported a cart full of swindlers on the horizon. The abbot judged from the window that it was our parchment suppliers. Recorded in the book as an error of sight, not an error of spirit.",
-      "type": "A",
-      "icon": "⚖️",
-      "source": "monastery_internal",
-      "tick": 507,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 29
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Zápis, u něhož se bratři smějí nahlas: před Božím narozením se Čechové vojensky sebrali a jeli do Míšně — mstít jelenů, které Míšeňští postříleli v oboře před Prahou. Války začínají i kvůli zvěřině.",
+      "text_cs": "Zápis, u něhož se bratři smějí nahlas: před Božím narozením se Čechové vojensky sebrali a jeli do Míšně — mstít jelenů, které Míšeňští postříleli v oboře před Prahou. Války začínají i kvůli zvěřině.",
+      "text_en": "An entry that makes the brothers laugh aloud: before Christmas the Bohemians mustered in arms and rode into Meissen — to avenge the deer the Meisseners had shot in the game park before Prague. Wars begin over venison too.",
+      "type": "A",
+      "icon": "🦌",
+      "source": "monastery_internal",
+      "tick": 516,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 32
+    },
     {
       "text": "Zpráva z jihu hlásí, že královské vojsko konečně dobylo hrad Cornštejn. Vzpurný pan Hynek Bítovský z Lichtenburka byl poražen a jeho sídlo padlo. Vítězství krále Jiřího však dalo papeži záminku k novým výhrůžkám a obnovení půhonu.",
       "text_cs": "Zpráva z jihu hlásí, že královské vojsko konečně dobylo hrad Cornštejn. Vzpurný pan Hynek Bítovský z Lichtenburka byl poražen a jeho sídlo padlo. Vítězství krále Jiřího však dalo papeži záminku k novým výhrůžkám a obnovení půhonu.",
@@ -2273,22 +2286,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 30
-    },
-    {
-      "text": "Biskupův vyslanec přijel na koni, který byl zjevně lépe živen než on sám. Zavedl jsem koně do stáje a vyslance k opatovi. U koně bylo jasné, co mu dát, u vyslance si nejsem jist vůbec ničím.",
-      "text_cs": "Biskupův vyslanec přijel na koni, který byl zjevně lépe živen než on sám. Zavedl jsem koně do stáje a vyslance k opatovi. U koně bylo jasné, co mu dát, u vyslance si nejsem jist vůbec ničím.",
-      "text_en": "The bishop's envoy arrived on a horse that was clearly better fed than he was. I led the horse to the stable and the envoy to the abbot. With the horse, it was clear what to give him; with the envoy, I am sure of nothing.",
-      "type": "A",
-      "icon": "🐴",
-      "source": "monastery_internal",
-      "tick": 510,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 30
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Zápis z Prahy: Král Jiří vyslal listy k panovníkům okolním, mír mezi křesťany navrhuje. Odpověď přišla jen z málokterých dvorů a ta vlažná. Dvořané praví, že sen ten větší jest než síly krále.",
+      "text_cs": "Zápis z Prahy: Král Jiří vyslal listy k panovníkům okolním, mír mezi křesťany navrhuje. Odpověď přišla jen z málokterých dvorů a ta vlažná. Dvořané praví, že sen ten větší jest než síly krále.",
+      "text_en": "A note from Prague: King George hath sent letters to the surrounding rulers, proposing peace among Christians. Answer came but from a few courts, and that lukewarm. The courtiers say this dream exceedeth the king's strength.",
+      "type": "C",
+      "icon": "🕊️",
+      "source": "distant_events",
+      "tick": 516,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 32
+    },
     {
       "text": "Léta tisíc CCCX Jan, hrabie lucemburský, přijat jest do země české za král. A téhož léta pojal jest Alžbětu, kněžnu českú.",
       "text_cs": "Léta tisíc CCCX Jan, hrabie lucemburský, přijat jest do země české za král. A téhož léta pojal jest Alžbětu, kněžnu českú.",
@@ -2401,19 +2414,6 @@
       "icon": "📄",
       "source": "distant_events",
       "tick": 503,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 27
-    },
-    {
-      "text": "Léta téhož král uherský s velikým vojskem cizozemcóv přitrhl před Prahu a oblehl ji a ležal na Hradě pražském a za Hradem na Brusce u Obory.",
-      "text_cs": "Léta téhož král uherský s velikým vojskem cizozemcóv přitrhl před Prahu a oblehl ji a ležal na Hradě pražském a za Hradem na Brusce u Obory.",
-      "text_en": "That year the Hungarian king with a great host of foreigners marched before Prague, besieged it, and lay at the Castle and beyond it at Bruska by the Game Park.",
-      "type": "C",
-      "icon": "📜",
-      "source": "distant_events",
-      "tick": 502,
       "year": 1465,
       "season": "Zima",
       "season_en": "Winter",
