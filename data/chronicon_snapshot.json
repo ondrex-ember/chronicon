@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "generated": "2026-12-31T21:46:01.149Z",
-  "valid_until": "2027-01-07T21:46:01.149Z",
+  "generated": "2027-01-01T02:32:46.335Z",
+  "valid_until": "2027-01-08T02:32:46.335Z",
   "abbot": {
     "name": "Bratr Augustin",
     "mood": "natěšený",
@@ -15,7 +15,12 @@
     "porta_offer",
     "guilds_noticed"
   ],
-  "feast": null,
+  "feast": {
+    "active": true,
+    "name_cs": "Obřezání Páně",
+    "name_en": "Feast of the Circumcision",
+    "auto": true
+  },
   "community_impact": {
     "week": 18,
     "tick": 504,
@@ -32,61 +37,80 @@
     "summary_cs": "Modlitby a řád bratří (vážený podíl Lux 85 %) ztišily napětí v kraji (-2.48). Přízeň a obchod bratří posílily 12 aktérů kraje. Věhlas knihovny (80 svazků) přilákal učence (+5 % šance návštěv).",
     "summary_en": "The brethren's prayers and discipline (weighted Lux share 85%) calmed regional tension (-2.48). The brethren's favor and trade strengthened 12 regional actors. The library's renown (80 volumes) drew scholars (+5% visitor chance)."
   },
-  "fast": null,
+  "fast": {
+    "active": true,
+    "name_cs": "Postní pátek",
+    "name_en": "Fasting Friday"
+  },
   "guilds": {
     "mlynarsky": {
       "label": "Mlynářský cech",
       "label_en": "The Millers' Guild",
-      "tension": 6
+      "tension": 7
     },
     "truhlarsky": {
       "label": "Truhlářský cech",
       "label_en": "The Cabinetmakers' Guild",
-      "tension": 6
+      "tension": 7
     },
     "kolarsky": {
       "label": "Kolářský cech",
       "label_en": "The Wheelwrights' Guild",
-      "tension": 6
+      "tension": 7
     },
     "kovarsky": {
       "label": "Kovářský a hamernický cech",
       "label_en": "The Smiths' and Forgemasters' Guild",
-      "tension": 6
+      "tension": 7
     },
     "pekarsky": {
       "label": "Pekařský cech",
       "label_en": "The Bakers' Guild",
-      "tension": 6
+      "tension": 14
     },
     "reznicky": {
       "label": "Řeznický cech",
       "label_en": "The Butchers' Guild",
-      "tension": 6
+      "tension": 7
     },
     "zlatnicky": {
       "label": "Zlatnický cech",
       "label_en": "The Goldsmiths' Guild",
-      "tension": 6
+      "tension": 7
     },
     "kozeluzsky": {
       "label": "Koželužský cech",
       "label_en": "The Tanners' Guild",
-      "tension": 6
+      "tension": 7
+    },
+    "pivovarsky": {
+      "label": "Pivovarnický cech",
+      "label_en": "The Brewers' Guild",
+      "tension": 20
+    },
+    "vintners": {
+      "label": "Vinařský cech",
+      "label_en": "The Vintners' Guild",
+      "tension": 20
+    },
+    "zvonarsky": {
+      "label": "Zvonařský cech",
+      "label_en": "The Bellfounders' Guild",
+      "tension": 20
     }
   },
   "veletrh": {
     "active": false
   },
   "weather": {
-    "key": "winter_thaw",
-    "name": "Obleva",
-    "icon": "🌧",
-    "desc": "Neočekávaná obleva. Dřevo vydrží déle.",
-    "name_en": "Thaw",
-    "desc_en": "An unexpected thaw. The firewood lasts longer.",
-    "tempC": 5,
-    "windKmH": 13,
+    "key": "winter_grey",
+    "name": "Šedá zima",
+    "icon": "☁️",
+    "desc": "Zataženo a ticho. Den plyne pomalu.",
+    "name_en": "Grey winter",
+    "desc_en": "Overcast and quiet. The day passes slowly.",
+    "tempC": 3,
+    "windKmH": 11,
     "rainMm": 0,
     "season": 3,
     "modifier_grain": 1,
@@ -98,10 +122,10 @@
     "season_name": "Zima",
     "season_name_en": "Winter",
     "season_icon": "❄️",
-    "day": 31,
-    "total_tick": 514,
-    "date_string": "❄️ Zima, Léta Páně 1465, den 31",
-    "date_string_en": "❄️ Winter, Anno Domini 1465, day 31"
+    "day": 32,
+    "total_tick": 515,
+    "date_string": "❄️ Zima, Léta Páně 1465, den 32",
+    "date_string_en": "❄️ Winter, Anno Domini 1465, day 32"
   },
   "actors": [
     {
@@ -134,8 +158,8 @@
       "label_en": "The Miller",
       "profession": "Mlynář",
       "profession_en": "Miller",
-      "wealth": 73,
-      "mood": 61,
+      "wealth": 72,
+      "mood": 60,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -158,8 +182,8 @@
       "label_en": "The Blacksmith",
       "profession": "Kovář",
       "profession_en": "Blacksmith",
-      "wealth": 70,
-      "mood": 78,
+      "wealth": 69,
+      "mood": 80,
       "stores": 3,
       "status": "stable",
       "relations": {
@@ -182,8 +206,8 @@
       "label_en": "The Charcoal Burner",
       "profession": "Uhlíř",
       "profession_en": "Charcoal Burner",
-      "wealth": 68,
-      "mood": 63,
+      "wealth": 66,
+      "mood": 65,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -207,7 +231,7 @@
       "profession": "Vorař",
       "profession_en": "Raftsman",
       "wealth": 66,
-      "mood": 56,
+      "mood": 57,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -230,8 +254,8 @@
       "label_en": "The Pondkeeper",
       "profession": "Rybníkář",
       "profession_en": "Pondkeeper",
-      "wealth": 74,
-      "mood": 76,
+      "wealth": 72,
+      "mood": 77,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -255,7 +279,7 @@
       "profession": "Mýtný",
       "profession_en": "Toll Collector",
       "wealth": 65,
-      "mood": 58,
+      "mood": 61,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -278,8 +302,8 @@
       "label_en": "The Shepherd",
       "profession": "Valach",
       "profession_en": "Shepherd",
-      "wealth": 65,
-      "mood": 61,
+      "wealth": 66,
+      "mood": 64,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -302,8 +326,8 @@
       "label_en": "The Abbot",
       "profession": "Opat ve městě",
       "profession_en": "Abbot in the City",
-      "wealth": 79,
-      "mood": 83,
+      "wealth": 78,
+      "mood": 82,
       "stores": 3,
       "status": "prosperujici",
       "relations": {
@@ -327,7 +351,7 @@
       "profession": "Včelař",
       "profession_en": "Beekeeper",
       "wealth": 65,
-      "mood": 62,
+      "mood": 63,
       "stores": 0,
       "status": "stable",
       "relations": {
@@ -350,7 +374,7 @@
       "label_en": "The Glassmaker",
       "profession": "Sklář",
       "profession_en": "Glassmaker",
-      "wealth": 71,
+      "wealth": 69,
       "mood": 70,
       "stores": 1,
       "status": "stable",
@@ -383,7 +407,7 @@
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
       "wealth": 81,
-      "mood": 84,
+      "mood": 81,
       "stores": 1,
       "status": "stable",
       "relations": {
@@ -1872,6 +1896,45 @@
   ],
   "chronicle": [
     {
+      "text": "Léta tisíc CCCX Jan, hrabie lucemburský, přijat jest do země české za král. A téhož léta pojal jest Alžbětu, kněžnu českú.",
+      "text_cs": "Léta tisíc CCCX Jan, hrabie lucemburský, přijat jest do země české za král. A téhož léta pojal jest Alžbětu, kněžnu českú.",
+      "text_en": "In 1310 John, Count of Luxembourg, was received as king of Bohemia; that year he wed Elizabeth, princess of Bohemia.",
+      "type": "C",
+      "icon": "📜",
+      "source": "distant_events",
+      "tick": 515,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 32
+    },
+    {
+      "text": "Zpráva z jihu hlásí, že královské vojsko konečně dobylo hrad Cornštejn. Vzpurný pan Hynek Bítovský z Lichtenburka byl poražen a jeho sídlo padlo. Vítězství krále Jiřího však dalo papeži záminku k novým výhrůžkám a obnovení půhonu.",
+      "text_cs": "Zpráva z jihu hlásí, že královské vojsko konečně dobylo hrad Cornštejn. Vzpurný pan Hynek Bítovský z Lichtenburka byl poražen a jeho sídlo padlo. Vítězství krále Jiřího však dalo papeži záminku k novým výhrůžkám a obnovení půhonu.",
+      "text_en": "A report from the south indicates that the royal army has finally captured Cornštejn Castle. The rebellious Lord Hynek Bítovský of Lichtenburg was defeated and his stronghold fell. However, King George's victory gave the Pope a pretext for new threats and renewed citations.",
+      "type": "A",
+      "icon": "🏰",
+      "source": "local_events",
+      "tick": 515,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 32
+    },
+    {
+      "text": "Bratr kuchař si stěžoval na bratra sklepmistra, a bratr sklepmistr na kuchaře. Opat je vyslechl a přikázal jim navzájem si chválit svou práci celý týden. Oba nyní vypadají, jako by spolkli kámen.",
+      "text_cs": "Bratr kuchař si stěžoval na bratra sklepmistra, a bratr sklepmistr na kuchaře. Opat je vyslechl a přikázal jim navzájem si chválit svou práci celý týden. Oba nyní vypadají, jako by spolkli kámen.",
+      "text_en": "Brother cook complained about brother cellarer, and brother cellarer about the cook. The abbot heard them out and ordered them to praise each other's work for a whole week. Both now look as if they swallowed a stone.",
+      "type": "A",
+      "icon": "📜",
+      "source": "monastery_internal",
+      "tick": 515,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 32
+    },
+    {
       "text": "Léta MCCCCXXXIIII ten čtvrtek před svatým Antoním biskup a poslové z Bazilee jeli sú z Prahy preč zase do Bazilee beze všeho konce.",
       "text_cs": "Léta MCCCCXXXIIII ten čtvrtek před svatým Antoním biskup a poslové z Bazilee jeli sú z Prahy preč zase do Bazilee beze všeho konce.",
       "text_en": "In 1434, on the Thursday before St Anthony, the bishop and envoys of Basel left Prague again for Basel without any conclusion.",
@@ -2091,48 +2154,35 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 29
-    },
-    {
-      "text": "Z Prahy přišla zpráva: Král vyslal posly k pánům nespokojeným, smír jim nabízeje. Odpověď žádná dosud nepřišla. Dvořané se domnívají, že mlčení horší jest než odpor otevřený.",
-      "text_cs": "Z Prahy přišla zpráva: Král vyslal posly k pánům nespokojeným, smír jim nabízeje. Odpověď žádná dosud nepřišla. Dvořané se domnívají, že mlčení horší jest než odpor otevřený.",
-      "text_en": "From Prague comes word: the king hath sent messengers to the discontented lords, offering reconciliation. No answer hath yet come. The courtiers deem that silence is worse than open defiance.",
-      "type": "C",
-      "icon": "✉️",
-      "source": "distant_events",
-      "tick": 506,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 28
-    },
-    {
-      "text": "Do města s velkou pompou zavítal olomoucký biskup, doprovázený početnou suitou prelátů a ozbrojenců. Ulice byly vyčištěny, domy ozdobeny chvojím a zněly všechny zvony. Při slavnostní mši biskup varoval před bludařstvím a vyzval k upevnění pravé víry.",
-      "text_cs": "Do města s velkou pompou zavítal olomoucký biskup, doprovázený početnou suitou prelátů a ozbrojenců. Ulice byly vyčištěny, domy ozdobeny chvojím a zněly všechny zvony. Při slavnostní mši biskup varoval před bludařstvím a vyzval k upevnění pravé víry.",
-      "text_en": "The Bishop of Olomouc visited the town with great pomp, accompanied by a large suite of prelates and men-at-arms. The streets were cleaned, houses decorated with boughs, and all the bells rang. During the solemn mass, the bishop warned against heresy and urged the strengthening of the true faith.",
-      "type": "C",
-      "icon": "✝️",
-      "source": "local_events",
-      "tick": 506,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 28
-    },
-    {
-      "text": "Bratr lektor dnes četl o muži, jenž se styděl vyznat starý hřích. I zjevil se mu ďábel v kněžském rouše a uložil mu pokání podivné: aby se z toho hříchu už nikdy nezpovídal. Na smrtelném loži se pak andělé přeli s ďábly o jeho duši. Bratři u stolu ani nedýchali.",
-      "text_cs": "Bratr lektor dnes četl o muži, jenž se styděl vyznat starý hřích. I zjevil se mu ďábel v kněžském rouše a uložil mu pokání podivné: aby se z toho hříchu už nikdy nezpovídal. Na smrtelném loži se pak andělé přeli s ďábly o jeho duši. Bratři u stolu ani nedýchali.",
-      "text_en": "Brother lector read today of a man ashamed to confess an old sin. The devil appeared to him in a priest's robes and set him a strange penance: never to confess that sin again. On his deathbed, angels and devils quarrelled over his soul. The brothers at table scarcely breathed.",
-      "type": "B",
-      "icon": "📖",
-      "source": "monastery_internal",
-      "tick": 506,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 28
     }
   ],
   "chronicle_local": [
+    {
+      "text": "Zpráva z jihu hlásí, že královské vojsko konečně dobylo hrad Cornštejn. Vzpurný pan Hynek Bítovský z Lichtenburka byl poražen a jeho sídlo padlo. Vítězství krále Jiřího však dalo papeži záminku k novým výhrůžkám a obnovení půhonu.",
+      "text_cs": "Zpráva z jihu hlásí, že královské vojsko konečně dobylo hrad Cornštejn. Vzpurný pan Hynek Bítovský z Lichtenburka byl poražen a jeho sídlo padlo. Vítězství krále Jiřího však dalo papeži záminku k novým výhrůžkám a obnovení půhonu.",
+      "text_en": "A report from the south indicates that the royal army has finally captured Cornštejn Castle. The rebellious Lord Hynek Bítovský of Lichtenburg was defeated and his stronghold fell. However, King George's victory gave the Pope a pretext for new threats and renewed citations.",
+      "type": "A",
+      "icon": "🏰",
+      "source": "local_events",
+      "tick": 515,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 32
+    },
+    {
+      "text": "Bratr kuchař si stěžoval na bratra sklepmistra, a bratr sklepmistr na kuchaře. Opat je vyslechl a přikázal jim navzájem si chválit svou práci celý týden. Oba nyní vypadají, jako by spolkli kámen.",
+      "text_cs": "Bratr kuchař si stěžoval na bratra sklepmistra, a bratr sklepmistr na kuchaře. Opat je vyslechl a přikázal jim navzájem si chválit svou práci celý týden. Oba nyní vypadají, jako by spolkli kámen.",
+      "text_en": "Brother cook complained about brother cellarer, and brother cellarer about the cook. The abbot heard them out and ordered them to praise each other's work for a whole week. Both now look as if they swallowed a stone.",
+      "type": "A",
+      "icon": "📜",
+      "source": "monastery_internal",
+      "tick": 515,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 32
+    },
     {
       "text": "Zápis koronera: Chlapec Matěj, syn tesaře Nováka, spadl do studny na Dolním náměstí. Byl vytažen živý, ale zlomil si ruku a roztrhl kabát. Otec žádá město o opravu poklopu. Město zamítlo.",
       "text_cs": "Zápis koronera: Chlapec Matěj, syn tesaře Nováka, spadl do studny na Dolním náměstí. Byl vytažen živý, ale zlomil si ruku a roztrhl kabát. Otec žádá město o opravu poklopu. Město zamítlo.",
@@ -2236,35 +2286,22 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 30
-    },
-    {
-      "text": "Z Opavy: V noci zmizelo z panských stájí pět nejlepších loveckých koní. Stopy vedou k polským hranicím. Kníže vypsal štědrou odměnu padesát grošů za jejich bezpečné navrácení.",
-      "text_cs": "Z Opavy: V noci zmizelo z panských stájí pět nejlepších loveckých koní. Stopy vedou k polským hranicím. Kníže vypsal štědrou odměnu padesát grošů za jejich bezpečné navrácení.",
-      "text_en": "From Opava: Five of the best hunting horses disappeared from the lord's stables at night. Tracks lead toward the Polish border. The duke has posted a generous reward of fifty groats for their safe return.",
-      "type": "A",
-      "icon": "🐴",
-      "source": "local_events",
-      "tick": 508,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 29
-    },
-    {
-      "text": "Sklepmistr mi dnes dodal tak kyselé víno, že by i mrtvého vzbudilo. Snažil jsem se tím vylepšit zelí. Výsledek byl nepoživatelný. Opět stojím před nespravedlivou kritikou svého umění.",
-      "text_cs": "Sklepmistr mi dnes dodal tak kyselé víno, že by i mrtvého vzbudilo. Snažil jsem se tím vylepšit zelí. Výsledek byl nepoživatelný. Opět stojím před nespravedlivou kritikou svého umění.",
-      "text_en": "The cellarer supplied me with wine so sour today it would wake the dead. I tried to improve the cabbage with it. The result was inedible. Once again I face unfair criticism of my art.",
-      "type": "B",
-      "icon": "🥣",
-      "source": "monastery_internal",
-      "tick": 508,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 29
     }
   ],
   "chronicle_distant": [
+    {
+      "text": "Léta tisíc CCCX Jan, hrabie lucemburský, přijat jest do země české za král. A téhož léta pojal jest Alžbětu, kněžnu českú.",
+      "text_cs": "Léta tisíc CCCX Jan, hrabie lucemburský, přijat jest do země české za král. A téhož léta pojal jest Alžbětu, kněžnu českú.",
+      "text_en": "In 1310 John, Count of Luxembourg, was received as king of Bohemia; that year he wed Elizabeth, princess of Bohemia.",
+      "type": "C",
+      "icon": "📜",
+      "source": "distant_events",
+      "tick": 515,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 32
+    },
     {
       "text": "Léta MCCCCXXXIIII ten čtvrtek před svatým Antoním biskup a poslové z Bazilee jeli sú z Prahy preč zase do Bazilee beze všeho konce.",
       "text_cs": "Léta MCCCCXXXIIII ten čtvrtek před svatým Antoním biskup a poslové z Bazilee jeli sú z Prahy preč zase do Bazilee beze všeho konce.",
@@ -2381,26 +2418,13 @@
       "season": "Zima",
       "season_en": "Winter",
       "day": 27
-    },
-    {
-      "text": "Léta téhož založen jest klášter svatého Karla v Novém Městě pražském.",
-      "text_cs": "Léta téhož založen jest klášter svatého Karla v Novém Městě pražském.",
-      "text_en": "That year the monastery of St Charles was founded in the New Town of Prague.",
-      "type": "C",
-      "icon": "📜",
-      "source": "distant_events",
-      "tick": 501,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 26
     }
   ],
   "church_calendar": {
-    "day_of_year": 301,
+    "day_of_year": 302,
     "season": "Zima",
     "season_icon": "❄️",
     "year": 1465,
-    "note": null
+    "note": "Obřezání Páně"
   }
 }

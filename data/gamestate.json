@@ -2,19 +2,19 @@
   "time": {
     "year": 1465,
     "season": 3,
-    "day": 31,
+    "day": 32,
     "daysPerSeason": 90,
-    "totalTick": 514
+    "totalTick": 515
   },
   "weather": {
-    "key": "winter_thaw",
-    "name": "Obleva",
-    "icon": "🌧",
-    "desc": "Neočekávaná obleva. Dřevo vydrží déle.",
-    "name_en": "Thaw",
-    "desc_en": "An unexpected thaw. The firewood lasts longer.",
-    "tempC": 5,
-    "windKmH": 13,
+    "key": "winter_grey",
+    "name": "Šedá zima",
+    "icon": "☁️",
+    "desc": "Zataženo a ticho. Den plyne pomalu.",
+    "name_en": "Grey winter",
+    "desc_en": "Overcast and quiet. The day passes slowly.",
+    "tempC": 3,
+    "windKmH": 11,
     "rainMm": 0
   },
   "virtue": {
@@ -70,8 +70,8 @@
       "label": "Vrchnost",
       "profession": "Pán panství",
       "core": true,
-      "wealth": 53.20282325022845,
-      "mood": 61.47807993023188,
+      "wealth": 53.34658318615793,
+      "mood": 61.469141086197986,
       "stores": 0,
       "storesMax": 100,
       "status": "stable",
@@ -99,8 +99,8 @@
       "label": "Mlynář",
       "profession": "Mlynář",
       "core": true,
-      "wealth": 73.30820559262345,
-      "mood": 60.9796842788395,
+      "wealth": 72.01226624709284,
+      "mood": 60.41588594021439,
       "stores": 1.47852986328125,
       "storesMax": 90,
       "status": "stable",
@@ -128,8 +128,8 @@
       "label": "Kovář",
       "profession": "Kovář",
       "core": true,
-      "wealth": 70.17715584564196,
-      "mood": 78.18549429292054,
+      "wealth": 69.27569003834931,
+      "mood": 79.70504378364426,
       "stores": 2.9305836061539208,
       "storesMax": 80,
       "status": "stable",
@@ -157,8 +157,8 @@
       "label": "Uhlíř",
       "profession": "Uhlíř",
       "core": true,
-      "wealth": 67.71898893833634,
-      "mood": 62.586651190471734,
+      "wealth": 66.2847167654812,
+      "mood": 65.1230850007052,
       "stores": 0,
       "storesMax": 70,
       "status": "stable",
@@ -186,8 +186,8 @@
       "label": "Vorař",
       "profession": "Vorař",
       "core": true,
-      "wealth": 66.15087497088439,
-      "mood": 56.277730411476206,
+      "wealth": 65.8001110695518,
+      "mood": 57.44617636954832,
       "stores": 0,
       "storesMax": 50,
       "status": "stable",
@@ -215,8 +215,8 @@
       "label": "Rybníkář",
       "profession": "Rybníkář",
       "core": true,
-      "wealth": 74.00363962794792,
-      "mood": 76.49651619201614,
+      "wealth": 72.42441921738262,
+      "mood": 77.02000955473223,
       "stores": 1.0669378446837063,
       "storesMax": 70,
       "status": "stable",
@@ -244,8 +244,8 @@
       "label": "Převozník",
       "profession": "Mýtný",
       "core": true,
-      "wealth": 65.24035814594323,
-      "mood": 58.07529546032612,
+      "wealth": 65.20154583734943,
+      "mood": 60.63601176034971,
       "stores": 0,
       "storesMax": 60,
       "status": "stable",
@@ -273,8 +273,8 @@
       "label": "Valach",
       "profession": "Valach",
       "core": true,
-      "wealth": 65.336766370865,
-      "mood": 61.30542384194875,
+      "wealth": 65.57570279627308,
+      "mood": 63.64830689757551,
       "stores": 0,
       "storesMax": 70,
       "status": "stable",
@@ -302,8 +302,8 @@
       "label": "Opat",
       "profession": "Opat ve městě",
       "core": true,
-      "wealth": 78.83847138828656,
-      "mood": 83.32769065916506,
+      "wealth": 78.27502733121092,
+      "mood": 81.68033090877385,
       "stores": 2.8286382932813137,
       "storesMax": 100,
       "status": "prosperujici",
@@ -331,8 +331,8 @@
       "label": "Včelař",
       "profession": "Včelař",
       "core": true,
-      "wealth": 64.99185564319818,
-      "mood": 62.41544441952746,
+      "wealth": 64.92563995042882,
+      "mood": 62.94341914039709,
       "stores": 0,
       "storesMax": 80,
       "status": "stable",
@@ -362,8 +362,8 @@
       "profession": "Sklář",
       "profession_en": "Glassmaker",
       "core": true,
-      "wealth": 70.99045984210706,
-      "mood": 69.76426426284836,
+      "wealth": 69.42527425057497,
+      "mood": 69.72666658849633,
       "stores": 1.23441689224589,
       "storesMax": 75,
       "status": "stable",
@@ -399,8 +399,8 @@
       "profession": "Zvonař",
       "profession_en": "Bellfounder",
       "core": true,
-      "wealth": 81.30277873316113,
-      "mood": 83.76750607917896,
+      "wealth": 80.5041140524293,
+      "mood": 81.37479417424896,
       "stores": 0.5632469386718748,
       "storesMax": 70,
       "literacy": 1,
@@ -427,45 +427,60 @@
     "mlynarsky": {
       "label": "Mlynářský cech",
       "label_en": "The Millers' Guild",
-      "tension": 6
+      "tension": 7
     },
     "truhlarsky": {
       "label": "Truhlářský cech",
       "label_en": "The Cabinetmakers' Guild",
-      "tension": 6
+      "tension": 7
     },
     "kolarsky": {
       "label": "Kolářský cech",
       "label_en": "The Wheelwrights' Guild",
-      "tension": 6
+      "tension": 7
     },
     "kovarsky": {
       "label": "Kovářský a hamernický cech",
       "label_en": "The Smiths' and Forgemasters' Guild",
-      "tension": 6
+      "tension": 7
     },
     "pekarsky": {
       "label": "Pekařský cech",
       "label_en": "The Bakers' Guild",
-      "tension": 6
+      "tension": 14
     },
     "reznicky": {
       "label": "Řeznický cech",
       "label_en": "The Butchers' Guild",
-      "tension": 6
+      "tension": 7
     },
     "zlatnicky": {
       "label": "Zlatnický cech",
       "label_en": "The Goldsmiths' Guild",
-      "tension": 6
+      "tension": 7
     },
     "kozeluzsky": {
       "label": "Koželužský cech",
       "label_en": "The Tanners' Guild",
-      "tension": 6
+      "tension": 7
+    },
+    "pivovarsky": {
+      "label": "Pivovarnický cech",
+      "label_en": "The Brewers' Guild",
+      "tension": 20
+    },
+    "vintners": {
+      "label": "Vinařský cech",
+      "label_en": "The Vintners' Guild",
+      "tension": 20
+    },
+    "zvonarsky": {
+      "label": "Zvonařský cech",
+      "label_en": "The Bellfounders' Guild",
+      "tension": 20
     }
   },
-  "guildRegisterCursor": "2026-12-30",
+  "guildRegisterCursor": "2026-12-31",
   "gm": {
     "abbot_name": "Bratr Augustin",
     "abbot_mood": "natěšený",
@@ -486,6 +501,45 @@
     "guilds_noticed"
   ],
   "log": [
+    {
+      "text": "Léta tisíc CCCX Jan, hrabie lucemburský, přijat jest do země české za král. A téhož léta pojal jest Alžbětu, kněžnu českú.",
+      "text_cs": "Léta tisíc CCCX Jan, hrabie lucemburský, přijat jest do země české za král. A téhož léta pojal jest Alžbětu, kněžnu českú.",
+      "text_en": "In 1310 John, Count of Luxembourg, was received as king of Bohemia; that year he wed Elizabeth, princess of Bohemia.",
+      "type": "C",
+      "icon": "📜",
+      "source": "distant_events",
+      "tick": 515,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 32
+    },
+    {
+      "text": "Zpráva z jihu hlásí, že královské vojsko konečně dobylo hrad Cornštejn. Vzpurný pan Hynek Bítovský z Lichtenburka byl poražen a jeho sídlo padlo. Vítězství krále Jiřího však dalo papeži záminku k novým výhrůžkám a obnovení půhonu.",
+      "text_cs": "Zpráva z jihu hlásí, že královské vojsko konečně dobylo hrad Cornštejn. Vzpurný pan Hynek Bítovský z Lichtenburka byl poražen a jeho sídlo padlo. Vítězství krále Jiřího však dalo papeži záminku k novým výhrůžkám a obnovení půhonu.",
+      "text_en": "A report from the south indicates that the royal army has finally captured Cornštejn Castle. The rebellious Lord Hynek Bítovský of Lichtenburg was defeated and his stronghold fell. However, King George's victory gave the Pope a pretext for new threats and renewed citations.",
+      "type": "A",
+      "icon": "🏰",
+      "source": "local_events",
+      "tick": 515,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 32
+    },
+    {
+      "text": "Bratr kuchař si stěžoval na bratra sklepmistra, a bratr sklepmistr na kuchaře. Opat je vyslechl a přikázal jim navzájem si chválit svou práci celý týden. Oba nyní vypadají, jako by spolkli kámen.",
+      "text_cs": "Bratr kuchař si stěžoval na bratra sklepmistra, a bratr sklepmistr na kuchaře. Opat je vyslechl a přikázal jim navzájem si chválit svou práci celý týden. Oba nyní vypadají, jako by spolkli kámen.",
+      "text_en": "Brother cook complained about brother cellarer, and brother cellarer about the cook. The abbot heard them out and ordered them to praise each other's work for a whole week. Both now look as if they swallowed a stone.",
+      "type": "A",
+      "icon": "📜",
+      "source": "monastery_internal",
+      "tick": 515,
+      "year": 1465,
+      "season": "Zima",
+      "season_en": "Winter",
+      "day": 32
+    },
     {
       "text": "Léta MCCCCXXXIIII ten čtvrtek před svatým Antoním biskup a poslové z Bazilee jeli sú z Prahy preč zase do Bazilee beze všeho konce.",
       "text_cs": "Léta MCCCCXXXIIII ten čtvrtek před svatým Antoním biskup a poslové z Bazilee jeli sú z Prahy preč zase do Bazilee beze všeho konce.",
@@ -1482,45 +1536,6 @@
       "icon": "📜",
       "source": "distant_events",
       "tick": 483,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 20
-    },
-    {
-      "text": "Z fulnecké radnice: Oharek z koželužské dílny zapálil doškovou střechu a vítr oheň roznesl na další tři domy. Měšťané s vědry vody bojovali s plameny až do rána. Dvě rodiny přišly o veškerý majetek.",
-      "text_cs": "Z fulnecké radnice: Oharek z koželužské dílny zapálil doškovou střechu a vítr oheň roznesl na další tři domy. Měšťané s vědry vody bojovali s plameny až do rána. Dvě rodiny přišly o veškerý majetek.",
-      "text_en": "From the Fulnek town hall: A cinder from a tannery ignited a thatched roof, and the wind spread the fire to three more houses. Burghers with buckets of water fought the flames until morning. Two families lost all their possessions.",
-      "type": "D",
-      "icon": "🔥",
-      "source": "local_events",
-      "tick": 483,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 20
-    },
-    {
-      "text": "Podle mých teorií by pravidelné potírání kloubů cibulovou šťávou mělo chránit před ztuhlostí. Většina bratrů léčbu odmítla, tvrdí, že z nich slzí oči. Nechápou, že pročištění zraku je vítaný vedlejší účinek.",
-      "text_cs": "Podle mých teorií by pravidelné potírání kloubů cibulovou šťávou mělo chránit před ztuhlostí. Většina bratrů léčbu odmítla, tvrdí, že z nich slzí oči. Nechápou, že pročištění zraku je vítaný vedlejší účinek.",
-      "text_en": "According to my theories, regular rubbing of the joints with onion juice should protect against stiffness. Most brothers refused the treatment, claiming it makes their eyes water. They do not understand that eye cleansing is a welcome side effect.",
-      "type": "A",
-      "icon": "🧅",
-      "source": "monastery_internal",
-      "tick": 483,
-      "year": 1465,
-      "season": "Zima",
-      "season_en": "Winter",
-      "day": 20
-    },
-    {
-      "text": "Záznam koronera z Londýna: Ve čtvrtek večer se v krčmě u řeky pohádali dva soukeníci o cenu sukna. Jeden vzal džbán, druhý nůž. Džbán vyhrál. Případ uzavřen jako sebeobrana.",
-      "text_cs": "Záznam koronera z Londýna: Ve čtvrtek večer se v krčmě u řeky pohádali dva soukeníci o cenu sukna. Jeden vzal džbán, druhý nůž. Džbán vyhrál. Případ uzavřen jako sebeobrana.",
-      "text_en": "London coroner's record: On Thursday evening two cloth merchants argued in a riverside tavern over the price of cloth. One took a jug, the other a knife. The jug won. Case closed as self-defense.",
-      "type": "A",
-      "icon": "📋",
-      "source": "distant_events",
-      "tick": 482,
       "year": 1465,
       "season": "Zima",
       "season_en": "Winter",
@@ -5585,7 +5600,7 @@
       "text": "Ze starých zápisků: Tvrz, jež kdysi stávala na kopci u řeky, dosud leží v rozvalinách z dob válek husitských. Pastýři ovce mezi kameny pasou, nikdo ji znovu nestavěl. Země pamatuje déle než lidé."
     },
     "mono_111": {
-      "tick": 25,
+      "tick": 515,
       "text": "Bratr kuchař si stěžoval na bratra sklepmistra, a bratr sklepmistr na kuchaře. Opat je vyslechl a přikázal jim navzájem si chválit svou práci celý týden. Oba nyní vypadají, jako by spolkli kámen."
     },
     "local_008": {
@@ -6573,7 +6588,7 @@
       "text": "Starý bednář usnul na půdě svého domu. V noci se náměsíčný procházel, vypadl z vikýře a zlomil si obě nohy i vaz na dlážděné ulici. Ráno jej nalezla městská hlídka."
     },
     "letopisy_001": {
-      "tick": 484,
+      "tick": 515,
       "text": "Léta tisíc CCCX Jan, hrabie lucemburský, přijat jest do země české za král. A téhož léta pojal jest Alžbětu, kněžnu českú."
     },
     "refect_ex_003": {
@@ -7117,7 +7132,7 @@
       "text": "Ze správy panství zní zásada: nikomu nelze plně důvěřovat. Poddaní jsou prý často nevděční, klamou a pracují laxně, pokud necítí pevný dohled. Správce musí osobně překontrolovat kvalitu setí, prověřovat váhy na mlatu i v sýpkách a udržovat s poddanými odměřený, leč spravedlivý vztah."
     },
     "local_261": {
-      "tick": 378,
+      "tick": 515,
       "text": "Zpráva z jihu hlásí, že královské vojsko konečně dobylo hrad Cornštejn. Vzpurný pan Hynek Bítovský z Lichtenburka byl poražen a jeho sídlo padlo. Vítězství krále Jiřího však dalo papeži záminku k novým výhrůžkám a obnovení půhonu."
     },
     "local_229": {
@@ -7329,9 +7344,11 @@
   "pendingVypujcka": null,
   "pendingCtenar": null,
   "lastGuildActivity": {
-    "day": "2026-12-30",
-    "totalReports": 0,
-    "guilds": {}
+    "day": "2026-12-31",
+    "totalReports": 2,
+    "guilds": {
+      "pekarsky": 2
+    }
   },
   "lastCommunityImpact": {
     "week": 18,
